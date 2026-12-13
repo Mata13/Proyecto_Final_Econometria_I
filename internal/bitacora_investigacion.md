@@ -275,26 +275,295 @@ https://doi.org/10.1016/0304-405X(85)90042-X
 
 ## 8. Posibles metodologías econométricas
 
-A partir de las consideraciones anteriores han surgido distintas alternativas metodológicas.
+A partir de las consideraciones anteriores han surgido distintas alternativas metodológicas, cada una motivada por una característica particular del problema de investigación o por alguna dificultad que podríamos enfrentar al intentar identificar el efecto financiero de la actividad geomagnética.
 
-Por ahora, ninguna constituye una decisión definitiva. Su pertinencia deberá evaluarse una vez que conozcamos las características de los datos y hayamos delimitado la pregunta de investigación.
+Por ahora, ninguna constituye una decisión definitiva. Su pertinencia deberá evaluarse una vez que conozcamos las características de los datos, la cantidad efectiva de episodios disponibles y hayamos delimitado la pregunta de investigación.
 
-| Metodología | Motivación para considerarla |
-|---|---|
-| Modelos de mercado y rendimientos anormales | Caracterizar el comportamiento habitual de las empresas y controlar sus distintas sensibilidades financieras. |
-| Estudios de eventos | Analizar las respuestas financieras alrededor de episodios geomagnéticos concretos. |
-| Eventos placebo | Comparar los resultados con la variabilidad financiera observada en ausencia del fenómeno. |
-| Comparación entre grupos de empresas | Aprovechar las diferencias de exposición tecnológica para estudiar efectos diferenciales. |
-| Modelos de panel y efectos fijos | Controlar diferencias persistentes entre empresas y determinados shocks temporales comunes. |
-| Modelos de rezagos distribuidos | Estudiar la dinámica temporal, aparición y persistencia de los posibles efectos. |
-| Regresiones aparentemente no relacionadas (SUR) | Aprovechar la estructura de covarianza de los errores en modelos específicos por empresa, cuando ello permita ganancias de eficiencia. |
-| Variables instrumentales | Abordar una posible endogeneidad de las interrupciones tecnológicas, si existe información suficiente y pueden justificarse los supuestos de identificación. |
+### 8.1. Modelos de mercado y rendimientos anormales
 
-La baja frecuencia de los eventos hace particularmente importante mantener una especificación parsimoniosa.
+**Motivación.** Las empresas presentan distintas sensibilidades a los movimientos generales del mercado. Por ejemplo, ante un anuncio de política monetaria, dos empresas podrían experimentar caídas de distinta magnitud simplemente por sus diferentes exposiciones al riesgo sistemático, independientemente de la actividad geomagnética.
 
-No buscamos incorporar todas las metodologías estudiadas durante el curso, sino identificar aquellas que resulten adecuadas para responder la pregunta de investigación con la información disponible.
+Comparar directamente sus rendimientos podría llevarnos a confundir diferencias en sus características financieras con diferencias en su susceptibilidad al fenómeno físico.
+
+**Utilidad.** Los modelos de mercado y, eventualmente, los modelos multifactoriales permitirían caracterizar el comportamiento habitual de los rendimientos de cada empresa en función de sus sensibilidades a determinados factores financieros.
+
+Una especificación inicial podría ser:
+
+$$
+r_{i,t}=\alpha_i+\beta_i r_{m,t}+\varepsilon_{i,t}
+$$
+
+A partir de este modelo podríamos calcular los rendimientos anormales:
+
+$$
+AR_{i,t}=r_{i,t}-\widehat{r}_{i,t}
+$$
+
+Estos representarían la parte del rendimiento observado que no puede explicarse mediante el comportamiento habitual de la empresa respecto a los factores considerados.
+
+Su utilización podría reducir la variabilidad financiera ajena al fenómeno de interés y facilitar la comparación entre empresas con distintas características.
+
+**Consideraciones.** Un rendimiento anormal no implica necesariamente la existencia de un efecto geomagnético. También puede originarse por noticias particulares, factores omitidos o fluctuaciones habituales del mercado.
+
+Además, será necesario evaluar la estabilidad temporal de las sensibilidades estimadas y evitar utilizar factores financieros que puedan absorber parte del efecto que pretendemos estudiar.
+
+### 8.2. Estudios de eventos
+
+**Motivación.** Las tormentas geomagnéticas son fenómenos localizados temporalmente, cuya posible influencia financiera podría concentrarse en periodos relativamente cortos alrededor de su ocurrencia.
+
+Una estimación que utilice indiscriminadamente toda la historia disponible podría diluir respuestas que únicamente se manifiestan durante episodios específicos de elevada actividad geomagnética.
+
+**Utilidad.** Los estudios de eventos permitirían organizar el análisis financiero alrededor de cada tormenta, definiendo ventanas temporales anteriores, contemporáneas y posteriores al evento.
+
+Si trabajamos con rendimientos anormales, podríamos calcular su efecto acumulado dentro de cada ventana:
+
+$$
+CAR_{i,e}(a,b)=\sum_{k=a}^{b}AR_{i,t_e+k}
+$$
+
+donde $t_e$ representa el momento de referencia del episodio geomagnético $e$.
+
+Esto permitiría estudiar:
+
+- La existencia de respuestas financieras alrededor de las tormentas.
+- El momento en el que comienzan a manifestarse.
+- Su magnitud acumulada.
+- La posible anticipación del fenómeno por parte del mercado.
+- La persistencia o reversión de los movimientos observados.
+
+**Consideraciones.** La metodología requiere definir adecuadamente qué constituye un episodio, cuál será su momento de referencia y qué extensión tendrán las ventanas de estudio.
+
+Además, identificar rendimientos anormales durante una tormenta no permite atribuirlos automáticamente a ella, especialmente cuando existen otros acontecimientos financieros concurrentes.
+
+### 8.3. Eventos placebo y pseudo-eventos
+
+**Motivación.** Los rendimientos anormales también existen durante periodos sin actividad geomagnética relevante. Difícilmente podremos identificar y controlar todos los acontecimientos macroeconómicos, políticos y empresariales que los generan.
+
+Por lo tanto, necesitamos alguna referencia que nos permita evaluar si el comportamiento financiero observado durante las tormentas es realmente distinguible de la variabilidad habitual del mercado.
+
+**Utilidad.** Podríamos seleccionar ventanas temporales en las que no hayan ocurrido tormentas geomagnéticas y aplicar sobre ellas el mismo procedimiento utilizado para analizar los eventos reales.
+
+Mediante la selección repetida de estos pseudo-eventos sería posible construir una distribución empírica de referencia para los estadísticos de interés, como el rendimiento anormal acumulado promedio.
+
+Esta distribución incorporaría indirectamente la variabilidad generada por los distintos acontecimientos que normalmente afectan los mercados, incluso cuando no podamos identificarlos individualmente.
+
+De esta manera, podríamos evaluar qué tan frecuente sería obtener resultados similares a los observados durante las tormentas en ausencia del fenómeno geomagnético.
+
+**Consideraciones.** Las ventanas placebo deberán ser razonablemente comparables con las ventanas reales en términos de duración, periodo histórico y condiciones financieras previas.
+
+También será importante preservar las estructuras de dependencia temporal y transversal relevantes.
+
+Este procedimiento no elimina automáticamente posibles problemas de identificación causal, pero puede proporcionar una referencia estadística más representativa que aquella obtenida mediante supuestos distribucionales demasiado restrictivos.
+
+### 8.4. Comparación entre grupos de empresas
+
+**Motivación.** Si el mecanismo de transmisión propuesto opera mediante interferencias tecnológicas, sería razonable esperar que sus consecuencias financieras dependan del grado de exposición operativa de cada empresa.
+
+Además, estudiar únicamente empresas susceptibles dificultaría distinguir entre movimientos asociados al fenómeno geomagnético y movimientos originados por otros acontecimientos que afectan simultáneamente a los mercados.
+
+**Utilidad.** Una posibilidad consiste en construir un grupo de empresas expuestas y otro de empresas con características financieras comparables, pero con menor exposición tecnológica al fenómeno.
+
+Podríamos caracterizar primero la relación habitual entre ambos grupos durante periodos de baja actividad geomagnética y posteriormente evaluar si dicha relación se modifica durante las tormentas.
+
+Por ejemplo, podríamos construir un diferencial entre sus rendimientos anormales promedio:
+
+$$
+S_t=\overline{AR}_t^{E}-\overline{AR}_t^{C}
+$$
+
+donde $E$ representa al grupo de empresas expuestas y $C$ al grupo de comparación.
+
+El comportamiento de este diferencial durante periodos con y sin tormentas permitiría estudiar si las empresas susceptibles presentan una respuesta financiera sistemáticamente distinta.
+
+Esta estrategia introduciría dos dimensiones de comparación:
+
+- Una dimensión temporal, entre periodos de alta y baja actividad geomagnética.
+- Una dimensión transversal, entre empresas con distintos grados de exposición.
+
+**Consideraciones.** La utilidad del enfoque dependerá de la calidad del grupo de comparación y de nuestra capacidad para justificar las diferencias de exposición tecnológica.
+
+También será necesario considerar que ambos grupos podrían presentar distintas sensibilidades financieras, tendencias históricas o exposiciones sectoriales.
+
+El efecto estimado tendría una interpretación relativa entre grupos, por lo que no necesariamente representaría el efecto financiero total de las tormentas.
+
+### 8.5. Modelos de panel y efectos fijos
+
+**Motivación.** Al estudiar simultáneamente distintas empresas a través del tiempo, podríamos encontrar características individuales no observadas que influyen sistemáticamente en sus rendimientos, así como acontecimientos temporales que afectan de manera simultánea a varias empresas.
+
+Controlar explícitamente cada una de estas características y acontecimientos podría resultar difícil o inviable.
+
+**Utilidad.** Los modelos de panel con efectos fijos permitirían controlar diferencias persistentes entre empresas y shocks temporales comunes de carácter aditivo.
+
+Una posible especificación sería:
+
+$$
+r_{i,t}=\alpha_i+\lambda_t+\theta(E_iD_t)+\varepsilon_{i,t}
+$$
+
+donde:
+
+- $\alpha_i$ representa el efecto fijo asociado a cada empresa.
+- $\lambda_t$ representa el efecto fijo asociado a cada periodo.
+- $E_i$ representa el grado de exposición tecnológica de la empresa.
+- $D_t$ representa la ocurrencia de un episodio geomagnético relevante.
+
+En este planteamiento, la identificación del parámetro $\theta$ provendría de las diferencias de exposición entre empresas y de la variación temporal de la actividad geomagnética.
+
+La metodología permitiría investigar si, durante las tormentas, las empresas más expuestas presentan una respuesta diferencial después de controlar determinadas fuentes de heterogeneidad individual y temporal.
+
+**Consideraciones.** Los efectos fijos temporales absorben el componente común aditivo de los shocks, pero no necesariamente sus efectos heterogéneos sobre cada empresa. Por ello, podría seguir siendo necesario considerar las distintas sensibilidades financieras.
+
+Además, al introducir efectos fijos temporales no sería posible identificar separadamente el efecto directo de una variable geomagnética común a todas las empresas. La identificación se apoyaría en su interacción con las diferencias de exposición.
+
+También deberá evaluarse si la cantidad de empresas y episodios disponibles justifica utilizar un modelo de panel o si una comparación más sencilla entre grupos proporciona resultados equivalentes para nuestros objetivos.
+
+### 8.6. Modelos de rezagos distribuidos
+
+**Motivación.** La respuesta de los mercados financieros no necesariamente coincide temporalmente con la ocurrencia física de una tormenta.
+
+Los inversionistas podrían reaccionar anticipadamente a la publicación de alertas, ajustar sus expectativas durante el evento o incorporar información sobre sus consecuencias económicas una vez que estas se conozcan.
+
+Por tanto, una especificación exclusivamente contemporánea podría resultar insuficiente para caracterizar el mecanismo de transmisión.
+
+**Utilidad.** Los modelos de rezagos distribuidos permitirían evaluar cómo se distribuye temporalmente la posible respuesta financiera.
+
+Una especificación simplificada podría ser:
+
+$$
+r_{i,t}=\alpha_i+\sum_{k=0}^{K}\theta_kD_{t-k}+\beta_i'X_t+\varepsilon_{i,t}
+$$
+
+Los coeficientes $\theta_k$ representarían la respuesta financiera asociada a la ocurrencia de una tormenta en distintos momentos anteriores.
+
+También podrían incorporarse adelantos de la variable geomagnética para investigar la existencia de movimientos financieros previos al evento, potencialmente relacionados con la publicación anticipada de información.
+
+Esta metodología permitiría estudiar:
+
+- La existencia de efectos contemporáneos o rezagados.
+- La velocidad de incorporación de información al mercado.
+- La duración de la respuesta financiera.
+- La magnitud del efecto acumulado.
+- La posible reversión de los movimientos iniciales.
+
+**Consideraciones.** La incorporación de numerosos rezagos incrementaría la cantidad de parámetros que deben estimarse y podría reducir considerablemente la precisión de los resultados.
+
+Además, debido a la duración de las tormentas, las observaciones consecutivas de actividad geomagnética podrían presentar una elevada correlación, dificultando la identificación de efectos correspondientes a momentos específicos.
+
+Su utilización dependerá de la resolución temporal disponible y de la cantidad efectiva de episodios.
+
+### 8.7. Regresiones aparentemente no relacionadas (SUR)
+
+**Motivación.** Si decidimos estudiar empresas individuales, podría resultar conveniente establecer una especificación econométrica particular para cada una, considerando sus propias características financieras, tecnológicas y operativas.
+
+Sin embargo, aunque estas ecuaciones se formulen individualmente, es probable que sus términos de error estén correlacionados debido a acontecimientos financieros comunes que no hayan sido incorporados explícitamente en los modelos.
+
+**Utilidad.** Los modelos SUR (*Seemingly Unrelated Regressions*) permitirían estimar conjuntamente un sistema de ecuaciones de la forma:
+
+$$
+r_{i,t}=\alpha_i+\theta_iD_t+\beta_i'X_{i,t}+\varepsilon_{i,t}
+$$
+
+considerando la estructura de covarianza contemporánea entre sus términos de error:
+
+$$
+\operatorname{Cov}(\boldsymbol{\varepsilon}_t)=\Sigma
+$$
+
+La estimación conjunta podría generar ganancias de eficiencia al aprovechar información sobre la dependencia entre empresas que no sería utilizada al estimar cada ecuación de manera independiente.
+
+Además, permitiría conservar especificaciones particulares por empresa y realizar contrastes conjuntos sobre sus respuestas al fenómeno geomagnético.
+
+**Consideraciones.** Las ganancias de eficiencia dependerán de la estructura de covarianza de los errores y de las diferencias entre los regresores de cada ecuación.
+
+En particular, si todas las ecuaciones utilizan exactamente los mismos regresores y observaciones, los estimadores SUR de los coeficientes coinciden con los obtenidos mediante mínimos cuadrados ordinarios por separado.
+
+Asimismo, SUR no resuelve por sí mismo problemas de endogeneidad, mala especificación o escasez de episodios geomagnéticos.
+
+Por ello, su utilización tendría mayor justificación si contamos con información operativa o financiera específica para cada empresa que amerite construir ecuaciones diferenciadas.
+
+### 8.8. Variables instrumentales
+
+**Motivación.** Si conseguimos información sobre interrupciones de servicios, podría resultar interesante estudiar directamente el mecanismo que conecta las afectaciones tecnológicas con los rendimientos bursátiles.
+
+Sin embargo, las interrupciones podrían ser endógenas respecto a los resultados financieros de las empresas.
+
+Por ejemplo, una empresa con problemas financieros podría reducir sus gastos de mantenimiento, experimentar más interrupciones y presentar simultáneamente peores rendimientos. En este caso, una regresión directa podría atribuir a las interrupciones efectos que en realidad se originan en otros problemas empresariales.
+
+**Utilidad.** La actividad geomagnética podría considerarse como un posible instrumento de las interrupciones tecnológicas, aprovechando que su ocurrencia no está determinada por las decisiones empresariales.
+
+Conceptualmente, se buscaría aislar aquella parte de la variabilidad de las interrupciones que puede explicarse mediante la actividad geomagnética y utilizarla para investigar su efecto sobre los rendimientos.
+
+Una representación simplificada mediante dos etapas sería:
+
+$$
+M_{i,t}=\pi_0+\pi_1G_t+\pi'X_{i,t}+u_{i,t}
+$$
+
+$$
+r_{i,t}=\alpha_i+\theta\widehat{M}_{i,t}+\beta'X_{i,t}+\varepsilon_{i,t}
+$$
+
+donde $G_t$ representa la actividad geomagnética y $M_{i,t}$ las afectaciones o interrupciones tecnológicas de la empresa.
+
+Bajo los supuestos de identificación correspondientes, esta metodología podría proporcionar una estimación causal del efecto de las interrupciones, asociada a la variación inducida por el fenómeno físico.
+
+**Consideraciones.** Para justificar la utilización de la actividad geomagnética como instrumento sería necesario establecer:
+
+- **Relevancia:** que la actividad geomagnética explique una parte suficiente de la variabilidad de las interrupciones.
+- **Exogeneidad:** que no esté correlacionada con otros determinantes no observados de los rendimientos.
+- **Restricción de exclusión:** que su efecto financiero opere exclusivamente a través de las interrupciones consideradas.
+
+La restricción de exclusión podría resultar particularmente difícil de justificar, dado que los inversionistas podrían reaccionar a alertas o cambios en las expectativas sobre riesgos operativos sin que necesariamente se materialicen interrupciones.
+
+Además, la baja frecuencia de las tormentas y la posible escasez de información sobre afectaciones tecnológicas podrían generar problemas de instrumentos débiles.
+
+Por ello, esta metodología se mantiene como una alternativa condicionada a la disponibilidad de datos y a la posibilidad de justificar adecuadamente sus supuestos.
+
+### 8.9. Simulación y evaluación del desempeño en muestras finitas
+
+**Motivación.** La baja frecuencia de las tormentas geomagnéticas podría limitar considerablemente la capacidad de las metodologías anteriores para detectar efectos económicamente relevantes.
+
+Incluso si un modelo está correctamente especificado desde una perspectiva teórica, sus estimadores y procedimientos de inferencia podrían presentar un desempeño insuficiente dadas las características de nuestra muestra.
+
+**Utilidad.** Mediante simulaciones sobre las propias series financieras, podríamos evaluar el comportamiento de distintas metodologías al introducir efectos conocidos en ventanas correspondientes a pseudo-eventos.
+
+Esto permitiría comparar:
+
+- La capacidad de recuperar la magnitud de los efectos introducidos.
+- La variabilidad de las estimaciones.
+- La frecuencia de falsos positivos.
+- La potencia estadística frente a distintas magnitudes del efecto.
+- La sensibilidad de los resultados al número de episodios disponibles.
+
+La simulación podría funcionar como una herramienta de diagnóstico para decidir qué especificaciones son razonablemente viables antes de realizar las pruebas definitivas.
+
+También permitiría establecer un marco más adecuado para interpretar resultados estadísticamente no significativos.
+
+**Consideraciones.** Las simulaciones deberán procurar conservar las propiedades relevantes de los datos financieros, particularmente su variabilidad y sus estructuras de dependencia.
+
+Los resultados estarán condicionados por la forma en que se construyan los pseudo-eventos y se introduzcan artificialmente los efectos. Por tanto, no sustituirán la justificación económica ni los supuestos de identificación de cada metodología.
+
+### 8.10. Criterios para la selección metodológica
+
+Las metodologías anteriores no necesariamente son excluyentes. Algunas podrían utilizarse de manera complementaria, mientras que otras podrían representar alternativas para abordar un mismo problema.
+
+Por ejemplo, un estudio de eventos podría combinarse con un modelo de mercado para construir rendimientos anormales, una comparación entre grupos de empresas y un procedimiento de eventos placebo, sin necesidad de recurrir a especificaciones econométricas considerablemente más complejas.
+
+La selección definitiva deberá considerar:
+
+- La pregunta de investigación que finalmente se establezca.
+- La congruencia de la metodología con el mecanismo económico propuesto.
+- La disponibilidad, calidad y resolución de los datos.
+- La cantidad efectiva de episodios geomagnéticos independientes.
+- La posibilidad de justificar los supuestos de identificación.
+- La precisión de los estimadores y la potencia de las pruebas.
+- La complejidad adicional de implementación respecto a la información que proporciona cada metodología.
+
+La intención no es incorporar todas las herramientas econométricas estudiadas durante el curso, sino seleccionar aquellas que permitan responder de manera rigurosa y parsimoniosa la pregunta de investigación.
 
 Una metodología sencilla, correctamente especificada y con limitaciones bien identificadas puede resultar más informativa que un modelo complejo cuyos parámetros no puedan estimarse con suficiente precisión.
+
+Por ello, la elección metodológica se realizará una vez concluido el análisis exploratorio, evitando establecer anticipadamente compromisos que no estén respaldados por las características reales de la información.
 
 ## 9. Precauciones y limitaciones
 
