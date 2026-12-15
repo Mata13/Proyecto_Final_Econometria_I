@@ -304,3 +304,315 @@ Con base en los resultados de las fases anteriores:
 - Seleccionar una metodología econométrica parsimoniosa.
 - Establecer las pruebas de hipótesis y los procedimientos de inferencia.
 - Determinar qué análisis complementarios son viables sin ampliar excesivamente el alcance del proyecto.
+
+---
+
+## 11. Actualización de la investigación y siguientes pasos
+
+**Fecha: 14 de diciembre de 2026**
+
+Convención:
+- `[x]`: avance realizado o hallazgo identificado.
+- `[ ]`: actividad pendiente o consideración por evaluar.
+
+Las alternativas registradas no constituyen compromisos de implementación.
+
+### 11.1. Resultados de la investigación documental
+
+- [x] Realizar investigación documental sobre empresas, tecnologías y afectaciones relacionadas con actividad geomagnética.
+- [x] Identificar 14 empresas cotizadas candidatas.
+- [x] Identificar 14 registros documentales de eventos y afectaciones tecnológicas.
+- [x] Identificar mecanismos de exposición adicionales a las telecomunicaciones.
+- [x] Recuperar referencias bibliográficas autónomas y portables.
+- [x] Generar los siguientes documentos:
+  - `deep-research-report-referenced.md`
+  - `references.csv`
+  - `reference-verification.md`
+- [ ] Estructurar los inventarios empresariales y de eventos en formatos reutilizables.
+- [ ] Verificar prioritariamente las referencias correspondientes a los mecanismos que finalmente estudiemos.
+
+Estado de las 76 referencias recuperadas:
+
+| Estado | Cantidad |
+|---|---:|
+| Fuentes primarias reconsultadas | 11 |
+| Fuentes secundarias reconsultadas | 1 |
+| Verificadas parcialmente | 6 |
+| Recuperadas sin reconsulta independiente | 57 |
+| Problemas de acceso | 1 |
+
+### 11.2. Ampliación del fenómeno físico
+
+- [x] Reconocer que las afectaciones tecnológicas documentadas no se limitan a tormentas geomagnéticas.
+- [x] Identificar el clima espacial como marco conceptual más amplio para la etapa exploratoria.
+- [x] Distinguir entre:
+  - Tormentas geomagnéticas (G).
+  - Tormentas de radiación solar (S).
+  - Fulguraciones solares y apagones de radio (R).
+  - Otros fenómenos, como variaciones en poblaciones de electrones energéticos.
+- [ ] Evaluar qué fenómenos son relevantes para cada mecanismo tecnológico.
+- [ ] Evaluar si conviene estudiarlos:
+  - Por separado.
+  - Como episodios generales de clima espacial.
+  - Agrupados por mecanismo tecnológico de afectación.
+- [ ] Evaluar la coincidencia temporal y dependencia entre los distintos fenómenos.
+- [ ] Evitar contabilizar fenómenos concurrentes o afectaciones de una misma tormenta como episodios independientes.
+- [ ] Mantener como alternativa de menor prioridad la construcción de indicadores compuestos.
+- [ ] Actualizar el DAG inicial cuando se delimite el mecanismo definitivo.
+
+### 11.3. Universo empresarial identificado
+
+| Industria | Empresas candidatas | Mecanismo |
+|---|---|---|
+| Redes eléctricas | PEG, H, FTS | Corrientes geomagnéticamente inducidas. |
+| Satélites | IRDM, GSAT, VSAT, TSAT | Arrastre orbital, radiación y anomalías electrónicas. |
+| Agricultura de precisión | DE | Degradación GNSS. |
+| Perforación direccional | HAL, SLB | Alteraciones del campo magnético. |
+| Aviación | UAL, DAL, ALK | Comunicaciones, navegación y radiación. |
+| Ductos | ENB | Corrientes inducidas y protección catódica. |
+
+Consideraciones adicionales:
+
+- [ ] Diferenciar susceptibilidad tecnológica, relevancia económica y calidad de evidencia documental.
+- [ ] Diferenciar exposición inferida, afectación propia, afectación de productos o clientes y pérdidas económicas documentadas.
+- [ ] Considerar empresas que puedan beneficiarse de tecnologías de mitigación.
+- [ ] No asumir que el efecto financiero necesariamente tendrá signo negativo.
+- [ ] Conservar empresas privadas y operadores no cotizados como evidencia documental, cuando corresponda.
+- [ ] No asumir que la ausencia de afectaciones documentadas implica menor exposición.
+- [ ] No seleccionar empresas a partir de su comportamiento bursátil durante los eventos.
+
+### 11.4. Estado actual de la información física
+
+Avances reportados por el equipo:
+
+- [x] Descargar cinco archivos horarios continuos de OMNI 2.
+- [x] Obtener cobertura desde 1998-01-01 00:00 hasta 2026-08-01 23:00 UT.
+- [x] Descargar 19 archivos correspondientes a tormentas o grupos de tormentas seleccionados inicialmente.
+- [x] Realizar revisión preliminar de calidad y consistencia.
+- [x] Reportar 250 560 observaciones horarias consecutivas.
+- [x] Reportar ausencia de rellenos identificados en Dst y AE.
+- [x] Reportar coincidencia de Dst en las 2 520 horas compartidas entre ambos conjuntos.
+
+Variables disponibles:
+
+| Variable | Estado |
+|---|---|
+| B | Disponible; definición exacta pendiente de documentar. |
+| Temperatura | Disponible. |
+| Densidad | Disponible. |
+| Velocidad | Disponible. |
+| Dst | Disponible. |
+| AE | Disponible. |
+
+Documentación pendiente:
+
+- [ ] Construir inventario de archivos, variables y fuentes.
+- [ ] Documentar significado físico, unidades y frecuencia nativa de cada variable.
+- [ ] Documentar motivación original de selección.
+- [ ] Documentar códigos de valores faltantes y procedimientos de validación.
+- [ ] Identificar versiones, fechas de descarga y posibles revisiones de las series.
+- [ ] Documentar criterio de selección de los 19 archivos iniciales.
+- [ ] Explicar los valores de intensidad incluidos en los nombres de archivo.
+- [ ] Distinguir entre las ventanas seleccionadas inicialmente y el universo de eventos identificables en la serie continua.
+- [ ] Revisar por qué eventos relevantes como Starlink en febrero de 2022 no aparecen en la selección inicial.
+
+Solicitud preparada para esta actividad:
+
+`solicitud-inventario-datos-fisicos-claude.md`
+
+### 11.5. Variables físicas adicionales candidatas
+
+| Familia | Variables candidatas | Prioridad exploratoria |
+|---|---|---|
+| Actividad geomagnética | Kp, ap, Hp60, ap60 | Alta |
+| Radiación solar | Flujo de protones energéticos | Alta |
+| Fulguraciones | Flujo de rayos X | Alta |
+| Entorno de partículas | Flujos de electrones energéticos | Según mecanismo satelital |
+| Viento solar | Bz, presión dinámica, campo eléctrico | Complementaria |
+| Actividad solar | F10.7 | Complementaria |
+| Perturbaciones magnéticas locales | dB/dt, campo geoeléctrico | Según mecanismo |
+| Perturbaciones ionosféricas | TEC, ROTI, centelleo | Según mecanismo GNSS |
+| Termosfera | Densidad atmosférica | Según mecanismo orbital |
+
+- [ ] Evaluar utilidad marginal de cada variable respecto a Dst y AE.
+- [ ] Identificar fuentes, cobertura histórica y condiciones de acceso.
+- [ ] Priorizar indicadores generales de fácil acceso.
+- [ ] Descargar únicamente variables cuya utilidad pueda justificarse.
+- [ ] Revisar diferencias entre frecuencia original y frecuencia de publicación.
+- [ ] Considerar que Kp/ap y Hp60/ap60 son indicadores relacionados.
+- [ ] Documentar problemas de calibración, cambios instrumentales y continuidad cuando corresponda.
+- [ ] Conservar datos originales y procedimientos reproducibles de procesamiento.
+
+### 11.6. Caracterización y procesamiento de los datos físicos
+
+Responsable principal: integrante encargado de los datos científicos.
+
+- [ ] Caracterizar distribuciones y valores extremos.
+- [ ] Analizar frecuencia, intensidad y duración de los fenómenos.
+- [ ] Comparar Dst y AE.
+- [ ] Evaluar indicadores adicionales según los mecanismos identificados.
+- [ ] Analizar coincidencias y relaciones temporales entre indicadores.
+- [ ] Considerar diferencias entre periodos de alta y baja actividad solar.
+- [ ] Proponer umbrales físicos y operativos preliminares.
+- [ ] Evaluar sensibilidad de la cantidad de episodios a diferentes umbrales.
+- [ ] Definir reglas reproducibles de inicio, pico, finalización y separación de episodios.
+- [ ] Identificar ventanas solapadas y episodios concurrentes.
+- [ ] Conservar periodos de referencia de baja actividad.
+- [ ] Construir un catálogo preliminar de episodios físicos.
+
+### 11.7. Procesamiento de la información empresarial y financiera
+
+Responsable principal: Luis.
+
+- [ ] Estructurar inventario de las 14 empresas candidatas.
+- [ ] Verificar nombre, ticker, mercado, moneda e historia bursátil.
+- [ ] Documentar tecnología susceptible y tipo de exposición.
+- [ ] Identificar regiones, infraestructura, rutas u órbitas relevantes.
+- [ ] Documentar relevancia económica y posibles consecuencias operativas.
+- [ ] Identificar cambios históricos en la exposición tecnológica.
+- [ ] Documentar estrategias de prevención y mitigación.
+- [ ] Organizar evidencia de afectaciones propias y sectoriales.
+- [ ] Verificar referencias prioritarias.
+- [ ] Identificar empresas comparables con diferencias de exposición justificables.
+- [ ] Evaluar disponibilidad efectiva de precios diarios e intradía.
+- [ ] Distinguir fecha inicial de cotización de cobertura disponible en cada proveedor.
+- [ ] Revisar liquidez y continuidad de negociación.
+- [ ] Considerar reorganizaciones, fusiones y cambios de ticker.
+- [ ] Descargar información financiera de las empresas elegibles.
+- [ ] Caracterizar rendimientos y variabilidad financiera habitual.
+- [ ] Evaluar disponibilidad complementaria de volumen, volatilidad y opciones.
+
+### 11.8. Cruce de datos físicos con eventos documentados
+
+Responsabilidad conjunta.
+
+Casos iniciales de referencia:
+
+| Evento | Mecanismo de interés | Consideración |
+|---|---|---|
+| Québec y Salem, 1989 | Corrientes inducidas | Fuera de cobertura física actual. |
+| Anik, 1994 | Electrones energéticos y anomalías satelitales | Fuera de cobertura; no equivale a una tormenta de protones. |
+| Halloween, 2003 | Múltiples fenómenos | Distinguir componentes físicos y evitar duplicación de episodios. |
+| Aviación polar, 2005 y 2012 | Radiación y comunicaciones | No atribuir automáticamente las afectaciones a actividad geomagnética. |
+| Starlink, febrero de 2022 | Arrastre orbital | Actividad relativamente modesta; no incluido en los 19 archivos iniciales. |
+| Suecia, abril de 2023 | Infraestructura eléctrica | Diferenciar ocurrencia y atribución retrospectiva. |
+| Gannon, mayo de 2024 | GNSS, redes eléctricas y mitigación | Diferenciar alerta, ocurrencia física y divulgación de afectaciones. |
+| Halliburton, caso SAGD | Perforación direccional | Sin fecha precisa identificada; evidencia del mecanismo. |
+
+- [ ] Construir correspondencia entre indicadores físicos, mecanismos tecnológicos y empresas.
+- [ ] Identificar qué casos documentales pueden localizarse en las series disponibles.
+- [ ] Examinar el comportamiento de los indicadores alrededor de dichos casos.
+- [ ] Evaluar qué indicadores representan mejor cada mecanismo.
+- [ ] Diferenciar fenómenos simultáneos y posibles atribuciones ambiguas.
+- [ ] Registrar casos que no puedan vincularse por falta de información.
+- [ ] Utilizar estos casos como referencias físicas y operativas, no como catálogo exhaustivo de eventos.
+- [ ] Evitar utilizar rendimientos bursátiles para justificar la selección de indicadores o umbrales.
+
+### 11.9. Cruce con la información financiera
+
+Responsabilidad conjunta.
+
+- [ ] Cruzar episodios físicos con los periodos efectivos de cotización.
+- [ ] Incorporar los periodos de exposición tecnológica de cada empresa.
+- [ ] Evaluar cobertura física y financiera conjunta.
+- [ ] Comparar viabilidad de frecuencia diaria e intradía.
+- [ ] Sincronizar timestamps físicos en UTC con los calendarios bursátiles.
+- [ ] Considerar cierres de mercado, fines de semana y días inhábiles.
+- [ ] Evitar incorporar información posterior al momento de evaluación.
+- [ ] Identificar cantidad de episodios utilizables por empresa.
+- [ ] Identificar cantidad de episodios utilizables por grupo de empresas.
+- [ ] Evaluar cantidad de episodios disponibles para cada mecanismo.
+- [ ] Considerar ventanas de estimación y de estudio suficientemente completas.
+- [ ] Evaluar preliminarmente variabilidad financiera y capacidad de detección.
+
+### 11.10. Nuevas consideraciones econométricas
+
+- [ ] Evaluar si distintos fenómenos físicos generan consecuencias económicamente comparables.
+- [ ] Evaluar posible dilución del efecto al agrupar eventos heterogéneos.
+- [ ] Considerar otros fenómenos concurrentes como posibles fuentes de confusión.
+- [ ] Distinguir efectos asociados a intensidad general de efectos asociados a perturbaciones tecnológicas específicas.
+- [ ] Reevaluar las ventanas iniciales de ±3 días según el fenómeno físico.
+- [ ] Distinguir alertas, inicio físico, pico, afectación y divulgación pública.
+- [ ] Evitar interpretar automáticamente movimientos anteriores a una tormenta como anticipación, dado que pueden responder a otro fenómeno ya ocurrido.
+- [ ] Revisar la definición de eventos placebo cuando existan varias familias de fenómenos.
+- [ ] Evaluar si ampliar el universo de fenómenos incrementa realmente la cantidad efectiva de episodios independientes.
+- [ ] Evitar incrementar la complejidad de las especificaciones sin una justificación empírica.
+
+Las metodologías planteadas anteriormente se mantienen como alternativas. No es necesario definir nuevos modelos hasta concluir la evaluación conjunta de viabilidad.
+
+### 11.11. Posibles ejes de investigación
+
+- [ ] Redes eléctricas y perturbaciones geomagnéticas.
+- [ ] Infraestructura satelital y exposición a perturbaciones del entorno espacial.
+- [ ] Agricultura de precisión y degradación GNSS.
+- [ ] Perforación direccional y alteraciones magnéticas.
+- [ ] Aviación y afectaciones de comunicaciones, navegación y radiación.
+- [ ] Exposición diferencial entre empresas.
+- [ ] Alertas, anticipación y percepción de riesgo sin interrupciones efectivas.
+- [ ] Evaluar ductos como línea complementaria de menor prioridad.
+
+Estos ejes deberán compararse, no implementarse necesariamente.
+
+### 11.12. Productos de intercambio entre ambas líneas
+
+Los siguientes archivos constituyen una propuesta de organización. Los nombres y formatos podrán adaptarse a la estructura del repositorio.
+
+| Archivo | Responsable | Contenido |
+|---|---|---|
+| `physical_data_inventory.csv` | Datos científicos | Inventario de variables físicas. |
+| `physical-data-inventory.md` | Datos científicos | Explicación de variables, fuentes y decisiones. |
+| `physical_events.csv` | Datos científicos | Catálogo preliminar de episodios físicos. |
+| `companies.csv` | Luis | Inventario empresarial y exposición. |
+| `documented_events.csv` | Luis | Eventos y afectaciones tecnológicas documentadas. |
+| `financial_coverage.csv` | Luis | Disponibilidad efectiva de información financiera. |
+| `event_links.csv` | Ambos | Correspondencias entre episodios físicos y registros documentales. |
+| `feasibility_matrix.csv` | Ambos | Evaluación conjunta de los ejes candidatos. |
+
+No se requiere construir una base de datos relacional ni una infraestructura compleja.
+
+### 11.13. Matriz de evaluación de viabilidad
+
+Para cada eje candidato evaluar:
+
+- [ ] Fundamento físico del mecanismo.
+- [ ] Relevancia tecnológica.
+- [ ] Relevancia económica potencial.
+- [ ] Calidad de la evidencia documental.
+- [ ] Indicadores físicos disponibles.
+- [ ] Empresas elegibles.
+- [ ] Empresas comparables.
+- [ ] Cobertura histórica conjunta.
+- [ ] Resolución temporal.
+- [ ] Cantidad efectiva de episodios.
+- [ ] Variabilidad financiera habitual.
+- [ ] Magnitud económicamente plausible del efecto.
+- [ ] Capacidad estadística preliminar de detección.
+- [ ] Limitaciones de identificación.
+- [ ] Complejidad de implementación.
+
+No construir una puntuación ponderada sin justificación. Mantener las dimensiones separadas para facilitar la discusión.
+
+### 11.14. Plan de acción actualizado
+
+| Etapa | Datos científicos | Información empresarial y financiera | Producto conjunto |
+|---|---|---|---|
+| 1. Inventarios | Documentar variables, fuentes y criterios de descarga. | Organizar empresas, eventos y referencias. | Inventarios completos. |
+| 2. Ampliación selectiva | Evaluar y recopilar variables adicionales relevantes. | Comprobar y obtener información financiera. | Cobertura efectiva de datos. |
+| 3. Caracterización | Analizar indicadores y construir catálogo de episodios. | Evaluar exposición, comparabilidad y comportamiento financiero habitual. | Diagnósticos preliminares. |
+| 4. Integración | Validar interpretación física y correspondencia de eventos. | Cruzar episodios con empresas y datos financieros. | Matriz de viabilidad. |
+| 5. Delimitación | Evaluar pertinencia física de los ejes. | Evaluar relevancia económica y viabilidad estadística. | Pregunta definitiva y marco econométrico. |
+
+Criterios para concluir la etapa exploratoria:
+
+- [ ] Contar con inventarios de información suficientemente documentados.
+- [ ] Identificar mecanismos físicos y económicos justificables.
+- [ ] Contar con cobertura financiera efectiva para las empresas candidatas.
+- [ ] Conocer la cantidad de episodios utilizables.
+- [ ] Evaluar preliminarmente la potencia estadística.
+- [ ] Identificar y documentar las principales limitaciones.
+- [ ] Seleccionar un eje principal de investigación.
+- [ ] Evaluar si algún eje complementario aporta suficiente valor sin aumentar excesivamente la carga de trabajo.
+- [ ] Registrar las alternativas descartadas y las razones correspondientes.
+- [ ] Definir la pregunta, hipótesis, muestra, variables y metodología definitiva.
+
+**Principio rector:** ampliar las posibilidades durante la exploración para delimitar mejor el proyecto definitivo, no para aumentar innecesariamente su complejidad.

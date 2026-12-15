@@ -666,3 +666,392 @@ Este documento constituye un registro de las ideas, hipótesis, inquietudes y al
 Su propósito no es establecer anticipadamente todas las actividades que deberán realizarse ni comprometer la implementación de todas las metodologías consideradas.
 
 Por el contrario, busca proporcionar un marco de referencia que nos permita organizar el análisis exploratorio, reconocer las implicaciones de nuestras decisiones y delimitar progresivamente una pregunta de investigación que pueda responderse de manera rigurosa con los recursos y la información disponibles.
+
+---
+
+## 12. Actualización de la investigación: ampliación del fenómeno físico y evaluación conjunta de viabilidad
+
+**Fecha: 14 de diciembre de 2026**
+
+### 12.1. Resultados de la investigación documental
+
+Como parte de la etapa de recopilación de información, realizamos una investigación documental orientada a identificar tecnologías susceptibles a perturbaciones geomagnéticas, empresas potencialmente expuestas y antecedentes históricos de afectaciones operativas.
+
+Los resultados completos se encuentran en los siguientes documentos:
+
+- `deep-research-report-referenced.md`: reporte de investigación documental con referencias bibliográficas autónomas.
+- `references.csv`: inventario estructurado de las referencias utilizadas.
+- `reference-verification.md`: registro del estado de verificación de las fuentes, correcciones y limitaciones documentales.
+
+La investigación permitió identificar inicialmente 14 empresas cotizadas y 14 registros documentales de eventos y afectaciones tecnológicas. Estos últimos no corresponden necesariamente a 14 episodios físicos independientes, dado que una misma tormenta puede ocasionar múltiples afectaciones y aparecer en varios registros.
+
+Uno de los principales resultados es que existen mecanismos de transmisión económicamente plausibles en industrias que no habíamos considerado inicialmente. La exposición al fenómeno no se limita a empresas de telecomunicaciones o a empresas clasificadas dentro del sector tecnológico.
+
+| Industria | Empresas candidatas | Mecanismo de afectación |
+|---|---|---|
+| Redes eléctricas | Public Service Enterprise Group (PEG), Hydro One (H), Fortis (FTS) | Corrientes geomagnéticamente inducidas en infraestructura eléctrica. |
+| Comunicaciones e infraestructura satelital | Iridium (IRDM), Globalstar (GSAT), Viasat (VSAT), Telesat (TSAT) | Arrastre atmosférico, anomalías electrónicas y degradación de servicios. |
+| Agricultura de precisión | Deere & Company (DE) | Degradación de señales GNSS utilizadas en sistemas de posicionamiento y guiado. |
+| Perforación direccional | Halliburton (HAL), SLB (SLB) | Perturbaciones del campo magnético que afectan la precisión de instrumentos de orientación. |
+| Aviación | United Airlines (UAL), Delta Air Lines (DAL), Alaska Air Group (ALK) | Interferencias en comunicaciones, navegación y exposición a radiación. |
+| Oleoductos y gasoductos | Enbridge (ENB) | Corrientes inducidas y alteraciones en sistemas de protección catódica. |
+
+Estas empresas constituyen un universo preliminar de investigación, no una muestra definitiva.
+
+La calidad de la evidencia documental tampoco es homogénea. En algunos casos existen afectaciones históricas de la propia empresa o de sus productos; en otros, únicamente existe evidencia de susceptibilidad de la tecnología utilizada o reconocimiento corporativo de determinados riesgos.
+
+Por ello, será importante mantener separadas tres dimensiones:
+
+- La susceptibilidad física y tecnológica de la empresa.
+- La relevancia económica potencial de dicha susceptibilidad.
+- La calidad de la evidencia documental disponible.
+
+Una empresa con mayor documentación sobre interrupciones no necesariamente presenta una exposición superior a otra empresa para la cual no encontramos registros públicos de afectaciones.
+
+Asimismo, algunos casos documentados corresponden a empresas privadas, operadores estatales o entidades que no cotizaban públicamente en el momento del evento. Aunque estos casos no puedan incorporarse directamente al análisis financiero, siguen siendo útiles para fundamentar los mecanismos físicos y económicos de exposición.
+
+### 12.2. Ampliación del marco conceptual: de tormentas geomagnéticas a clima espacial
+
+Otro hallazgo importante de la investigación es que las afectaciones tecnológicas identificadas pueden originarse en distintos fenómenos físicos relacionados con la actividad solar.
+
+En el planteamiento inicial utilizábamos el término "tormentas geomagnéticas" como una denominación general de los fenómenos que podrían producir interferencias tecnológicas. Sin embargo, la investigación documental permitió reconocer que esta denominación resulta insuficiente para describir todos los mecanismos encontrados.
+
+Dentro del clima espacial podemos distinguir, entre otros, los siguientes fenómenos:
+
+| Fenómeno | Caracterización general | Posibles afectaciones |
+|---|---|---|
+| Tormentas geomagnéticas (G) | Perturbaciones de la magnetosfera terrestre. | Corrientes inducidas, alteraciones ionosféricas, perturbaciones magnéticas y arrastre orbital. |
+| Tormentas de radiación solar (S) | Incrementos en los flujos de protones solares energéticos. | Exposición a radiación, afectaciones electrónicas y absorción de señales de radio en regiones polares. |
+| Fulguraciones solares y apagones de radio (R) | Incrementos de radiación electromagnética solar y alteraciones en la ionosfera. | Interferencias en comunicaciones de alta frecuencia y otras afectaciones ionosféricas. |
+| Otros procesos asociados al clima espacial | Por ejemplo, variaciones en poblaciones de electrones energéticos. | Carga eléctrica y anomalías en componentes satelitales. |
+
+Estos fenómenos pueden tener un origen solar común y coexistir temporalmente, pero no son físicamente equivalentes.
+
+Por ejemplo, algunos casos documentados de modificaciones de rutas aéreas estuvieron relacionados principalmente con tormentas de radiación solar o apagones de radio, y no necesariamente con tormentas geomagnéticas.
+
+Esto modifica parcialmente nuestro planteamiento inicial. Si restringimos desde ahora la investigación a un único indicador geomagnético, podríamos excluir eventos relevantes para algunas de las tecnologías identificadas o atribuir incorrectamente una afectación a un mecanismo físico diferente del que realmente la produjo.
+
+En consecuencia, consideramos conveniente ampliar provisionalmente el marco conceptual hacia el estudio del clima espacial y sus posibles consecuencias económicas y financieras.
+
+Esta ampliación corresponde exclusivamente a la etapa exploratoria. No implica que el proyecto definitivo tenga que incorporar simultáneamente todos estos fenómenos.
+
+### 12.3. Posibilidades de agrupación de fenómenos físicos
+
+La distinción entre fenómenos físicos no necesariamente obliga a estudiar cada uno mediante una metodología completamente independiente.
+
+Desde una perspectiva económica, distintos fenómenos pueden producir consecuencias similares sobre una misma tecnología.
+
+Por ejemplo, una aerolínea podría modificar sus rutas debido a distintos tipos de perturbaciones que comprometan sus comunicaciones. Aunque los mecanismos físicos sean diferentes, las consecuencias económicas podrían manifestarse mediante mayores costos de combustible, retrasos o cambios en la capacidad operativa.
+
+Por ello, identificamos distintas posibilidades:
+
+1. **Estudiar los fenómenos por separado.** Permitiría conservar una interpretación física más clara, aunque podría reducir el número de episodios disponibles para cada análisis.
+
+2. **Agruparlos como eventos relevantes de clima espacial.** Podría incrementar el número de episodios estudiados, pero introducir heterogeneidad física y económica que diluya el efecto de interés.
+
+3. **Agruparlos según el mecanismo tecnológico de afectación.** Permitiría considerar conjuntamente distintos fenómenos cuando exista una justificación física y económica para hacerlo.
+
+4. **Construir un indicador compuesto de actividad.** Aunque es una posibilidad metodológica, inicialmente no parece necesario agregar variables mediante ponderaciones o métodos de reducción de dimensionalidad cuya interpretación económica podría resultar ambigua.
+
+La tercera alternativa resulta particularmente interesante porque conecta la selección de variables físicas con la naturaleza de las empresas estudiadas.
+
+No obstante, la pertinencia de cada agrupación deberá evaluarse durante el análisis exploratorio.
+
+También será necesario considerar que distintos fenómenos pueden ocurrir dentro de un mismo episodio solar. Por lo tanto, ampliar el universo de fenómenos no necesariamente incrementará proporcionalmente la cantidad de observaciones independientes.
+
+El objetivo no será maximizar el número de eventos, sino identificar aquellos que aporten información relevante sobre el mecanismo económico estudiado.
+
+### 12.4. Estado actual de la información física
+
+Hasta el momento, se han recopilado datos horarios procedentes de NASA/GSFC OMNIWeb, correspondientes al producto OMNI 2.
+
+La información se encuentra organizada en dos conjuntos:
+
+- `datos/omni_tormentas/`: 19 archivos correspondientes a tormentas o grupos de tormentas seleccionados inicialmente.
+- `datos/omni_tormentas_continuo/`: cinco archivos con observaciones horarias continuas desde el 1 de enero de 1998 hasta el 1 de agosto de 2026.
+
+Las variables disponibles incluyen:
+
+| Variable | Interpretación preliminar |
+|---|---|
+| B | Campo magnético interplanetario; definición exacta pendiente de confirmar. |
+| Temperatura | Temperatura del plasma del viento solar. |
+| Densidad | Densidad del viento solar. |
+| Velocidad | Velocidad del viento solar. |
+| Dst | Índice de perturbación geomagnética asociado principalmente a la corriente anular magnetosférica. |
+| AE | Índice de actividad de los electrojets aurorales. |
+
+La revisión de calidad realizada por el equipo el 13 de diciembre reportó:
+
+- 250 560 observaciones horarias consecutivas, sin duplicados ni huecos temporales.
+- Ausencia de valores de relleno identificados en Dst y AE.
+- Valores de Dst comprendidos entre −422 y 77 nT.
+- Presencia de valores de relleno en algunas variables del viento solar.
+- Coincidencia exacta de Dst en las 2 520 horas compartidas entre la serie continua y la selección inicial de tormentas.
+
+Estos resultados corresponden a las validaciones reportadas por el equipo y deberán quedar respaldados por sus respectivos scripts y documentación.
+
+La existencia de una serie continua es especialmente valiosa porque permite investigar criterios alternativos de selección de episodios, sin restringirnos a las tormentas inicialmente descargadas.
+
+Un ejemplo relevante es el episodio de afectación a satélites Starlink de febrero de 2022. A pesar de haber producido consecuencias operativas importantes, estuvo asociado a actividad geomagnética relativamente modesta y no aparece entre los 19 archivos seleccionados inicialmente.
+
+Esto refuerza la necesidad de conocer los criterios utilizados para dicha selección y evaluar si estos son adecuados para los distintos mecanismos tecnológicos identificados.
+
+### 12.5. Inventario y posible ampliación de variables físicas
+
+Antes de ampliar las descargas, necesitamos documentar las variables que ya tenemos, su significado físico, sus unidades, sus fuentes y las razones por las cuales fueron seleccionadas.
+
+Esta tarea permitirá distinguir entre variables que describen las condiciones físicas que originan las perturbaciones y variables que caracterizan sus consecuencias sobre el entorno terrestre y espacial.
+
+Por ejemplo, Dst y AE representan aspectos diferentes de la actividad geomagnética. Una perturbación importante en regiones aurorales no necesariamente se manifiesta mediante una variación proporcional de Dst.
+
+Por ello, no debemos considerar ambos índices como mediciones intercambiables de un mismo fenómeno.
+
+A partir de la investigación documental, contemplamos evaluar las siguientes familias de variables:
+
+| Familia | Indicadores candidatos | Motivación |
+|---|---|---|
+| Actividad geomagnética | Dst, AE, Kp, ap, Hp60, ap60 | Caracterizar distintas dimensiones e intensidades de perturbación geomagnética. |
+| Radiación solar | Flujos de protones energéticos | Identificar episodios relevantes para radiación y comunicaciones polares. |
+| Radiación electromagnética solar | Flujo de rayos X | Identificar fulguraciones y episodios de apagones de radio. |
+| Entorno de partículas | Flujos de electrones energéticos | Explorar mecanismos de carga y anomalías satelitales. |
+| Viento solar | B, Bz, velocidad, densidad, presión dinámica | Caracterizar condiciones asociadas al origen de las perturbaciones. |
+| Actividad solar y termosfera | F10.7 y, eventualmente, indicadores de densidad atmosférica | Explorar mecanismos relacionados con arrastre orbital. |
+| Perturbaciones locales | Variaciones del campo magnético, dB/dt, campo geoeléctrico | Explorar indicadores más próximos a afectaciones de redes eléctricas, ductos y perforación. |
+| Perturbaciones ionosféricas | TEC, ROTI e indicadores de centelleo | Explorar mecanismos relacionados con GNSS. |
+
+La inclusión de estas variables no representa un compromiso de descarga o implementación.
+
+Inicialmente se priorizarán indicadores generales con cobertura histórica extensa y acceso sencillo. Los indicadores especializados se considerarán únicamente cuando aporten información relevante para alguno de los mecanismos candidatos.
+
+También deberá reconocerse que algunos indicadores son transformaciones relacionadas, como Kp y ap, o Hp60 y ap60. Su incorporación simultánea no necesariamente proporciona información independiente.
+
+Se preparó una solicitud específica para construir el inventario científico utilizando el contexto, los archivos y los procedimientos de validación existentes:
+
+`solicitud-inventario-datos-fisicos-claude.md`
+
+### 12.6. Correspondencia entre indicadores físicos y mecanismos tecnológicos
+
+Una consideración fundamental que surge de la investigación es que la intensidad general de un fenómeno físico no necesariamente representa la intensidad de la perturbación experimentada por una tecnología determinada.
+
+Por ejemplo, el índice Dst puede ser útil para caracterizar tormentas geomagnéticas, pero las corrientes inducidas en una red eléctrica dependen también de variaciones locales del campo magnético, de las características del subsuelo y de la infraestructura.
+
+De manera similar, el arrastre experimentado por un satélite depende de su órbita y características físicas, además de las condiciones geomagnéticas generales.
+
+Por ello, necesitamos construir una correspondencia preliminar entre indicadores físicos, mecanismos tecnológicos y empresas.
+
+| Mecanismo | Indicadores generales candidatos | Información específica complementaria |
+|---|---|---|
+| Corrientes geomagnéticamente inducidas | AE, Kp, Hp60, Dst | Variaciones magnéticas locales y campo geoeléctrico. |
+| Arrastre orbital | ap, ap60, Dst | Densidad termosférica, altitud orbital y F10.7. |
+| Anomalías electrónicas satelitales | Actividad geomagnética y flujos de partículas | Flujos de electrones y protones por energía. |
+| Degradación GNSS | Kp, AE, Hp60 | Indicadores de perturbación ionosférica. |
+| Interferencias en comunicaciones aeronáuticas | AE, Kp, protones y rayos X | Absorción ionosférica y avisos operativos. |
+| Alteraciones en perforación direccional | AE, Kp, Hp60 | Mediciones locales del campo magnético. |
+
+Estas correspondencias son hipótesis de trabajo que deberán revisarse desde la perspectiva física.
+
+No pretendemos construir modelos físicos detallados para cada industria. La finalidad es identificar qué indicadores disponibles pueden funcionar como aproximaciones razonables de las perturbaciones tecnológicas que nos interesa estudiar.
+
+### 12.7. Utilización de eventos documentados para orientar el análisis físico
+
+Los eventos históricos recopilados durante la investigación documental pueden servir como puntos de referencia para caracterizar las series físicas.
+
+Algunos casos particularmente interesantes son:
+
+- Halloween de 2003: coexistencia de distintos fenómenos solares y múltiples afectaciones tecnológicas.
+- Aviación polar en 2005 y 2012: importancia de las tormentas de radiación solar.
+- Starlink en febrero de 2022: afectaciones orbitales durante actividad geomagnética relativamente modesta.
+- Suecia en abril de 2023: afectación a infraestructura eléctrica y atribución geomagnética retrospectiva.
+- Tormenta Gannon en mayo de 2024: afectaciones GNSS, medidas preventivas y disponibilidad de alertas públicas.
+
+También existen antecedentes anteriores a 1998, como Québec en 1989 y Anik en 1994, que pueden utilizarse para fundamentar mecanismos físicos y económicos, aunque estén fuera de nuestra cobertura actual.
+
+La propuesta consiste en examinar el comportamiento de los distintos indicadores físicos alrededor de estos casos, identificando cuáles parecen representar mejor los mecanismos documentados.
+
+Este análisis deberá realizarse independientemente de los rendimientos bursátiles de las empresas.
+
+Los eventos documentados tampoco deberán utilizarse como si constituyeran una muestra representativa de todas las afectaciones tecnológicas. La disponibilidad de documentación puede favorecer eventos particularmente severos o empresas de mayor visibilidad pública.
+
+Por ello, estos casos servirán principalmente para orientar la interpretación física y justificar posibles criterios de selección. El catálogo de episodios utilizado posteriormente para la investigación econométrica deberá construirse de manera reproducible a partir de las series físicas disponibles.
+
+### 12.8. Nuevas consideraciones temporales y econométricas
+
+La coexistencia de distintos fenómenos de clima espacial introduce nuevas consideraciones respecto a la dimensión temporal de la investigación.
+
+Las fulguraciones, las partículas energéticas y las perturbaciones geomagnéticas pueden manifestarse en momentos diferentes, incluso cuando forman parte de un mismo episodio de actividad solar.
+
+Esto significa que un movimiento financiero anterior al mínimo de Dst podría representar una reacción a otro fenómeno físico ya ocurrido, en lugar de una anticipación de la tormenta geomagnética.
+
+Por ello, será importante distinguir, cuando exista información suficiente:
+
+- Inicio y máximo de intensidad de cada fenómeno físico.
+- Publicación de alertas o pronósticos.
+- Ocurrencia de afectaciones tecnológicas.
+- Divulgación pública de dichas afectaciones.
+- Publicación de estudios retrospectivos.
+
+La ventana inicial de tres días antes y después deberá reevaluarse según la naturaleza del fenómeno seleccionado.
+
+Además, si estudiamos exclusivamente perturbaciones geomagnéticas, la ocurrencia simultánea de otros fenómenos solares podría constituir una fuente adicional de confusión en la interpretación del efecto estimado.
+
+También deberá revisarse la construcción de ventanas placebo. Un periodo sin tormentas geomagnéticas no necesariamente constituye un periodo sin actividad relevante de clima espacial.
+
+Si eventualmente se agrupan fenómenos, será necesario documentar sus coincidencias y evitar contabilizar varias afectaciones de un mismo episodio como observaciones independientes.
+
+Estas consideraciones no requieren necesariamente modelos econométricos más complejos. En muchos casos podrán abordarse mediante una delimitación más cuidadosa de los eventos y las ventanas de estudio.
+
+### 12.9. Estrategia de trabajo entre las dos líneas de investigación
+
+Hasta ahora, la recopilación de información física y la investigación empresarial han avanzado de manera relativamente independiente.
+
+La siguiente etapa consistirá en coordinar ambas líneas, utilizando los mecanismos tecnológicos de afectación como punto de conexión.
+
+#### Línea de investigación física
+
+Sus objetivos inmediatos serán:
+
+- Construir el inventario de datos físicos disponibles.
+- Documentar los criterios de selección de las variables y tormentas inicialmente descargadas.
+- Evaluar la utilidad de cada indicador respecto a los mecanismos tecnológicos identificados.
+- Considerar una ampliación selectiva de las variables disponibles.
+- Caracterizar la distribución, intensidad, duración y frecuencia de los fenómenos.
+- Estudiar la coincidencia y dependencia temporal entre indicadores.
+- Examinar el comportamiento de las variables alrededor de los eventos documentados.
+- Proponer criterios preliminares y reproducibles de identificación de episodios físicos.
+
+El resultado esperado es contar con series documentadas y un catálogo de episodios que pueda utilizarse posteriormente en el análisis financiero.
+
+#### Línea de investigación empresarial y financiera
+
+
+Sus objetivos inmediatos serán:
+
+- Estructurar el inventario de las 14 empresas candidatas.
+- Documentar su exposición tecnológica, geográfica u orbital.
+- Evaluar la relevancia económica potencial de las afectaciones.
+- Identificar cambios históricos en la exposición y medidas de mitigación.
+- Verificar las referencias documentales prioritarias.
+- Organizar los eventos y afectaciones históricas identificados.
+- Evaluar y comprobar la disponibilidad efectiva de precios, volumen y otras variables financieras.
+- Revisar la continuidad bursátil, liquidez y comparabilidad entre empresas.
+- Caracterizar preliminarmente el comportamiento financiero habitual de los activos.
+
+El resultado esperado es contar con empresas cuya inclusión pueda justificarse independientemente de su comportamiento bursátil durante los eventos.
+
+### 12.10. Integración y análisis exploratorio conjunto
+
+La integración de ambas líneas se realizará mediante tres cruces consecutivos.
+
+#### Primer cruce: coherencia física, tecnológica y económica
+
+Construiremos una correspondencia entre indicadores físicos, tecnologías susceptibles y empresas.
+
+Esto permitirá determinar si contamos con una medición razonablemente adecuada del fenómeno que podría afectar las operaciones de cada empresa.
+
+#### Segundo cruce: series físicas y eventos documentados
+
+Examinaremos los indicadores alrededor de los casos de afectaciones tecnológicas identificados.
+
+El objetivo será comprender la relación entre la intensidad medida, el tipo de fenómeno y las consecuencias operativas documentadas.
+
+Este cruce también permitirá identificar eventos cuya atribución física sea ambigua, corresponda a otro fenómeno o no pueda establecerse por falta de información temporal.
+
+#### Tercer cruce: episodios físicos y disponibilidad financiera
+
+Una vez caracterizados los episodios, evaluaremos cuáles pueden estudiarse conjuntamente con la información financiera disponible.
+
+Para cada empresa será necesario considerar:
+
+- Periodo efectivo de cotización.
+- Cobertura histórica de los precios.
+- Periodo durante el cual existe la exposición tecnológica relevante.
+- Resolución temporal disponible.
+- Calendario y horarios de negociación.
+- Disponibilidad de observaciones anteriores y posteriores al episodio.
+
+La cantidad efectiva de episodios utilizables deberá determinarse a partir de la intersección de estas dimensiones.
+
+No será suficiente conocer el número total de tormentas o la extensión histórica de los precios.
+
+### 12.11. Posibles ejes de investigación derivados de los nuevos hallazgos
+
+A partir de la investigación documental y de la ampliación conceptual del fenómeno físico, surgen distintos ejes candidatos.
+
+| Eje | Pregunta que podría motivar |
+|---|---|
+| Redes eléctricas | ¿Existe una respuesta financiera asociada a perturbaciones geomagnéticas relevantes para infraestructura de transmisión? |
+| Operadores satelitales | ¿Presentan las empresas propietarias de infraestructura espacial una respuesta diferencial ante perturbaciones que comprometen sus activos? |
+| Aviación | ¿Los episodios de clima espacial relevantes para comunicaciones y navegación modifican el comportamiento financiero de aerolíneas expuestas? |
+| Agricultura de precisión | ¿Las perturbaciones que degradan sistemas GNSS tienen consecuencias financieras observables para empresas vinculadas con estas tecnologías? |
+| Perforación direccional | ¿Las perturbaciones magnéticas relevantes para instrumentos de orientación tienen consecuencias financieras sobre empresas de servicios petroleros? |
+| Exposición diferencial | ¿Se modifica la relación habitual entre empresas con distintos grados de exposición a un mismo mecanismo tecnológico? |
+| Alertas y expectativas | ¿Existe una respuesta financiera a la información sobre riesgos de clima espacial, incluso sin interrupciones efectivas? |
+
+Estos ejes complementan las orientaciones generales planteadas en la sección 10.
+
+No se pretende desarrollar todos ellos. Será posible seleccionar uno como eje principal y, únicamente si la disponibilidad de información y la carga de trabajo lo justifican, incorporar algún análisis complementario.
+
+### 12.12. Matriz de viabilidad y actualización del plan de acción
+
+El producto final de la etapa exploratoria será una evaluación conjunta de la viabilidad de los diferentes ejes candidatos.
+
+Para ello, proponemos organizar una matriz que permita comparar:
+
+- Mecanismo físico y tecnológico.
+- Indicadores disponibles y pertinencia de su utilización.
+- Empresas candidatas y comparables.
+- Calidad de la evidencia documental.
+- Relevancia económica potencial.
+- Cobertura física y financiera conjunta.
+- Resolución temporal.
+- Cantidad de episodios utilizables.
+- Variabilidad financiera habitual.
+- Posibles limitaciones de identificación y potencia estadística.
+- Complejidad de implementación.
+
+No es necesario agregar estas dimensiones en un sistema numérico de puntuación. Su conservación por separado permitirá justificar las decisiones de delimitación de manera más transparente.
+
+El plan de acción actualizado consiste en:
+
+1. Completar los inventarios físicos, empresariales y documentales.
+2. Ampliar selectivamente las fuentes y variables disponibles.
+3. Realizar los análisis exploratorios físicos y financieros correspondientes.
+4. Integrar ambas líneas mediante los cruces descritos anteriormente.
+5. Comparar la viabilidad de los distintos ejes candidatos.
+6. Seleccionar la pregunta principal de investigación.
+7. Definir las hipótesis, muestra, variables, ventanas de estudio y metodología econométrica.
+
+Durante esta etapa, la selección deberá fundamentarse en la plausibilidad física y económica, la disponibilidad de información y la capacidad estadística del diseño, no en la búsqueda de especificaciones que produzcan resultados significativos.
+
+Las alternativas metodológicas planteadas en las secciones anteriores continúan siendo relevantes. Sin embargo, su aplicación permanecerá condicionada a los resultados de esta evaluación conjunta.
+
+### 12.13. Estado de las referencias y limitaciones documentales
+
+La revisión bibliográfica posterior a la investigación permitió recuperar 75 URLs originales y añadir una referencia adicional, obteniendo un inventario de 76 entradas bibliográficas.
+
+De estas:
+
+- 11 corresponden a fuentes primarias reconsultadas.
+- Una corresponde a una fuente secundaria reconsultada.
+- Seis fueron verificadas parcialmente.
+- 57 fueron recuperadas sin una nueva consulta independiente.
+- Una presentó problemas de acceso.
+
+La disponibilidad de referencias bibliográficas portables mejora la trazabilidad de la investigación, pero no implica que todas las afirmaciones hayan sido verificadas exhaustivamente.
+
+No será necesario revisar inmediatamente todas las referencias. Se priorizarán aquellas que fundamenten los mecanismos, empresas y eventos correspondientes a los ejes finalmente seleccionados.
+
+También permanece pendiente la comprobación efectiva de las fuentes financieras, incluyendo cobertura individual de los activos, licencias, liquidez y disponibilidad de información intradía.
+
+Por tanto, los resultados actuales permiten justificar la continuación de la etapa exploratoria, pero todavía no establecen la viabilidad estadística definitiva del proyecto.
+
+---
+
+**Conclusión de esta actualización**
+
+La investigación documental permitió ampliar nuestro entendimiento del fenómeno físico y reconocer mecanismos económicos que no habíamos contemplado inicialmente.
+
+El siguiente objetivo consiste en identificar la intersección entre los fenómenos que podemos medir adecuadamente, las tecnologías cuya susceptibilidad podemos justificar y las empresas para las cuales contamos con información financiera suficiente.
+
+La ampliación del universo de posibilidades no deberá traducirse necesariamente en una ampliación del alcance definitivo. Por el contrario, deberá proporcionarnos mejores elementos para delimitar un proyecto sencillo, económicamente fundamentado y metodológicamente riguroso.
