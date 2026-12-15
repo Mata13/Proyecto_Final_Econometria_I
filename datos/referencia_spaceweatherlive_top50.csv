@@ -1,0 +1,22 @@
+# Fuente: SpaceWeatherLive, "Top 50 geomagnetic storms" (Dst de WDC for Geomagnetism, Kyoto; Ap de GFZ Potsdam),
+# https://www.spaceweatherlive.com/en/auroral-activity/top-50-geomagnetic-storms.html , consultado el 2026-12-13.
+# Se transcriben solo las filas de 1998 a 2026 (el periodo de los datos OMNI). La tabla es el top 50 histórico:
+# su fila 50 es de -268 nT, así que tormentas entre -200 y -268 nT no aparecen y no se pueden contrastar aquí.
+fecha,dst_min_nT
+2000-04-06,-291
+2000-04-07,-292
+2000-07-15,-289
+2000-07-16,-300
+2001-03-31,-387
+2001-04-11,-271
+2001-11-06,-292
+2003-10-29,-350
+2003-10-30,-383
+2003-10-31,-307
+2003-11-20,-422
+2003-11-21,-309
+2004-11-08,-374
+2024-05-10,-351
+2024-05-11,-412
+2024-10-10,-299
+2024-10-11,-335
