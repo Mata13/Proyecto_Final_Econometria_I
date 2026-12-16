@@ -1,6 +1,8 @@
 # Bitácora de investigación
 
-**15 de diciembre de 2026 — Estado del proyecto después de la reunión**
+**Actualización: 16 de diciembre de 2026 — Cierre documental provisional y preparación financiera**
+
+Se conservan los acuerdos de la reunión del 15 de diciembre; esta actualización registra avances y la secuencia de trabajo, sin fijar muestra ni metodología.
 
 ## Lo que ya acordamos
 
@@ -14,9 +16,13 @@
 
 Contamos con dos conjuntos de datos horarios de OMNI 2: 19 archivos de tormentas seleccionadas y cinco archivos de una serie continua del 1 de enero de 1998 al 1 de agosto de 2026. Ya se realizó una revisión exploratoria de los datos; falta completar su documentación y comprobar la cobertura de los eventos encontrados en la investigación empresarial.
 
-La [investigación documental](investigacion_empresas_candidatas/README.md) identificó 14 empresas cotizadas candidatas y 14 registros de eventos o afectaciones. Algunos registros pertenecen a una misma tormenta. Estos antecedentes nos ayudarán a justificar la exposición y orientar la adquisición física; todavía no constituyen la muestra definitiva. Las referencias prioritarias se verificarán conforme delimitemos la investigación.
+La [investigación documental](investigacion_empresas_candidatas/README.md) inicial identificó 14 candidatos y 14 registros de eventos o afectaciones, algunos pertenecientes a una misma tormenta. Concluimos la investigación complementaria de los 15 episodios pendientes: sus CSV contienen 46 registros de afectaciones, observaciones, mediciones y medidas preventivas; 31 relaciones entre entidades y candidatos; y 37 combinaciones candidato–evento preevaluadas. No son eventos independientes ni pérdidas económicas comprobadas.
 
-Ahora estamos completando la adquisición y revisión de la información física y financiera. Las actividades de cada integrante se encuentran en el [itinerario](itinerario.md).
+La complementaria aporta contrastes de CMP con y sin impacto conocido, mediciones en Gasum y degradación de servicios WAAS. Los vínculos bursátiles incluyen matrices históricas, accionistas minoritarios, contratistas y comparables: no todos son operadores afectados. No se localizaron pérdidas monetarias específicas verificables de los candidatos en esos 15 episodios; sólo constan muestras puntuales de precios de RKLB y RTX, sin ventanas completas comprobadas. Parte de las fuentes requiere relectura del original.
+
+Consolidamos el [universo empresarial](investigacion_empresas_candidatas/empresas_candidatas.csv): 14 candidatos iniciales y 16 complementarios, tres coincidencias (IRDM, SLB y ENB) y separación de United histórica y actual dan 28 registros de identidad bursátil. Se conservan emisores históricos, instrumentos pendientes de identificar y casos no elegibles para sus eventos; no es la muestra definitiva. Las referencias e inventarios originales permanecen independientes.
+
+Iniciamos la etapa de investigación de fuentes y disponibilidad financiera con el inventario y el [procedimiento de trabajo](../codigo/financiero/README.md) preparados; las consultas, comprobaciones y descargas todavía están pendientes. Revisaremos los proveedores ya reportados, después Yahoo Finance mediante yfinance para identidades claras y alternativas cuando falte cobertura. Priorizaremos series diarias continuas, precios ajustados, volumen y acciones corporativas, con historia previa suficiente cuando sea posible y revisión de acceso y redistribución. El código financiero futuro se agrupará en `codigo/financiero/`; adquisición y diagnóstico serán scripts separados y los notebooks se dedicarán principalmente a exploración. Las actividades de cada integrante se encuentran en el [itinerario](itinerario.md).
 
 ## Lo que definiremos después del cruce de datos
 

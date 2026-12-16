@@ -1,19 +1,24 @@
 # Itinerario de trabajo
 
-Por ahora vamos a completar lo que tenemos de datos físicos y bursátiles, y a cruzar los eventos que cada uno encontró. Con eso podremos decidir juntos qué empresas, fenómenos y métodos vale la pena estudiar.
+Por ahora vamos a completar la documentación física, investigar las fuentes financieras y comprobar qué series podemos adquirir. Después cruzaremos ambas líneas para decidir juntos qué empresas, fenómenos y métodos vale la pena estudiar.
 
 ## Datos físicos — Marco
 
 - [ ] Terminar los README de las dos carpetas de OMNI siguiendo las [instrucciones de documentación](../datos/instrucciones_documentacion_datos.md).
-- [ ] Comparar las tormentas que ya se tienen con los [eventos de la investigación documental](investigacion_empresas_candidatas/eventos_documentados_investigacion_empresas.md). Revisar cuáles ya están cubiertos por la serie continua y conseguir los datos físicos relevantes que falten.
+- [ ] Comparar las tormentas que ya se tienen con los [eventos de la investigación documental](investigacion_empresas_candidatas/investigacion_inicial/eventos_documentados_investigacion_empresas.md). Revisar cuáles ya están cubiertos por la serie continua y conseguir los datos físicos relevantes que falten.
 - [ ] Documentar las nuevas descargas de la misma manera que las anteriores. Si algún evento o variable no está disponible, anotarlo.
 
 ## Empresas y datos bursátiles — Luis
 
-- [ ] Descargar los precios de las empresas candidatas y de las nuevas que se identifiquen. Documentar la fuente, método y fecha de descarga, ticker, mercado, moneda, frecuencia, cobertura y ajustes de precios.
-- [ ] Revisar la calidad de las series: faltantes, duplicados, anomalías, discontinuidades y cambios de ticker o acciones corporativas. Distinguir días sin negociación de faltantes reales y documentar cualquier limpieza o procesamiento.
-- [ ] Revisar los eventos de la línea física que no aparecen en la investigación documental y buscar noticias, informes o fuentes que permitan identificar afectaciones y empresas relacionadas. Registrar también los casos en los que no se encuentre evidencia.
-- [ ] Preparar un reporte breve de disponibilidad bursátil para todas las empresas candidatas, con las fechas efectivamente cubiertas, frecuencia, problemas de calidad y limitaciones. Así podremos ver cuáles son utilizables y cuáles requieren más información.
+- [x] Concluir la [investigación documental complementaria](investigacion_empresas_candidatas/investigacion_complementaria/investigacion_documental_geomagnetica.md) de los 15 episodios pendientes, incluyendo mediciones, mitigaciones, incertidumbres y casos sin candidato bursátil directo.
+- [x] Consolidar el [inventario de empresas candidatas](investigacion_empresas_candidatas/empresas_candidatas.csv), conservando las identidades históricas, relaciones, referencias y limitaciones de ambas investigaciones.
+- [ ] Investigar las fuentes financieras: revisar proveedores ya identificados; después Yahoo Finance mediante yfinance y fuentes alternativas según cobertura. Evaluar fuentes especializadas o académicas para emisores históricos cuando el esfuerzo se justifique. Registrar acceso, licencias y condiciones de redistribución.
+- [ ] Comprobar preliminarmente la identidad de los instrumentos y la disponibilidad de precios diarios, ajustes, volumen y acciones corporativas. Registrar fuentes utilizables, limitaciones y cobertura preliminar, sin confundir muestras puntuales con series completas.
+- [ ] Implementar los procedimientos de descarga en `codigo/financiero/`, después de identificar fuentes utilizables; mantener adquisición y diagnóstico en scripts independientes y funciones reutilizables importables.
+- [ ] Descargar series financieras continuas, incluyendo historia previa suficiente cuando sea posible. Documentar fuente, método y fecha de descarga, ticker, mercado, moneda, frecuencia, cobertura y ajustes, respetando las condiciones de redistribución.
+- [ ] Validar la cobertura y calidad efectiva: faltantes, duplicados, anomalías, discontinuidades, cambios de ticker y acciones corporativas. Distinguir días sin negociación de faltantes reales y documentar el procesamiento. Preparar un reporte breve por candidato con fechas efectivas, problemas y limitaciones.
+- [ ] Realizar la exploración financiera inicial, principalmente en notebooks, para caracterizar rendimientos, volumen y variabilidad según los datos disponibles. Evaluar después intradía, opciones y volatilidad implícita si resultan pertinentes.
+- [ ] Preparar los resultados financieros y sus limitaciones para integrarlos con la información física en el trabajo de ambos.
 
 ## Trabajo de ambos
 

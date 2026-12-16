@@ -6,7 +6,7 @@ El proyecto busca investigar si las perturbaciones asociadas al clima espacial p
 
 Partimos de la idea de que las afectaciones tecnológicas, los costos operativos y los cambios en la percepción del riesgo pueden modificar las expectativas de los participantes del mercado y, por tanto, reflejarse en los precios de los activos financieros.
 
-Actualmente nos encontramos en una etapa de recopilación, documentación y análisis exploratorio de información física, empresarial y financiera. La delimitación definitiva de la investigación y la selección de la metodología econométrica se realizarán una vez evaluada la disponibilidad y compatibilidad de estos datos.
+Actualmente contamos con una exploración física inicial y hemos cerrado provisionalmente la investigación documental empresarial y consolidado sus candidatos. El siguiente paso es investigar las fuentes y comprobar la disponibilidad financiera; todavía no se han adquirido series bursátiles. La delimitación definitiva de la investigación y la selección de la metodología econométrica se realizarán una vez evaluada la disponibilidad y compatibilidad de estos datos.
 
 ## Organización del repositorio
 
@@ -35,19 +35,21 @@ Las alternativas planteadas en el borrador no constituyen necesariamente decisio
 
 ## Investigación documental empresarial
 
-La carpeta [`docs/investigacion_empresas_candidatas/`](docs/investigacion_empresas_candidatas/) contiene los resultados de la investigación documental realizada para identificar empresas potencialmente expuestas a fenómenos del clima espacial y antecedentes de afectaciones tecnológicas.
+La carpeta [`docs/investigacion_empresas_candidatas/`](docs/investigacion_empresas_candidatas/) conserva dos investigaciones independientes sobre exposición empresarial y antecedentes tecnológicos. La investigación inicial identificó 14 candidatos; la complementaria cubrió los 15 episodios pendientes de la línea física e identificó 16 candidatos históricos o actuales, incluido un caso no elegible para su evento. Estos conteos no son una muestra ni pérdidas empresariales comprobadas.
 
 Sus principales documentos son:
 
 - [`README.md`](docs/investigacion_empresas_candidatas/README.md): descripción general de la investigación documental y del contenido de la carpeta.
 
-- [`reporte_investigacion_empresas.md`](docs/investigacion_empresas_candidatas/reporte_investigacion_empresas.md): reporte de los mecanismos de afectación, empresas candidatas, antecedentes históricos y consideraciones sobre la viabilidad del análisis financiero.
+- [`investigacion_inicial/reporte_investigacion_empresas.md`](docs/investigacion_empresas_candidatas/investigacion_inicial/reporte_investigacion_empresas.md): mecanismos de afectación, 14 empresas candidatas, antecedentes históricos y consideraciones de viabilidad financiera.
 
-- [`eventos_documentados_investigacion_empresas.md`](docs/investigacion_empresas_candidatas/eventos_documentados_investigacion_empresas.md): inventario de eventos identificados en la investigación documental, fenómenos físicos asociados, variables candidatas y prioridades de adquisición de datos. Su propósito es facilitar el cruce entre la información física y empresarial.
+- [`investigacion_inicial/eventos_documentados_investigacion_empresas.md`](docs/investigacion_empresas_candidatas/investigacion_inicial/eventos_documentados_investigacion_empresas.md): inventario de eventos, fenómenos físicos, variables candidatas y prioridades de adquisición para el cruce físico y empresarial.
 
-- [`references.csv`](docs/investigacion_empresas_candidatas/references.csv): inventario de referencias bibliográficas utilizadas en la investigación.
+- [`investigacion_inicial/references.csv`](docs/investigacion_empresas_candidatas/investigacion_inicial/references.csv) y [`reference-verification.md`](docs/investigacion_empresas_candidatas/investigacion_inicial/reference-verification.md): referencias de la primera investigación, su verificación y limitaciones.
 
-- [`reference-verification.md`](docs/investigacion_empresas_candidatas/reference-verification.md): registro de la verificación de referencias y sus limitaciones.
+- [`investigacion_complementaria/investigacion_documental_geomagnetica.md`](docs/investigacion_empresas_candidatas/investigacion_complementaria/investigacion_documental_geomagnetica.md): reporte y bibliografía de los 15 episodios, acompañado de tres CSV de afectaciones y observaciones, relaciones entre entidades y candidatos, y disponibilidad financiera preliminar.
+
+- [`empresas_candidatas.csv`](docs/investigacion_empresas_candidatas/empresas_candidatas.csv): inventario operativo unificado de 28 registros de identidad bursátil, con tres coincidencias consolidadas y un desdoblamiento histórico de United. Incluye identidades por verificar y advertencias de no elegibilidad; no acredita cobertura de precios ni selecciona la muestra. Sus convenciones y trazabilidad están en el README de la carpeta.
 
 ## Datos
 
@@ -73,6 +75,8 @@ Actualmente la carpeta [`codigo/`](codigo/) contiene los primeros análisis expl
 - `omni.py`: funciones auxiliares para trabajar con los datos OMNI.
 
 Las tablas y figuras generadas durante estos análisis se encuentran en [`resultados/`](resultados/).
+
+La línea financiera se incorporará progresivamente en [`codigo/financiero/`](codigo/financiero/README.md). Por ahora sólo contiene el procedimiento de revisión del inventario y las convenciones para el desarrollo posterior; todavía no existen scripts financieros de adquisición o diagnóstico. Los notebooks y el módulo físico conservan sus ubicaciones.
 
 La organización y documentación detallada de estos resultados se realizará una vez concluida la etapa actual de documentación de los datos.
 
