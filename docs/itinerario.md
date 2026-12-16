@@ -1,6 +1,6 @@
 # Itinerario de trabajo
 
-Por ahora vamos a completar la documentación física, investigar las fuentes financieras y comprobar qué series podemos adquirir. Después cruzaremos ambas líneas para decidir juntos qué empresas, fenómenos y métodos vale la pena estudiar.
+Por ahora vamos a completar la documentación física y preparar la adquisición financiera a partir del diagnóstico preliminar. Después cruzaremos ambas líneas para decidir juntos qué empresas, fenómenos y métodos vale la pena estudiar.
 
 ## Datos físicos — Marco
 
@@ -12,8 +12,11 @@ Por ahora vamos a completar la documentación física, investigar las fuentes fi
 
 - [x] Concluir la [investigación documental complementaria](investigacion_empresas_candidatas/investigacion_complementaria/investigacion_documental_geomagnetica.md) de los 15 episodios pendientes, incluyendo mediciones, mitigaciones, incertidumbres y casos sin candidato bursátil directo.
 - [x] Consolidar el [inventario de empresas candidatas](investigacion_empresas_candidatas/empresas_candidatas.csv), conservando las identidades históricas, relaciones, referencias y limitaciones de ambas investigaciones.
-- [ ] Investigar las fuentes financieras: revisar proveedores ya identificados; después Yahoo Finance mediante yfinance y fuentes alternativas según cobertura. Evaluar fuentes especializadas o académicas para emisores históricos cuando el esfuerzo se justifique. Registrar acceso, licencias y condiciones de redistribución.
-- [ ] Comprobar preliminarmente la identidad de los instrumentos y la disponibilidad de precios diarios, ajustes, volumen y acciones corporativas. Registrar fuentes utilizables, limitaciones y cobertura preliminar, sin confundir muestras puntuales con series completas.
+- [x] Investigar las fuentes financieras ya reportadas, Yahoo Finance mediante yfinance y alternativas especializadas razonables. Registrar productos concretos, acceso y condiciones de uso conocidas o pendientes en el [diagnóstico bursátil](../datos/bursatiles/README.md); las licencias institucionales no están confirmadas.
+- [x] Realizar una primera evaluación de identidad y disponibilidad de los 28 candidatos: 21 series recuperadas temporalmente, 20 identidades verificadas preliminarmente y cobertura cercana para 13 candidatos. Conservar errores, tramos históricos y casos sin extracción en el [inventario de disponibilidad](../datos/bursatiles/inventario_disponibilidad.csv).
+- [x] Implementar y ejecutar `codigo/financiero/verificar_disponibilidad.py`, con correspondencia de instrumentos, funciones importables, subconjuntos, caché de resúmenes y ocho pruebas sin red.
+- [ ] Confirmar condiciones de uso, almacenamiento y redistribución antes de la adquisición definitiva. Comprobar si contamos con acceso universitario a CRSP, TMX, QuoteMedia o LSEG; no asumir ni contratar suscripciones.
+- [ ] Revisar los tramos de IRDM, TSAT, RKLB, RTX y EXC y sus acciones corporativas; priorizar los 13 candidatos con observaciones cercanas. Resolver maestro/acceso para CMP98, CTP00, EAS, RTN, NSI98, NSH99 y UALAQ; Gazprom requiere reconstrucción RTS/DR. Conservarlos pendientes si falta acceso.
 - [ ] Implementar los procedimientos de descarga en `codigo/financiero/`, después de identificar fuentes utilizables; mantener adquisición y diagnóstico en scripts independientes y funciones reutilizables importables.
 - [ ] Descargar series financieras continuas, incluyendo historia previa suficiente cuando sea posible. Documentar fuente, método y fecha de descarga, ticker, mercado, moneda, frecuencia, cobertura y ajustes, respetando las condiciones de redistribución.
 - [ ] Validar la cobertura y calidad efectiva: faltantes, duplicados, anomalías, discontinuidades, cambios de ticker y acciones corporativas. Distinguir días sin negociación de faltantes reales y documentar el procesamiento. Preparar un reporte breve por candidato con fechas efectivas, problemas y limitaciones.

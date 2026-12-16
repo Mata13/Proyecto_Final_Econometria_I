@@ -1,6 +1,6 @@
 # Bitácora de investigación
 
-**Actualización: 16 de diciembre de 2026 — Cierre documental provisional y preparación financiera**
+**Actualización: 16 de diciembre de 2026 — Diagnóstico financiero preliminar**
 
 Se conservan los acuerdos de la reunión del 15 de diciembre; esta actualización registra avances y la secuencia de trabajo, sin fijar muestra ni metodología.
 
@@ -22,7 +22,13 @@ La complementaria aporta contrastes de CMP con y sin impacto conocido, medicione
 
 Consolidamos el [universo empresarial](investigacion_empresas_candidatas/empresas_candidatas.csv): 14 candidatos iniciales y 16 complementarios, tres coincidencias (IRDM, SLB y ENB) y separación de United histórica y actual dan 28 registros de identidad bursátil. Se conservan emisores históricos, instrumentos pendientes de identificar y casos no elegibles para sus eventos; no es la muestra definitiva. Las referencias e inventarios originales permanecen independientes.
 
-Iniciamos la etapa de investigación de fuentes y disponibilidad financiera con el inventario y el [procedimiento de trabajo](../codigo/financiero/README.md) preparados; las consultas, comprobaciones y descargas todavía están pendientes. Revisaremos los proveedores ya reportados, después Yahoo Finance mediante yfinance para identidades claras y alternativas cuando falte cobertura. Priorizaremos series diarias continuas, precios ajustados, volumen y acciones corporativas, con historia previa suficiente cuando sea posible y revisión de acceso y redistribución. El código financiero futuro se agrupará en `codigo/financiero/`; adquisición y diagnóstico serán scripts separados y los notebooks se dedicarán principalmente a exploración. Las actividades de cada integrante se encuentran en el [itinerario](itinerario.md).
+Concluimos una primera evaluación de fuentes y disponibilidad de los 28 candidatos para el objetivo diario 1997-01-01–2026-08-01. El [diagnóstico documentado](../datos/bursatiles/README.md), el [inventario operativo](../datos/bursatiles/inventario_disponibilidad.csv) y el [script reutilizable](../codigo/financiero/README.md) conservan 37 combinaciones instrumento/fuente, sin publicar precios. Se recuperaron temporalmente 21 series Yahoo mediante yfinance 0.2.64; 20 coincidieron preliminarmente en nombre, mercado, moneda, símbolo y tipo de instrumento. Gazprom mantiene pendiente la continuidad histórica. Trece candidatos aportaron observaciones cercanas a sus episodios; no constituyen una muestra seleccionada ni validación de sesiones completas.
+
+El acceso automatizado resultó utilizable para DE, VSAT, SLB, TRMB, ENB.TO y FORTUM.HE, además de instrumentos recientes como H.TO, GSAT, IRDM, RTX, EXC, RKLB y DAL. Fortum sólo se recuperó desde 2000; Hydro One desde 2015-11-17. TSAT, IRDM, RKLB, RTX y EXC incorporan historia de vehículos o predecesoras; se separaron cobertura recibida y tramo atribuible. UAL actual, TSAT y CGN no representan sus episodios antiguos. Gazprom sólo entregó cierres 2010–2022, insuficientes para 2000–2003. PEG/1989 queda fuera del objetivo de búsqueda y FTS/HAL/ALK carecen de episodio propio fechado.
+
+Los sondeos Yahoo UALAQ, CTP, EAS y RTN fallaron por identificación/metadatos; no prueban inexistencia de precios históricos. Se documentaron UALAQ.OB y su cancelación en 2006, el canje Central Maine/CMP Group y la separación RTN/RTX; NSI98/NSH99 aún requieren maestro primario. Se revisaron CRSP/WRDS, TMX Daily Record, QuoteMedia, Nordic HistoricalView, LSEG/Datastream, SEP/Nasdaq Data Link y Alpha Vantage; para Gazprom, MOEX ISS y documentación de los DR. TAQ e IvyDB permanecen fuera de prioridad. Ningún acceso especializado se confirmó ni se contrató. Los términos de Yahoo y la redistribución de datos de todos los proveedores requieren comprobación antes de adquirir/publicar series.
+
+La siguiente intervención deberá confirmar permisos y tramos, implementar descarga independiente y validar calendarios, cobertura, ajustes y acciones corporativas. Se propone empezar por los 13 candidatos con evidencia cercana; los casos históricos difíciles quedan pendientes de acceso/maestro sin excluirlos. La adquisición definitiva no está completada; tampoco se fijan muestra, metodología ni alineación entre episodios y sesiones. El borrador ya contempla estas reservas y no necesitó modificación. Las actividades de cada integrante se encuentran en el [itinerario](itinerario.md).
 
 ## Lo que definiremos después del cruce de datos
 

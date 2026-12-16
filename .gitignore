@@ -67,3 +67,7 @@ credentials*.json
 */bert-base-uncased/
 */facebook/
 .cache/
+
+# Diagnóstico financiero: cachés locales, nunca series para redistribuir
+/datos/bursatiles/.cache/
+/datos/bursatiles/descargas_locales/

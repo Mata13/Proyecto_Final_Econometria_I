@@ -6,7 +6,7 @@ El proyecto busca investigar si las perturbaciones asociadas al clima espacial p
 
 Partimos de la idea de que las afectaciones tecnológicas, los costos operativos y los cambios en la percepción del riesgo pueden modificar las expectativas de los participantes del mercado y, por tanto, reflejarse en los precios de los activos financieros.
 
-Actualmente contamos con una exploración física inicial y hemos cerrado provisionalmente la investigación documental empresarial y consolidado sus candidatos. El siguiente paso es investigar las fuentes y comprobar la disponibilidad financiera; todavía no se han adquirido series bursátiles. La delimitación definitiva de la investigación y la selección de la metodología econométrica se realizarán una vez evaluada la disponibilidad y compatibilidad de estos datos.
+Actualmente contamos con una exploración física inicial, la investigación documental empresarial consolidada y un diagnóstico financiero preliminar de los 28 candidatos. Se recuperaron temporalmente 21 series para comprobar disponibilidad; la adquisición definitiva sigue pendiente. La delimitación definitiva de la investigación y la selección de la metodología econométrica se realizarán una vez evaluada la disponibilidad y compatibilidad de estos datos.
 
 ## Organización del repositorio
 
@@ -66,6 +66,8 @@ Las instrucciones para documentar los datos existentes y las futuras adquisicion
 
 Conforme avance el proyecto, se incorporarán los datos financieros y la información física adicional que resulte pertinente.
 
+El [diagnóstico bursátil](datos/bursatiles/README.md) documenta fuentes, cobertura, identidad, acceso y pendientes de los 28 candidatos. Sus resultados están en el [inventario de disponibilidad](datos/bursatiles/inventario_disponibilidad.csv); no se publican series de precios descargadas.
+
 ## Código y resultados
 
 Actualmente la carpeta [`codigo/`](codigo/) contiene los primeros análisis exploratorios de los datos físicos:
@@ -76,7 +78,7 @@ Actualmente la carpeta [`codigo/`](codigo/) contiene los primeros análisis expl
 
 Las tablas y figuras generadas durante estos análisis se encuentran en [`resultados/`](resultados/).
 
-La línea financiera se incorporará progresivamente en [`codigo/financiero/`](codigo/financiero/README.md). Por ahora sólo contiene el procedimiento de revisión del inventario y las convenciones para el desarrollo posterior; todavía no existen scripts financieros de adquisición o diagnóstico. Los notebooks y el módulo físico conservan sus ubicaciones.
+La línea financiera se encuentra en [`codigo/financiero/`](codigo/financiero/README.md): incluye el script importable [`verificar_disponibilidad.py`](codigo/financiero/verificar_disponibilidad.py), la correspondencia explícita de instrumentos y sus instrucciones de ejecución. La descarga definitiva se implementará por separado. Los notebooks y el módulo físico conservan sus ubicaciones.
 
 La organización y documentación detallada de estos resultados se realizará una vez concluida la etapa actual de documentación de los datos.
 
