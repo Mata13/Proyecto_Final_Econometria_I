@@ -1,7 +1,7 @@
 # Marco conceptual: del Sol a la Tierra (y a la bolsa)
 
-> **Para quién es.** Para el profesor y para Luis: una introducción corta, sin suponer
-> física espacial, a los fenómenos que estudia el proyecto. Explica qué son las
+> Esto es una introducción corta, sin suponer la familiaridad de conceptos en 
+> física espacial y los fenómenos que estudia el proyecto. Explica qué son las
 > fulguraciones, las eyecciones de masa coronal y las tormentas geomagnéticas, qué mide el
 > índice Dst, qué variables usamos y por qué. Al final hay un glosario y las referencias.
 > Los datos se describen con detalle en
