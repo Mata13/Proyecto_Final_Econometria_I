@@ -330,7 +330,7 @@ inicial** de tormentas y se usa para explorar cada tormenta (cuaderno
 
 - King, J. H. y Papitashvili, N. E. (2005). Solar wind spatial scales in and comparisons
   of hourly Wind and ACE plasma and magnetic field data. *Journal of Geophysical
-  Research*, 110, A02209. doi:10.1029/2004JA010649 — referencia que pide OMNIWeb.
+  Research*, 110, A02104. doi:10.1029/2004JA010649 — referencia que pide OMNIWeb.
 - Gonzalez, W. D., Joselyn, J. A., Kamide, Y., Kroehl, H. W., Rostoker, G., Tsurutani,
   B. T. y Vasyliunas, V. M. (1994). What is a geomagnetic storm? *Journal of Geophysical
   Research: Space Physics*, 99(A4), 5771–5792. doi:10.1029/93JA02867
