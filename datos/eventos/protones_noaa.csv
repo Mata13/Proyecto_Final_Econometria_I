@@ -1,4 +1,4 @@
-id_evento,nivel_S,pico_pfu_10MeV,inicio_utc,pico_utc,nota
+id_evento,nivel_S,pico_pfu_10MeV,protones_inicio_utc,protones_pico_utc,nota_protones
 EV-1989-03,S3,3500.0,1989-03-08 17:35,1989-03-13 06:45,Otro evento de 2000 pfu inicia 1989-03-17 18:55 con pico el 18 (fuera de la ventana)
 EV-1994-01,S0,,,,Sin evento de protones en la lista
 E01,S2,210.0,1998-05-06 08:45,1998-05-06 09:45,Tambien 150 pfu el 1998-05-02 (pico 16:50)

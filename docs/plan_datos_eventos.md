@@ -275,3 +275,29 @@ electrones (Anik 1994): se declaran como limitación o se bajan de GOES si sobra
 **Advertencia de identificación:** elegir eventos **porque hubo afectación** es elegir por
 un resultado intermedio. Es defendible si la afectación es operativa, no bursátil, pero
 hay que declararlo y usar los controles (tormentas sin afectación) para contrastar.
+
+---
+
+## 9. Avance al 17 de diciembre, 23:45 (pasos de §8.2)
+
+| # | Estado | Dónde quedó |
+|---|---|---|
+| 1 | **Pendiente (con Luis)** | Día 0, eventos que entran y papel del AE (D1, D2). Usar la sección 10 del cuaderno 03 |
+| 2 | ✅ Hecho | `datos/omni_eventos/` (26 eventos + 2 controles) y su `README.md` |
+| 3 | ✅ Hecho | `resultados/tabla_08_eventos_maestro.csv`, generada por `codigo/construir_eventos.py` desde `datos/eventos/` (no se creó `eventos_maestro.csv`: la tabla es un resultado del código) |
+| 4 | ✅ Hecho | `codigo/omni.py` (`leer_evento`), `codigo/resumen_eventos.py` (`tabla_07`) |
+| 5 | ✅ Parcial | `codigo/verificar_omni_eventos.py`: Dst y demás iguales a la serie continua y a los 19 archivos de tormentas; nivel S tomado de la lista oficial de NOAA (termina en 2014). **Falta:** comparar el nivel G con el Kp de GFZ |
+| 5b | ✅ Hecho | **`codigo/03_exploracion_eventos.ipynb`**: inventario, faltantes, indicadores (`tabla_09`), estadísticos (`tabla_10`), Spearman con permutaciones e IC bootstrap (`tabla_11`), época superpuesta, cronología fenómeno–afectación–divulgación (`tabla_12`), una figura por evento (`resultados/eventos/`). Sigue las reglas del curso (Clase 12, Clase 15/05 y 15/07) |
+| 6–9 | Pendiente | Cruce con empresas (Luis), estimación, ficha y entrega |
+
+**Hallazgos del cuaderno 03 que pesan en las decisiones de §6:**
+- 6 de los 26 eventos tienen Dst > −200 nT (EV-1994-01, EV-2005-01, EV-2012-01, EV-2012-03,
+  EV-2022-02, E12): con la regla de solo Dst se quedarían fuera (D1).
+- Dst y AE ordenan distinto a los eventos: ρ = −0.47 (IC 95 % bootstrap −0.73 a −0.11,
+  p = 0.012), que **no** pasa Bonferroni (0.05/21). Dst y Kp coinciden más (ρ = −0.79) (D2).
+- El control CTRL-2001-11-24 tiene un AE mayor que el 81 % de los eventos: la intensidad
+  física sola no explica que haya afectación documentada.
+- Solo 9 eventos tienen divulgación a ≤ 30 días del mínimo de Dst (EV-1989-03, EV-1994-01,
+  EV-2003-HAL, EV-2012-01, EV-2012-03, EV-2022-02, EV-2024-GAN, E13, E14); en 12 fue
+  posterior y 5 no tienen fecha. Para esos 12, el día 0 «divulgación» queda fuera de
+  cualquier ventana corta (D1 de §8.2).

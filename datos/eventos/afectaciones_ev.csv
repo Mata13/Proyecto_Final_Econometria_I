@@ -1,4 +1,4 @@
-id_evento,origen,tipo,descripcion,entidades,fenomeno,afectacion_inicio_utc,divulgacion,fuentes,nota
+id_evento,origen,tipo,descripcion,entidades,fenomeno,afectacion_inicio_utc,divulgacion,fuentes,nota_afectacion
 EV-1989-03,Luis (investigacion inicial),evento,Colapso de la red de Hydro-Quebec; dano al transformador de Salem,Hydro-Quebec (estatal); PSE&G (PEG),G,1989-03-13 07:44:17,1989-03-14,https://www.osti.gov/servlets/purl/1059627; https://doi.org/10.1029/2019SW002278; https://www.ferc.gov/sites/default/files/2020-05/ferc_meta-r-319.pdf,Hora de Salem no verificada (vacia); divulgacion = primer diario hallado (The Gazette)
 EV-1994-01,Luis (investigacion inicial),evento,Falla de los satelites Anik E1 y E2,Telesat,electrones energeticos (G1),1994-01-20 17:34,1994-01-21,https://doi.org/10.1029/2012SW000811,Anik E2 fallo el 21 sin hora verificada; OMNI no trae electrones
 EV-2000-07,Luis (investigacion inicial),evento,Bastille Day: tormenta G5 y de radiacion; perdida del satelite ASCA (fuente secundaria),,G y S,,,https://www.nesdis.noaa.gov/news/25th-anniversary-of-the-bastille-day-solar-event,Afectacion sin fecha ni hora verificada

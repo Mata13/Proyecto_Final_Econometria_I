@@ -52,7 +52,7 @@ def resumir_afectaciones_e() -> pd.DataFrame:
         afectacion_inicio_utc=("impact_start_utc", "min"),
         divulgacion=("disclosure_date", lambda s: "; ".join(sorted(set(s.astype(str))))),
         fuentes=("source_ids", lambda s: "; ".join(sorted(set(s)))),
-        nota=("evidence_class", lambda s: "clases de evidencia: " + "".join(sorted(set(s)))),
+        nota_afectacion=("evidence_class", lambda s: "clases de evidencia: " + "".join(sorted(set(s)))),
     )
     por_evento.index.name = "id_evento"
     por_evento.insert(0, "tipo", "evento")
