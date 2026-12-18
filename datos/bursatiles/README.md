@@ -1,6 +1,14 @@
 # Información bursátil: diagnóstico y adquisición local
 
-**Diagnóstico: 16 de diciembre de 2026; adquisición: 17 de diciembre local / 18 de diciembre de 2026 UTC.** Se adquirieron series originales locales para 20 empresas y ocho referencias. No constituyen muestra econométrica ni validación completa. No se calcularon rendimientos. Las investigaciones documentales originales y la línea física permanecen intactas.
+**Diagnóstico: 16 de diciembre de 2026; adquisición: 17 de diciembre local / 18 de diciembre de 2026 UTC; auditoría posterior: 17 de diciembre, UTC−6.** Se adquirieron series originales locales para 20 empresas y ocho referencias. No constituyen muestra econométrica ni validación completa. La auditoría calculó variaciones únicamente diagnósticas; no hay base definitiva de rendimientos. Las investigaciones documentales originales y la línea física permanecen intactas.
+
+## Auditoría de calidad y preparación del procesamiento
+
+La [auditoría empírica](auditoria_calidad.md) reproduce los principales hallazgos de la revisión independiente de ChatGPT sobre el commit `0df32e7c6381124e8685c7cdd5df23cbd1beca12`, con procedimientos locales y fuentes externas identificadas. Las 56 huellas coinciden; los **172,299 cierres no nulos** no son un conteo de observaciones financieramente utilizables. Incluyen un cierre cero de ENB, señales de precios arrastrados y observaciones anteriores a los tramos preliminares de identidad. Integridad de adquisición y calidad financiera son comprobaciones distintas.
+
+Se documentaron calendarios con exchange_calendars 4.13.1, 215 filas vacías canadienses fuera de sus sesiones, 69 señales de arrastre de Fortum y dos inconsistencias de apertura frente al máximo. Los cierres extraordinarios de HKEX explican ausencias que el calendario propone como sesiones; Toronto 2001-09-11 también requiere reconocer negociación interrumpida. OMXHPI tiene un hueco de 261 sesiones y termina en 2015; OMXH25 empieza en 2013 y presenta otras discrepancias. Sus índices no se empalman. Los ajustes de escisiones, continuidad y varias excepciones siguen por corroborar.
+
+Los [criterios de tratamiento](../../docs/criterios_tratamiento_datos_financieros.md) separan requisitos estructurales, propuestas operativas y decisiones pendientes. La documentación prepara las funciones de validación y los notebooks posteriores; todavía no se implementaron ni se construyeron series procesadas. Las secciones de adquisición y diagnóstico siguientes conservan sus resultados históricos; sus pendientes se precisan mediante esta auditoría.
 
 Se examinaron **28 candidatos**, con **37 combinaciones de candidato, instrumento y proveedor**: 28 principales, tres cotizaciones alternativas y seis rutas especializadas. Se intentaron 25 símbolos distintos de Yahoo (CTP sirve como sondeo para dos identidades separadas). Se recuperaron **21 series**, de las cuales **20** coinciden preliminarmente en nombre, símbolo, mercado, moneda y tipo de instrumento; Gazprom coincide como emisor actual, pero conserva pendiente el enlace histórico. Esto no acredita continuidad de todos los precios retrospectivos.
 
@@ -15,11 +23,11 @@ El usuario confirmó expresamente que ya obtuvo el permiso previo y que incorpor
 
 El [registro de descargas](registro_descargas.csv) conserva **57 filas de historial**: 27 no adquiridas en la primera ejecución sin permiso, un error DNS de DE en el entorno restringido, 28 adquisiciones exitosas tras habilitar red y una reutilización real de DE comprobada sin red. Son **28 adquisiciones únicas**, cada una con CSV y JSON lateral (56 archivos, aproximadamente 22 MB en conjunto). No se borraron los resultados anteriores. El [inventario del diagnóstico](inventario_disponibilidad.csv) permanece intacto; no se utilizó su caché resumida como fuente de precios.
 
-La auditoría verifica **28 archivos de series legibles y sus 28 JSON, todas las huellas y correspondencias, sin inconsistencias**. En total se recibieron **175,585 filas y 172,299 cierres válidos**; 120,424 cierres empresariales y 51,875 de referencias. La identidad actual coincide preliminarmente para los 28 bajo el mapa revisado. TSX conserva una alerta inicial por el código de difusión esperado: `TOR` se amplió a `TSI|TOR` al recibir `exchangeName=TSI`, `fullExchangeName=Toronto`, CAD, `INDEX` y el nombre correcto. La auditoría comunica esta reevaluación informativa; el registro y el JSON de adquisición conservan la alerta original y no se reescriben.
+La verificación de adquisición comprueba **28 archivos de series legibles y sus 28 JSON, todas las huellas y correspondencias, sin inconsistencias de archivos**. En total se recibieron **175,585 filas y 172,299 cierres no nulos**; 120,424 cierres empresariales y 51,875 de referencias. La identidad actual coincide preliminarmente para los 28 bajo el mapa revisado. TSX conserva una alerta inicial por el código de difusión esperado: `TOR` se amplió a `TSI|TOR` al recibir `exchangeName=TSI`, `fullExchangeName=Toronto`, CAD, `INDEX` y el nombre correcto. La verificación comunica esta reevaluación informativa; el registro y el JSON de adquisición conservan la alerta original y no se reescriben.
 
 ### Cobertura por instrumento del lote
 
-Las fechas corresponden a cierres válidos del **conjunto completo recibido**; N excluye filas sin Close. El tramo de identidad se registra por separado. Una serie recuperada no implica que cubra todo el periodo ni que su continuidad esté acreditada.
+Las fechas corresponden a cierres no nulos del **conjunto completo recibido**; N excluye filas sin Close. El tramo de identidad se registra por separado. Una serie recuperada no implica que cubra todo el periodo ni que su continuidad esté acreditada.
 
 | Grupo | ID / símbolo | Primer cierre | Último cierre | N cierres | Sin cierre |
 |---|---|---|---|---:|---:|
@@ -103,9 +111,9 @@ El conjunto completo recibido y el tramo de identidad se resumen por separado, s
 
 ### Diferencias, validaciones y siguiente etapa
 
-Los 20 instrumentos empresariales reproducen **sin diferencias** los extremos, filas recibidas, cierres válidos, filas sin cierre y conteos/extremos de identidad del diagnóstico del día 16. No se comparan valores de precios con aquel diagnóstico porque sólo conservó resúmenes. La nueva contribución empírica es conservar originales de las 20 empresas y ocho referencias con trazabilidad y controles básicos.
+Los 20 instrumentos empresariales reproducen **sin diferencias** los extremos, filas recibidas, cierres no nulos, filas sin cierre y conteos/extremos de identidad del diagnóstico del día 16. No se comparan valores de precios con aquel diagnóstico porque sólo conservó resúmenes. La nueva contribución empírica es conservar originales de las 20 empresas y ocho referencias con trazabilidad y controles básicos.
 
-No se encontraron fechas duplicadas en ninguna de las **175,585 filas**, desorden temporal ni filas fuera del periodo solicitado. Todos los archivos contienen Open, High, Low, Close, Adj Close, Volume, Dividends y Stock Splits; SPY y QQQ incluyen además Capital Gains. Todos tienen Adj Close disponible para sus cierres válidos, sin certificar la metodología de ajuste. Hay dividendos registrados en 18 de los 28 instrumentos y splits en 13; estos conteos incluyen el conjunto completo, incluso predecesoras, y no se atribuyen automáticamente al tramo posterior de identidad. Capital Gains no presenta importes distintos de cero.
+No se encontraron fechas duplicadas en ninguna de las **175,585 filas**, desorden temporal ni filas fuera del periodo solicitado. Todos los archivos contienen Open, High, Low, Close, Adj Close, Volume, Dividends y Stock Splits; SPY y QQQ incluyen además Capital Gains. Todos tienen Adj Close disponible para sus cierres no nulos, sin certificar la metodología de ajuste. Hay dividendos registrados en 18 de los 28 instrumentos y splits en 13; estos conteos incluyen el conjunto completo, incluso predecesoras, y no se atribuyen automáticamente al tramo posterior de identidad. Capital Gains no presenta importes distintos de cero.
 
 Se conservaron **3,286 filas sin Close**, sin atribuirlas a sesiones faltantes:
 
@@ -114,7 +122,7 @@ Se conservaron **3,286 filas sin Close**, sin atribuirlas a sesiones faltantes:
 | FTS.TO | 72 | 1997-03-28–2004-12-28 | Reproduce diagnóstico. |
 | ENB.TO | 71 | 1997-03-28–2004-12-28 | Reproduce diagnóstico. |
 | ^GSPTSE | 72 | 1997-03-28–2004-12-28 | Filas vacías por contrastar con calendario canadiense. |
-| ^OMXHPI | 2,936 | 2006-10-16–2026-07-31 | Último cierre válido 2015-12-18; filas posteriores no aportan cobertura. |
+| ^OMXHPI | 2,936 | 2006-10-16–2026-07-31 | Último cierre no nulo 2015-12-18; filas posteriores no aportan cobertura. |
 | ^HSI | 121 | 1997-02-06–2017-08-23 | Contrastar calendario y respuesta Yahoo. |
 | ^OMXH25 | 14 | 2013-06-21–2024-12-06 | Contrastar calendario y respuesta Yahoo. |
 
@@ -125,7 +133,7 @@ Validaciones ejecutadas: 19 pruebas sin red (ocho originales + cuatro de conserv
 Pendientes concretos:
 
 1. Incorporar el documento del permiso anunciado por el usuario y relacionarlo con la confirmación provisional, conservando las huellas históricas.
-2. Validar calendarios oficiales y filas vacías, especialmente los tres instrumentos canadienses y las referencias de Hong Kong/Finlandia. No asumir continuidad por extremos coincidentes.
+2. Completar corroboraciones de calendarios históricos y excepciones a partir de la [auditoría](auditoria_calidad.md), que ya contrasta las filas vacías y las sesiones con bibliotecas versionadas. No asumir continuidad por extremos coincidentes ni eliminar contradicciones automáticamente.
 3. Verificar acciones corporativas, liquidez, ajustes, moneda histórica y continuidad económica por fecha antes de construir rendimientos. Investigar el inicio de Hydro One y Fortum si se requieren esos tramos. Evaluar las dos referencias finlandesas sin empalmarlas ni asignar aún benchmark definitivo.
 4. Explorar después rendimientos/volumen/variabilidad y cruzar mecanismos físicos, exposición vigente y cronología informativa. Las decisiones conjuntas de muestra, pregunta, hipótesis y metodología siguen pendientes; no se seleccionó por movimientos bursátiles.
 
@@ -181,7 +189,7 @@ Las fechas son **primera y última observación con Close no nulo**. «Tramo» a
 | RKLB | RKLB / Yahoo | 2020-11-24–2026-07-31; 1,426 | Tramo Rocket Lab desde 2021-08-25: 1,238 observaciones; antes Vector/SPAC. Observaciones noviembre 2025. |
 | TRMB | TRMB / Yahoo | 1997-01-02–2026-07-31; 7,441 | Identidad preliminar verificada y ticker histórico documentado; observaciones cercanas a ocho episodios 1998–2005. |
 
-Las filas sin cierre se excluyen del conteo de observaciones; podrían ser filas de acciones corporativas, celdas vacías o problemas del proveedor. **No se etiquetan como sesiones faltantes**. No se detectaron fechas duplicadas entre las observaciones con cierre. No se han comprobado calendarios bursátiles, integridad diaria, precios atípicos ni ajustes completos.
+Las filas sin cierre se excluyen del conteo de observaciones; podrían ser filas de acciones corporativas, celdas vacías o problemas del proveedor. **No se etiquetan como sesiones faltantes**. No se detectaron fechas duplicadas entre las observaciones con cierre. En aquel diagnóstico no se comprobaron calendarios bursátiles, integridad diaria, precios atípicos ni ajustes completos; la auditoría posterior documenta los contrastes realizados y las corroboraciones pendientes.
 
 ## Fuentes investigadas y grado de comprobación
 
@@ -223,7 +231,7 @@ Los campos solicitados se complementan con:
 
 - `estado_consulta`: `recuperada`, `error_consulta`, `vacia_no_concluyente` o `no_consultada`; separa resultado técnico de elegibilidad.
 - `fin_api_exclusivo`, `version_yfinance`, `parametros_consulta`: versión exacta y solicitud reproducible.
-- `numero_filas_respuesta`, `filas_sin_cierre`, `fechas_duplicadas`, `conteos_no_nulos`: separan filas devueltas de observaciones financieras válidas para este diagnóstico.
+- `numero_filas_respuesta`, `filas_sin_cierre`, `fechas_duplicadas`, `conteos_no_nulos`: separan filas devueltas de observaciones con cierre no nulo para este diagnóstico.
 - `primera/ultima_observacion_identidad`, `observaciones_identidad`: fechas con cierre dentro del tramo preliminar, además de la cobertura total recibida. No se exporta la serie recortada. Los conteos de variables/acciones corresponden a **toda la respuesta**, por lo que, por ejemplo, los dividendos TSAT anteriores a 2021 no se atribuyen a Telesat.
 - `metadatos_proveedor`, `url_identidad`, `estado_identidad`: evidencia y grado de identificación. La verificación automática comprueba emisor actual y correspondencia con el mapa; no certifica clase/ISIN, mercados por año ni toda la historia retrospectiva.
 - `cobertura_eventos`: JSON con ID y precisión original, conteos antes/durante/después, fechas cercanas y restricciones. `fecha_consulta` es la fecha UTC de consulta de precios conservada en caché; en filas sin extracción es la fecha de revisión del registro.

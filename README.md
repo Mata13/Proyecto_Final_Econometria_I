@@ -6,7 +6,7 @@ El proyecto busca investigar si las perturbaciones asociadas al clima espacial p
 
 Partimos de la idea de que las afectaciones tecnológicas, los costos operativos y los cambios en la percepción del riesgo pueden modificar las expectativas de los participantes del mercado y, por tanto, reflejarse en los precios de los activos financieros.
 
-Actualmente contamos con una exploración física inicial, la investigación documental empresarial consolidada y un diagnóstico financiero preliminar de los 28 candidatos. Se recuperaron temporalmente 21 series para comprobar disponibilidad. Ya se adquirieron localmente 20 empresas y ocho referencias de mercado, tras la confirmación del usuario de haber obtenido permiso previo. El registro conserva las adquisiciones y los intentos anteriores; Finlandia tiene cobertura parcial en dos índices distintos, sin empalmarlos. La delimitación definitiva de la investigación y la selección de la metodología econométrica se realizarán una vez evaluada la disponibilidad y compatibilidad de estos datos.
+Actualmente contamos con una exploración física inicial, la investigación documental empresarial consolidada y un diagnóstico financiero preliminar de los 28 candidatos. Ya se adquirieron localmente 20 empresas y ocho referencias de mercado, tras la confirmación del usuario de haber obtenido permiso previo. La auditoría posterior reprodujo los conteos e integridad de los originales y documentó problemas de identidad histórica, calendarios, precios, ajustes y referencias finlandesas. Se prepararon fundamentos de tratamiento; siguen pendientes las funciones de validación, las series procesadas, los rendimientos definitivos y la exploración financiera. La delimitación de la investigación y la selección de la metodología econométrica se realizarán conjuntamente después de evaluar la compatibilidad de ambas líneas.
 
 ## Organización del repositorio
 
@@ -32,6 +32,8 @@ El desarrollo y seguimiento del proyecto se organiza mediante tres documentos:
 La bitácora y el itinerario son los principales documentos de consulta para el trabajo cotidiano. El borrador permite conservar y desarrollar los fundamentos académicos de la investigación.
 
 Las alternativas planteadas en el borrador no constituyen necesariamente decisiones definitivas. Los acuerdos vigentes se registran en la bitácora.
+
+La [auditoría financiera](datos/bursatiles/auditoria_calidad.md) conserva los hallazgos reproducidos y las comprobaciones pendientes. Los [criterios de tratamiento financiero](docs/criterios_tratamiento_datos_financieros.md) explican los fundamentos y distinguen requisitos estructurales, propuestas operativas y decisiones por discutir.
 
 ## Investigación documental empresarial
 
@@ -67,6 +69,8 @@ Las instrucciones para documentar los datos existentes y las futuras adquisicion
 El uso financiero previsto es exclusivamente universitario, académico, interno y no comercial. Los originales financieros se conservarán en `datos/bursatiles/descargas_locales/`, excluida de Git. Compartirlos entre integrantes también exige permiso aplicable; la visibilidad del repositorio no concede derechos sobre datos o derivados. Conforme avance el proyecto, se incorporará la información física adicional pertinente.
 
 El [diagnóstico bursátil](datos/bursatiles/README.md) documenta fuentes, cobertura, identidad, acceso y pendientes de los 28 candidatos. Sus resultados están en el [inventario de disponibilidad](datos/bursatiles/inventario_disponibilidad.csv); no se publican series de precios descargadas.
+
+La integridad de adquisición se verificó para los 28 CSV y 28 JSON. La [auditoría de calidad](datos/bursatiles/auditoria_calidad.md) distingue esa integridad de la validez financiera: un cierre no nulo puede ser cero, un precio arrastrado o pertenecer a un vehículo anterior. Ninguna de las dos referencias finlandesas cubre por sí sola toda la historia de Fortum; se conservan separadas y sin benchmark definitivo.
 
 ## Código y resultados
 

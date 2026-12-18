@@ -1,6 +1,6 @@
 # Línea empresarial y financiera
 
-Aquí se agrupa el código financiero. Al 16 de diciembre de 2026 se implementó y ejecutó el diagnóstico preliminar de los 28 candidatos. Se recuperaron temporalmente 21 series; sólo se conservan resultados de disponibilidad. El 17 de diciembre local / 18 UTC se adquirieron 20 empresas y ocho referencias, tras confirmar el usuario haber obtenido permiso previo. Se conservan las primeras ejecuciones sin adquisición y el error DNS inicial resuelto. El procesamiento sigue pendiente. Los notebooks físicos y `codigo/omni.py` conservan su ubicación.
+Aquí se agrupa el código financiero. Al 16 de diciembre de 2026 se implementó y ejecutó el diagnóstico preliminar de los 28 candidatos. Se recuperaron temporalmente 21 series; de ese diagnóstico sólo se conservan resultados de disponibilidad. El 17 de diciembre local / 18 UTC se adquirieron 20 empresas y ocho referencias, tras confirmar el usuario haber obtenido permiso previo. Se conservan las primeras ejecuciones sin adquisición y el error DNS inicial resuelto. La revisión posterior de los originales quedó en la [auditoría de calidad](../../datos/bursatiles/auditoria_calidad.md), acompañada de [fundamentos de tratamiento](../../docs/criterios_tratamiento_datos_financieros.md). El procesamiento sigue pendiente. Los notebooks físicos y `codigo/omni.py` conservan su ubicación.
 
 ## Procedimiento de consolidación documental
 
@@ -18,7 +18,7 @@ Para mantenerlo:
 
 [`verificar_disponibilidad.py`](verificar_disponibilidad.py) lee el inventario empresarial y [`instrumentos_proveedores.csv`](instrumentos_proveedores.csv). Este último explicita símbolo por proveedor, clase/tramo, mercado, moneda, nombres esperados, fechas documentales, fuentes y cotizaciones alternativas. Nunca se interpreta `id_candidato` como ticker. Las identidades históricas sin símbolo confirmado se conservan sin consulta o como sondeos explícitamente tentativos; no se sustituyen por sucesoras.
 
-El script solicita precios diarios temporalmente, verifica metadatos, registra extremos, columnas, número de cierres válidos, filas vacías y errores por consulta. Contrasta observaciones alrededor de los episodios del inventario documental, conservando precisión mensual y restricciones por instrumento. No calcula rendimientos, alinea definitivamente eventos ni exporta series.
+El script solicita precios diarios temporalmente, verifica metadatos, registra extremos, columnas, número de cierres no nulos, filas vacías y errores por consulta. El conteo usa `Close.notna()` y no certifica validez financiera. Contrasta observaciones alrededor de los episodios del inventario documental, conservando precisión mensual y restricciones por instrumento. No calcula rendimientos, alinea definitivamente eventos ni exporta series.
 
 Dependencias: Python 3.10 o posterior, pandas (ya declarado en el proyecto) y **yfinance 0.2.64**, la versión probada. Las dependencias transitivas las resuelve pip; no se volcó el entorno ni se refactorizaron las dependencias físicas. En un entorno donde pandas ya esté instalado:
 
@@ -86,7 +86,8 @@ La metodología exacta y las condiciones de acceso/uso están en el [README de d
 2. Ejecutar o reutilizar el diagnóstico; atender errores, cobertura, identidad y permisos.
 3. Acreditar acceso/licencias, tramos y alcance de adquisición para las 20 identidades, sin limitarlo a incidentes propios.
 4. Ejecutar el descargador independiente preparado una vez documentado permiso aplicable; conservar datos localmente conforme a su alcance.
-5. Validar calendarios de sesiones, cobertura, ajustes y acciones corporativas antes de procesar o explorar.
+5. Consultar la auditoría documentada de calendarios, cobertura y anomalías; completar la corroboración de ajustes y acciones corporativas antes de procesar o explorar.
+6. Implementar posteriormente funciones importables de validación y procesamiento a partir de los criterios revisados. No existen todavía `validar_datos.py`, series procesadas ni notebook financiero. Los cocientes diagnósticos de la auditoría no constituyen rendimientos definitivos.
 
 Pruebas sin red:
 
@@ -192,7 +193,7 @@ El [registro de descargas](../../datos/bursatiles/registro_descargas.csv) es un 
 
 El nombre local combina ID, huella de solicitud y UUID de adquisición. Los CSV/JSON se crean con modo exclusivo y nunca se reemplazan; el registro se actualiza mediante archivo temporal. Un cambio de periodo, parámetros, versión, símbolo o criterios de identidad produce otra clave y archivos independientes. `--refrescar` conserva otra versión incluso si el resultado es idéntico. Una adquisición compatible se reutiliza sólo después de verificar archivos, vínculo y huellas; conserva fecha y versión originales y añade una fila de reutilización. Un archivo dañado se registra como error y requiere revisión o reconsulta explícita, sin reemplazo silencioso. Si falla la escritura/verificación, se conserva el error y cualquier archivo ya creado para inspección; la auditoría detecta CSV huérfanos. No se ofrece ejecución concurrente ni transacciones entre archivos.
 
-`verificar_registro` comprueba legibilidad, SHA-256, vínculo, filas/columnas, extremos, cierre, duplicados en toda la respuesta, orden, acciones, identidad y archivos CSV sin registro. Los cambios de `estado_identidad` al reevaluar un mapa revisado se devuelven en `revisiones_identidad`, separados de errores de integridad; la fila y el JSON originales no se modifican. TSX conserva así la alerta inicial por `TOR` y su reevaluación tras incorporar `TSI` al criterio de difusión. Una auditoría sin archivos no acredita que se adquirieran series. Calendarios, liquidez, ajustes detallados, rendimientos y continuidad económica quedan para después.
+`verificar_registro` comprueba legibilidad, SHA-256, vínculo, filas/columnas, extremos, cierre, duplicados en toda la respuesta, orden, acciones, identidad y archivos CSV sin registro. Los cambios de `estado_identidad` al reevaluar un mapa revisado se devuelven en `revisiones_identidad`, separados de errores de integridad; la fila y el JSON originales no se modifican. TSX conserva así la alerta inicial por `TOR` y su reevaluación tras incorporar `TSI` al criterio de difusión. Una auditoría sin archivos no acredita que se adquirieran series. El verificador comprueba integridad de adquisición, no calidad financiera completa. Los contrastes de calendario y precios se realizaron mediante sesiones locales temporales y se documentan en la auditoría; liquidez, ajustes definitivos, rendimientos y continuidad económica requieren trabajo posterior.
 
 Las 19 pruebas sin red comprenden las ocho originales del diagnóstico, cuatro de conservación y siete del descargador con datos sintéticos temporales. Cubren CSV/JSON, zonas horarias con distintos offsets, filas sin cierre, duplicados conservados, tipos de instrumentos, tramos, huellas, reutilización, nuevas versiones/parámetros, errores individuales y ausencia de red sin permiso. No se mezclan las series sintéticas con datos de investigación.
 

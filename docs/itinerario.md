@@ -1,6 +1,6 @@
 # Itinerario de trabajo
 
-Por ahora vamos a completar la documentación física y validar las series financieras adquiridas, conservando pendientes históricos y límites de cobertura. Después cruzaremos ambas líneas para decidir juntos qué empresas, fenómenos y métodos vale la pena estudiar.
+Por ahora vamos a completar la documentación física y preparar el procesamiento financiero a partir de la auditoría documentada, conservando pendientes históricos y límites de cobertura. Después cruzaremos ambas líneas para decidir juntos qué empresas, fenómenos y métodos vale la pena estudiar.
 
 ## Datos físicos — Marco
 
@@ -23,7 +23,11 @@ Por ahora vamos a completar la documentación física y validar las series finan
 - [x] Preparar el mapa independiente de siete referencias de mercado y ejecutar el lote de 20 empresas + siete referencias: 27 registros no adquiridos por permiso no acreditado; cero consultas nuevas de series.
 - [x] Comprobar cobertura y metadatos de las siete referencias iniciales y OMX Helsinki 25 adicional. Documentar código TSI/Toronto y límites de Finlandia: All-Share PI hasta 2015; OMXH25 desde 2013. No empalmar ni asignar benchmarks definitivos.
 - [x] Descargar series continuas de las 20 empresas y ocho referencias con parámetros explícitos, metadatos, fechas, huellas y límites de identidad. Auditar 28 CSV + 28 JSON; comprobar reutilización de DE sin red y conservar errores/resultados anteriores.
-- [ ] Validar la cobertura y calidad efectiva: faltantes, duplicados, anomalías, discontinuidades, cambios de ticker y acciones corporativas. Distinguir días sin negociación de faltantes reales y documentar el procesamiento. Preparar un reporte breve por candidato con fechas efectivas, problemas y limitaciones.
+- [x] Reproducir y documentar la auditoría independiente posterior a la adquisición: integridad, tramos, cobertura por empresa, calendarios, faltantes, precios, extremos diagnósticos y acciones estructurales. Conservar diferencias de versión y corroboraciones pendientes en [auditoria_calidad.md](../datos/bursatiles/auditoria_calidad.md).
+- [x] Preparar los [fundamentos de tratamiento financiero](criterios_tratamiento_datos_financieros.md), distinguiendo criterios estructurales, propuestas operativas y decisiones pendientes, sin fijar muestra ni metodología.
+- [ ] Completar corroboraciones de calendarios históricos, continuidad, ajustes y acciones corporativas identificadas en la auditoría; resolver las referencias finlandesas si Fortum resulta relevante. Revisar conjuntamente las propuestas de tratamiento.
+- [ ] Implementar funciones importables de validación y procesamiento; usar los casos documentados para verificar identidad, sesiones, precios, acciones y duración de intervalos.
+- [ ] Construir las series financieras procesadas con clasificaciones y motivos trazables, conservando originales y transformaciones separados.
 - [ ] Construir rendimientos después de validar la convención de precios, distribuciones y continuidad.
 - [ ] Realizar la exploración financiera inicial, principalmente en notebooks, para caracterizar rendimientos, volumen y variabilidad según los datos disponibles. Evaluar después intradía, opciones y volatilidad implícita si resultan pertinentes.
 - [ ] Preparar los resultados financieros y sus limitaciones para integrarlos con la información física en el trabajo de ambos.
