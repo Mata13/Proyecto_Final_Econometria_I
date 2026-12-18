@@ -4,7 +4,9 @@ Dos formatos, ambos descargados de OMNIWeb:
 - serie continua: datos/omni_tormentas_continuo/*.lst (9 columnas, ver
   datos/omni_tormentas_continuo/datos_continuo.txt);
 - una tormenta por archivo: datos/omni_tormentas/*.lst (12 columnas, agrega
-  BX, BY y BZ en GSE; ver datos/omni_tormentas/formato_omni.txt).
+  BX, BY y BZ en GSE; ver datos/omni_tormentas/formato_omni.txt);
+- un evento documentado por archivo: datos/omni_eventos/*.lst (28 columnas,
+  25 variables; ver datos/omni_eventos/formato_omni.txt).
 
 Los valores de relleno (dato faltante) y los periodos de cada versión del Dst
 vienen de la documentación oficial de OMNI 2:
@@ -38,9 +40,39 @@ COLUMNAS_TORMENTA = [
 ]
 RELLENOS_TORMENTA = {**RELLENOS, "BX": 999.9, "BY": 999.9, "BZ": 999.9}  # F6.1, nT
 
-# Versiones del Dst en OMNI según ow_data.html (consultado el 13 dic 2026).
+# Archivos por evento documentado: 25 variables (orden de formato_omni.txt).
+COLUMNAS_EVENTO = [
+    "anio", "dia_del_anio", "hora",
+    "B", "BX", "BY_GSE", "BZ_GSE", "BY_GSM", "BZ_GSM",
+    "temperatura", "densidad", "velocidad", "alfa_protones", "presion", "Ey", "beta",
+    "Kp10", "Dst", "ap", "F107", "AE", "AL", "AU", "PCN",
+    "protones_1MeV", "protones_10MeV", "protones_60MeV", "bandera_flujo",
+]
+# OMNI marca un faltante llenando de nueves el ancho del campo (formato F o I).
+RELLENOS_EVENTO = {
+    "B": 999.9, "BX": 999.9, "BY_GSE": 999.9, "BZ_GSE": 999.9,  # F6.1, nT
+    "BY_GSM": 999.9, "BZ_GSM": 999.9,                            # F6.1, nT
+    "temperatura": 9999999.0,  # F9.0, K
+    "densidad": 999.9,         # F6.1, N/cm^3
+    "velocidad": 9999.0,       # F6.0, km/s
+    "alfa_protones": 9.999,    # F6.3
+    "presion": 99.99,          # F6.2, nPa
+    "Ey": 999.99,              # F7.2, mV/m
+    "beta": 999.99,            # F7.2
+    "Kp10": 99,                # I3, Kp x 10
+    "Dst": 99999,              # I6, nT
+    "ap": 999,                 # I4, nT
+    "F107": 999.9,             # F6.1, sfu
+    "AE": 9999,                # I5, nT
+    "AL": 99999, "AU": 99999,  # I6, nT
+    "PCN": 999.9,              # F6.1
+    "protones_1MeV": 999999.99,                         # F10.2, 1/(cm^2 s sr)
+    "protones_10MeV": 99999.99, "protones_60MeV": 99999.99,  # F9.2, 1/(cm^2 s sr)
+}
+
+# Versiones del Dst en OMNI según ow_data.html (consultado el 17 dic 2026).
 FIN_DST_FINAL = pd.Timestamp("2020-12-31 23:00")
-FIN_DST_PROVISIONAL = pd.Timestamp("2025-06-30 23:00")
+FIN_DST_PROVISIONAL = pd.Timestamp("2026-09-30 23:00")
 
 
 def _poner_tiempo_ut(datos: pd.DataFrame) -> pd.DataFrame:
@@ -64,6 +96,12 @@ def leer_omni(carpeta: Path) -> pd.DataFrame:
 def leer_tormenta(archivo: Path) -> pd.DataFrame:
     """Lee un archivo de una sola tormenta (formato de 12 columnas)."""
     datos = pd.read_csv(archivo, sep=r"\s+", header=None, names=COLUMNAS_TORMENTA)
+    return _poner_tiempo_ut(datos)
+
+
+def leer_evento(archivo: Path) -> pd.DataFrame:
+    """Lee un archivo de un evento documentado (formato de 28 columnas)."""
+    datos = pd.read_csv(archivo, sep=r"\s+", header=None, names=COLUMNAS_EVENTO)
     return _poner_tiempo_ut(datos)
 
 

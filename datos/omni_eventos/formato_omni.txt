@@ -1,0 +1,32 @@
+  FORMAT OF THE SUBSETTED FILE
+    
+    ITEMS                      FORMAT   
+     
+ 1 YEAR                          I4        
+ 2 DOY                           I4        
+ 3 Hour                          I3        
+ 4 Scalar B, nT                  F6.1      
+ 5 BX, nT (GSE, GSM)             F6.1      
+ 6 BY, nT (GSE)                  F6.1      
+ 7 BZ, nT (GSE)                  F6.1      
+ 8 BY, nT (GSM)                  F6.1      
+ 9 BZ, nT (GSM)                  F6.1      
+10 SW Plasma Temperature, K      F9.0      
+11 SW Proton Density, N/cm^3     F6.1      
+12 SW Plasma Speed, km/s         F6.0      
+13 Alpha/Prot. ratio             F6.3      
+14 Flow pressure                 F6.2      
+15 E elecrtric field             F7.2      
+16 Plasma Beta                   F7.2      
+17 Kp index                      I3        
+18 Dst-index, nT                 I6        
+19 ap_index, nT                  I4        
+20 f10.7_index                   F6.1      
+21 AE-index, nT                  I5        
+22 AL-index, nT                  I6        
+23 AU-index, nT                  I6        
+24 pc-index                      F6.1      
+25 Proton flux (>1 Mev)          F10.2     
+26 Proton flux (>10 Mev)         F9.2      
+27 Proton flux (>60 Mev)         F9.2      
+28 Flux FLAG                     I3        
