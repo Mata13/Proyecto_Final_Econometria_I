@@ -7,7 +7,7 @@ Dos tablas capturadas a mano a partir de fuentes externas. Junto con los datos O
 | Archivo | Qué contiene | Fuente |
 |---|---|---|
 | `protones_noaa.csv` | Nivel S de NOAA y pico de protones > 10 MeV (pfu) dentro de la ventana de cada evento, con hora de inicio y de pico (UT) | Lista oficial de NOAA SWPC, *Solar proton events affecting the Earth environment*: <https://www.ngdc.noaa.gov/stp/space-weather/denig-files/IncomingData_11aug13/SolarProtonEvents/noaa-solar-proton-events-affecting-earth.txt>, consultada el 17 dic 2026 |
-| `afectaciones_ev.csv` | Afectación, entidades, fecha y hora UTC de la afectación y fecha de divulgación de los eventos `EV-…` y de los controles `CTRL-…` | Investigación inicial de Luis e investigación documental del 17 dic 2026 (URL o DOI en la columna `fuentes`) |
+| `afectaciones_ev.csv` | Afectación, entidades, fecha y hora UTC de la afectación y fecha de divulgación de los eventos `EV-…` y de las tormentas de control `CTRL-…` | Investigación inicial de Luis e investigación documental del 17 dic 2026 (URL o DOI en la columna `fuentes`) |
 
 Los eventos `E01`–`E15` no se capturan aquí: `construir_eventos.py` los resume
 directamente de
@@ -16,7 +16,9 @@ directamente de
 ## Reglas de captura
 
 - **Fecha del fenómeno ≠ fecha de la afectación ≠ fecha de divulgación.** Se guardan por
-  separado.
+  separado, porque cualquiera de ellas podría servir como fecha de referencia (día 0) y
+  no siempre coinciden ([`docs/marco_conceptual.md`](../../docs/marco_conceptual.md), §8.1
+  y §8.2).
 - **Una hora no verificada se deja vacía.** Nunca se asigna una hora por aproximación.
 - **Escala S de NOAA** (protones ≥ 10 MeV): S1 ≥ 10 pfu, S2 ≥ 100, S3 ≥ 1000,
   S4 ≥ 10 000, S5 ≥ 100 000. `S0` = sin evento en la lista dentro de la ventana.

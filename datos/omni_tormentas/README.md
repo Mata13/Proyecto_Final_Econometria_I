@@ -285,9 +285,11 @@ Dst y AE no tienen ningún relleno en los 19 archivos.
    `Bz, GSM, nT`.
 3. **Halloween 2003 tiene 70–80 horas sin plasma** (T, N, V): OMNI no tiene medición de
    ninguna nave en esas horas. Los máximos de velocidad y densidad de esa tormenta están **subestimados**.
-4. **Todo está en UT.** Para cruzarlo con la bolsa de Nueva York hay que convertir zona
-   horaria (el proyecto define el día 0 como el primer cierre de NY después del inicio de
-   la tormenta).
+4. **Todo está en UT.** Para cruzarlo con una bolsa hay que convertir a su zona horaria y
+   asignar cada hora a una sesión (la hora `HR` es el promedio de `HR:00` a `HR+1:00`).
+   La propuesta inicial era tomar como día 0 el primer cierre de Nueva York después del
+   inicio de la tormenta. Esa regla sigue **en discusión**: ver
+   [`docs/marco_conceptual.md`](../../docs/marco_conceptual.md), §8.2.
 5. **Promedios horarios.** Picos de minutos quedan suavizados dentro de la hora.
 
 ---

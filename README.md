@@ -75,6 +75,10 @@ Actualmente la carpeta [`codigo/`](codigo/) contiene los primeros análisis expl
 - `01_exploracion_omni.ipynb`: exploración de la serie continua de datos OMNI.
 - `02_exploracion_tormentas.ipynb`: exploración de las tormentas seleccionadas.
 - `omni.py`: funciones auxiliares para trabajar con los datos OMNI.
+- `03_exploracion_eventos.ipynb`: exploración descriptiva de los 26 episodios con afectación documentada y las 2 tormentas de control (`datos/omni_eventos/`), con verificación independiente.
+- `verificar_omni_eventos.py`, `resumen_eventos.py` y `construir_eventos.py`: verifican los archivos por evento y construyen la tabla maestra de episodios. Orden de ejecución: estos tres scripts y después el cuaderno 03.
+
+Los conceptos para cruzar episodios con precios (día 0, fechas de un episodio, ventanas, tormentas de control) están en [`docs/marco_conceptual.md`](docs/marco_conceptual.md), §8.
 
 Las tablas y figuras generadas durante estos análisis se encuentran en [`resultados/`](resultados/).
 

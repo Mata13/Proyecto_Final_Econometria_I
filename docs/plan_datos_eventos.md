@@ -278,26 +278,51 @@ hay que declararlo y usar los controles (tormentas sin afectación) para contras
 
 ---
 
-## 9. Avance al 17 de diciembre, 23:45 (pasos de §8.2)
+## 9. Avance al 18 de diciembre (pasos de §8.2)
 
 | # | Estado | Dónde quedó |
 |---|---|---|
-| 1 | **Pendiente (con Luis)** | Día 0, eventos que entran y papel del AE (D1, D2). Usar la sección 10 del cuaderno 03 |
-| 2 | ✅ Hecho | `datos/omni_eventos/` (26 eventos + 2 controles) y su `README.md` |
+| 1 | **Pendiente (en equipo)** | Fecha de referencia (día 0), episodios que entran y papel del AE (D1, D2). Conceptos en `docs/marco_conceptual.md` §8; datos en la sección 10 del cuaderno 03 |
+| 2 | ✅ Hecho | `datos/omni_eventos/` (26 episodios + 2 tormentas de control) y su `README.md` |
 | 3 | ✅ Hecho | `resultados/tabla_08_eventos_maestro.csv`, generada por `codigo/construir_eventos.py` desde `datos/eventos/` (no se creó `eventos_maestro.csv`: la tabla es un resultado del código) |
 | 4 | ✅ Hecho | `codigo/omni.py` (`leer_evento`), `codigo/resumen_eventos.py` (`tabla_07`) |
-| 5 | ✅ Parcial | `codigo/verificar_omni_eventos.py`: Dst y demás iguales a la serie continua y a los 19 archivos de tormentas; nivel S tomado de la lista oficial de NOAA (termina en 2014). **Falta:** comparar el nivel G con el Kp de GFZ |
-| 5b | ✅ Hecho | **`codigo/03_exploracion_eventos.ipynb`**: inventario, faltantes, indicadores (`tabla_09`), estadísticos (`tabla_10`), Spearman con permutaciones e IC bootstrap (`tabla_11`), época superpuesta, cronología fenómeno–afectación–divulgación (`tabla_12`), una figura por evento (`resultados/eventos/`). Sigue las reglas del curso (Clase 12, Clase 15/05 y 15/07) |
-| 6–9 | Pendiente | Cruce con empresas (Luis), estimación, ficha y entrega |
+| 5 | ✅ Parcial | `codigo/verificar_omni_eventos.py` (archivos iguales a la serie continua y a los 19 archivos de tormentas) y sección 12 del cuaderno 03 (Dst contra Kioto: 12 días con Dst final, diferencia 0 nT; 4 días provisionales de 2024, de −4 a +12 nT; Spearman por dos vías, diferencia 1e-16). Nivel S tomado de la lista oficial de NOAA (termina en 2014). **Falta:** comparar el nivel G con el Kp de GFZ |
+| 5b | ✅ Hecho | **`codigo/03_exploracion_eventos.ipynb`**: inventario, faltantes, indicadores (`tabla_09`), estadísticos (`tabla_10`), Spearman con permutaciones e IC bootstrap (`tabla_11`), época superpuesta, cronología (`tabla_12`), verificación (`tabla_13`) y una figura por episodio (`resultados/eventos/`) |
+| 6–9 | Pendiente | Cruce con empresas, estimación, ficha y entrega |
 
 **Hallazgos del cuaderno 03 que pesan en las decisiones de §6:**
-- 6 de los 26 eventos tienen Dst > −200 nT (EV-1994-01, EV-2005-01, EV-2012-01, EV-2012-03,
-  EV-2022-02, E12): con la regla de solo Dst se quedarían fuera (D1).
-- Dst y AE ordenan distinto a los eventos: ρ = −0.47 (IC 95 % bootstrap −0.73 a −0.11,
-  p = 0.012), que **no** pasa Bonferroni (0.05/21). Dst y Kp coinciden más (ρ = −0.79) (D2).
-- El control CTRL-2001-11-24 tiene un AE mayor que el 81 % de los eventos: la intensidad
-  física sola no explica que haya afectación documentada.
-- Solo 9 eventos tienen divulgación a ≤ 30 días del mínimo de Dst (EV-1989-03, EV-1994-01,
-  EV-2003-HAL, EV-2012-01, EV-2012-03, EV-2022-02, EV-2024-GAN, E13, E14); en 12 fue
-  posterior y 5 no tienen fecha. Para esos 12, el día 0 «divulgación» queda fuera de
-  cualquier ventana corta (D1 de §8.2).
+- 6 de los 26 episodios tienen Dst > −200 nT (EV-1994-01, EV-2005-01, EV-2012-01,
+  EV-2012-03, EV-2022-02, E12): con la regla de solo Dst se quedarían fuera (D1). Varios son
+  eventos de radiación (escala S), no tormentas severas.
+- Dst y AE ordenan distinto a los episodios: ρ = −0.47 (IC 95 % bootstrap −0.72 a −0.09,
+  p = 0.012), que **no** pasa Bonferroni (p < 0.05/21 ≈ 0.0024). Dst y Kp coinciden más
+  (ρ = −0.79). De los 21 pares, 3 quedan en la frontera de Bonferroni y su resultado depende
+  de la semilla (columna `cerca_del_umbral` de la tabla 11): no se reportan como hallazgos.
+- La tormenta de control CTRL-2001-11-24 tiene un AE mayor que el 81 % de los episodios con
+  afectación: la intensidad física sola no explica la afectación documentada.
+- Solo 9 episodios tienen divulgación a 30 días o menos del mínimo de Dst (EV-1989-03,
+  EV-1994-01, EV-2003-HAL, EV-2012-01, EV-2012-03, EV-2022-02, EV-2024-GAN, E13, E14).
+  En 12 fue posterior: E11, E08, E15 y E12 entre 44 y 141 días; E03 y E01, E04–E07, E09,
+  E10 años después. 5 no tienen fecha. Para los posteriores, la divulgación no sirve como
+  día 0 de una ventana corta.
+
+### 9.1 Alineación con los modelos candidatos (`docs/modelos_candidatos_econometria.html`)
+
+La ficha de Luis (18 dic) plantea cuatro modelos, todos dentro del temario del curso
+(MCO, datos panel, logit/probit). Qué aporta la línea física a cada uno:
+
+| Modelo | Qué necesita de la parte física | Qué ya existe | Qué falta |
+|---|---|---|---|
+| **A · Estudio de eventos** | Catálogo de episodios con cronología verificada y fecha de referencia | `tabla_08` (catálogo), `tabla_12` (cronología), §8 del marco conceptual | Elegir la fecha de referencia; mapear cada fecha UT a una sesión de cada bolsa |
+| **B · Regresión por regímenes** | Intensidad continua (Dst, AE) y una regla de activación fijada antes de ver rendimientos | Serie continua 1998–2026 con Dst y AE (`datos/omni_tormentas_continuo/`); correlaciones entre medidas (`tabla_11`) | Resumir la intensidad por intervalo cierre a cierre de cada bolsa; contar sesiones en el régimen activo |
+| **C · Panel con exposición** | La misma intensidad por sesión, común a todas las empresas | Lo mismo que B | La clasificación de exposición es de la línea financiera |
+| **D · Logit/probit** | Régimen e intensidad por sesión | Lo mismo que B | El umbral de pérdida es de la línea financiera |
+
+**Cambios de vocabulario para alinear:** las ventanas de `datos/omni_eventos/` son ventanas
+de **adquisición**, no econométricas; «control» se usa solo como **tormenta de control**
+en la parte física; la fecha de referencia puede ser alerta, inicio, intensidad máxima o
+divulgación (marco conceptual, §8).
+
+**Siguiente tarea física que comparten B, C y D:** una tabla diaria por sesión de bolsa
+con Dst mínimo, AE máximo y horas sobre umbral en el intervalo cierre a cierre. Se hace
+después de que el equipo elija bolsas y horarios.
