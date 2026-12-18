@@ -87,6 +87,61 @@ class DiagnosticoTest(unittest.TestCase):
             self.assertFalse(ticker.return_value.history.call_args.kwargs["auto_adjust"])
             self.assertTrue(ticker.return_value.history.call_args.kwargs["actions"])
 
+    def test_solo_cache_ausente_conserva_evidencia_y_fecha(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            salida = Path(tmp) / "inventario.csv"
+            with patch.object(vd, "consultar_yahoo", return_value=self.respuesta()), patch.object(vd.time, "sleep"):
+                previa = vd.diagnosticar(["DE"], salida=salida, cache=tmp)[0]
+            with patch.object(vd, "consultar_yahoo", side_effect=AssertionError("No debe haber red")):
+                actual = vd.diagnosticar(["DE"], salida=salida, cache=tmp, solo_cache=True)[0]
+            for campo in vd.CAMPOS:
+                if campo not in {"accion_ejecucion", "fecha_revision"}:
+                    self.assertEqual(str(previa[campo]), actual[campo])
+            self.assertEqual(actual["accion_ejecucion"], "sin_cache")
+
+    @staticmethod
+    def respuesta(estado="recuperada"):
+        return dict(estado=estado, fechas=["2020-01-02"], numero_observaciones=1,
+                    numero_filas_respuesta=1, filas_sin_cierre=0, fechas_duplicadas=0,
+                    variables=["Close"], no_nulos={"Close": 1}, acciones={}, metadatos={},
+                    parametros=dict(vd.PARAMETROS, start="1997-01-01", end="2026-08-02"),
+                    version="prueba", fecha_consulta="2026-12-16T00:00:00+00:00")
+
+    def test_alternativa_omitida_conserva_resultado_y_error_nuevo_se_registra(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            salida = Path(tmp) / "inventario.csv"
+            with patch.object(vd, "consultar_yahoo", return_value=self.respuesta()), patch.object(vd.time, "sleep"):
+                previas = vd.diagnosticar(["FTS"], alternativas=True, salida=salida, cache=tmp)
+                actuales = vd.diagnosticar(["FTS"], salida=salida, cache=tmp)
+            p = next(f for f in previas if f["ticker_proveedor"] == "FTS")
+            a = next(f for f in actuales if f["ticker_proveedor"] == "FTS")
+            self.assertEqual(a["numero_observaciones"], str(p["numero_observaciones"]))
+            self.assertEqual(a["fecha_consulta"], p["fecha_consulta"])
+            self.assertEqual(a["accion_ejecucion"], "omitida")
+            with patch.object(vd, "consultar_yahoo", return_value=self.respuesta("error_consulta")), patch.object(vd.time, "sleep"):
+                filas = vd.diagnosticar(["FTS"], salida=salida, cache=tmp, refrescar=True)
+            self.assertEqual(filas[0]["accion_ejecucion"], "error_consulta_nueva")
+            self.assertEqual(filas[0]["estado_consulta"], "error_consulta")
+
+    def test_parametros_distintos_exigen_inventario_independiente(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            salida = Path(tmp) / "inventario.csv"
+            vd.diagnosticar(["DE"], salida=salida, cache=tmp, solo_cache=True)
+            original = salida.read_bytes()
+            with self.assertRaisesRegex(ValueError, "independiente"):
+                vd.diagnosticar(["DE"], inicio="2010-01-01", salida=salida, cache=tmp, solo_cache=True)
+            self.assertEqual(salida.read_bytes(), original)
+            vd.diagnosticar(["DE"], inicio="2010-01-01", salida=Path(tmp) / "otro.csv", cache=tmp, solo_cache=True)
+
+    def test_cache_reutilizada_se_distingue_de_consulta_nueva(self):
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            respuesta = dict(self.respuesta(), ticker_cache="DE")
+            Path(tmp, "resultado.json").write_text(json.dumps(respuesta))
+            with patch.object(vd, "consultar_yahoo", side_effect=AssertionError("Sin red")):
+                filas = vd.diagnosticar(["DE"], salida=Path(tmp) / "i.csv", cache=tmp, solo_cache=True)
+            self.assertEqual(filas[0]["accion_ejecucion"], "reutilizada")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -6,7 +6,7 @@ El proyecto busca investigar si las perturbaciones asociadas al clima espacial p
 
 Partimos de la idea de que las afectaciones tecnológicas, los costos operativos y los cambios en la percepción del riesgo pueden modificar las expectativas de los participantes del mercado y, por tanto, reflejarse en los precios de los activos financieros.
 
-Actualmente contamos con una exploración física inicial, la investigación documental empresarial consolidada y un diagnóstico financiero preliminar de los 28 candidatos. Se recuperaron temporalmente 21 series para comprobar disponibilidad; la adquisición definitiva sigue pendiente. La delimitación definitiva de la investigación y la selección de la metodología econométrica se realizarán una vez evaluada la disponibilidad y compatibilidad de estos datos.
+Actualmente contamos con una exploración física inicial, la investigación documental empresarial consolidada y un diagnóstico financiero preliminar de los 28 candidatos. Se recuperaron temporalmente 21 series para comprobar disponibilidad. Ya se adquirieron localmente 20 empresas y ocho referencias de mercado, tras la confirmación del usuario de haber obtenido permiso previo. El registro conserva las adquisiciones y los intentos anteriores; Finlandia tiene cobertura parcial en dos índices distintos, sin empalmarlos. La delimitación definitiva de la investigación y la selección de la metodología econométrica se realizarán una vez evaluada la disponibilidad y compatibilidad de estos datos.
 
 ## Organización del repositorio
 
@@ -64,7 +64,7 @@ El archivo [`datos/referencia_spaceweatherlive_top50.csv`](datos/referencia_spac
 
 Las instrucciones para documentar los datos existentes y las futuras adquisiciones se encuentran en [`datos/instrucciones_documentacion_datos.md`](datos/instrucciones_documentacion_datos.md).
 
-Conforme avance el proyecto, se incorporarán los datos financieros y la información física adicional que resulte pertinente.
+El uso financiero previsto es exclusivamente universitario, académico, interno y no comercial. Los originales financieros se conservarán en `datos/bursatiles/descargas_locales/`, excluida de Git. Compartirlos entre integrantes también exige permiso aplicable; la visibilidad del repositorio no concede derechos sobre datos o derivados. Conforme avance el proyecto, se incorporará la información física adicional pertinente.
 
 El [diagnóstico bursátil](datos/bursatiles/README.md) documenta fuentes, cobertura, identidad, acceso y pendientes de los 28 candidatos. Sus resultados están en el [inventario de disponibilidad](datos/bursatiles/inventario_disponibilidad.csv); no se publican series de precios descargadas.
 
@@ -78,7 +78,7 @@ Actualmente la carpeta [`codigo/`](codigo/) contiene los primeros análisis expl
 
 Las tablas y figuras generadas durante estos análisis se encuentran en [`resultados/`](resultados/).
 
-La línea financiera se encuentra en [`codigo/financiero/`](codigo/financiero/README.md): incluye el script importable [`verificar_disponibilidad.py`](codigo/financiero/verificar_disponibilidad.py), la correspondencia explícita de instrumentos y sus instrucciones de ejecución. La descarga definitiva se implementará por separado. Los notebooks y el módulo físico conservan sus ubicaciones.
+La línea financiera se encuentra en [`codigo/financiero/`](codigo/financiero/README.md): incluye el script importable [`verificar_disponibilidad.py`](codigo/financiero/verificar_disponibilidad.py), la correspondencia explícita de instrumentos y sus instrucciones de ejecución. El script independiente [`descargar_datos.py`](codigo/financiero/descargar_datos.py) permite seleccionar bloques, conservar originales locales, reutilizar adquisiciones compatibles y verificar archivos mediante SHA-256. El [registro de descargas](datos/bursatiles/registro_descargas.csv) distingue adquisiciones, reutilizaciones, errores y casos no adquiridos. Las [condiciones y resultados actuales](datos/bursatiles/README.md#preparación-y-ejecución-de-la-adquisición-17-de-diciembre-de-2026) documentan el respaldo de permiso confirmado, los resultados y las validaciones pendientes. Los notebooks y el módulo físico conservan sus ubicaciones.
 
 La organización y documentación detallada de estos resultados se realizará una vez concluida la etapa actual de documentación de los datos.
 
