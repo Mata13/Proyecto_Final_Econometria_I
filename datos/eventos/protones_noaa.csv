@@ -1,0 +1,29 @@
+id_evento,nivel_S,pico_pfu_10MeV,inicio_utc,pico_utc,nota
+EV-1989-03,S3,3500.0,1989-03-08 17:35,1989-03-13 06:45,Otro evento de 2000 pfu inicia 1989-03-17 18:55 con pico el 18 (fuera de la ventana)
+EV-1994-01,S0,,,,Sin evento de protones en la lista
+E01,S2,210.0,1998-05-06 08:45,1998-05-06 09:45,Tambien 150 pfu el 1998-05-02 (pico 16:50)
+E02,S1,44.0,1998-09-25 00:10,1998-09-25 01:30,
+E03,S0,,,,Sin evento de protones en la lista
+E04,S1,55.0,2000-04-04 20:55,2000-04-05 09:30,
+EV-2000-07,S4,24000.0,2000-07-14 10:45,2000-07-15 12:30,
+E05,S1,17.0,2000-08-11 16:50,2000-08-11 17:40,
+E06,no verificado,,,,"Evento de 320 pfu del 2000-09-12 15:55 con pico 2000-09-13 03:40, antes de la ventana; no se sabe si seguia >= 10 pfu el 14"
+E07,S3,1110.0,2001-04-02 23:40,2001-04-03 07:45,Tambien 35 pfu del 2001-03-29 (pico 03-30 06:10)
+EV-2001-11-06,S4,31700.0,2001-11-04 17:05,2001-11-06 02:15,
+CTRL-2001-11-24,S4,18900.0,2001-11-22 23:20,2001-11-24 05:55,
+EV-2003-HAL,S4,29500.0,2003-10-28 12:15,2003-10-29 06:15,"Tambien 466 (10-26), 1570 (11-02/03) y 353 pfu (11-04/05)"
+E08,S1,13.0,2003-11-21 23:55,2003-11-22 02:30,
+E09,S2,495.0,2004-11-07 19:10,2004-11-08 01:15,
+EV-2005-01,S3,5040.0,2005-01-16 02:10,2005-01-17 17:50,
+E10,S3,3140.0,2005-05-14 05:25,2005-05-15 02:40,
+EV-2012-01,S3,6310.0,2012-01-23 05:30,2012-01-24 15:30,Otro de 796 pfu inicia 2012-01-27 19:05 con pico el 28 (fuera de la ventana)
+EV-2012-03,S3,6530.0,2012-03-07 05:10,2012-03-08 11:15,
+E11,no verificado,,,,La lista consultada termina en feb-2014; en OMNI (100 % de cobertura) el maximo fue 5.05 pfu
+EV-2022-02,no verificado,,,,La lista consultada termina en feb-2014
+EV-2023-04,no verificado,,,,La lista consultada termina en feb-2014
+EV-2024-GAN,no verificado,,,,La lista consultada termina en feb-2014
+E12,no verificado,,,,La lista consultada termina en feb-2014
+E13,no verificado,,,,La lista consultada termina en feb-2014
+CTRL-2025-01-01,no verificado,,,,La lista consultada termina en feb-2014
+E14,no verificado,,,,La lista consultada termina en feb-2014
+E15,no verificado,,,,La lista consultada termina en feb-2014
