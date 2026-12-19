@@ -37,6 +37,7 @@ CAMPOS = [
     "acceso", "redistribucion", "fecha_consulta", "version_yfinance",
     "parametros_consulta", "metadatos_proveedor", "url_identidad",
     "limitaciones", "observaciones",
+    "accion_ejecucion", "fecha_revision",
 ]
 
 
@@ -182,6 +183,18 @@ def consultar_yahoo(ticker, inicio, fin, cache=CACHE, refrescar=False):
     return resultado
 
 
+def leer_consulta_cache(ticker, inicio, fin, cache, version=None):
+    """Lee resúmenes compatibles sin importar yfinance ni consultar la red."""
+    parametros = dict(PARAMETROS, start=inicio.isoformat(), end=(fin + timedelta(days=1)).isoformat())
+    compatibles = []
+    for p in Path(cache).glob("*.json"):
+        c = json.loads(p.read_text(encoding="utf-8"))
+        if (c.get("ticker_cache") == ticker and c.get("parametros") == parametros
+                and (version is None or c.get("version") == version)):
+            compatibles.append(c)
+    return max(compatibles, key=lambda c: c["fecha_consulta"]) if compatibles else None
+
+
 def verificar_identidad(instrumento, metadatos):
     nombre = normalizar(metadatos.get("longName", "") + metadatos.get("shortName", ""))
     nombres = instrumento["nombres_esperados"].split("|")
@@ -218,6 +231,15 @@ def diagnosticar(candidatos=None, inicio="1997-01-01", fin="2026-08-01",
         raise ValueError("id_registro duplicado en correspondencia")
     if set(empresas) - {x["id_candidato"] for x in mapa}:
         raise ValueError("Hay candidatos sin correspondencia explícita")
+    anteriores = {f["id_registro"]: f for f in leer_csv(salida)} if Path(salida).exists() else {}
+    parametros = dict(PARAMETROS, start=inicio.isoformat(), end=(fin + timedelta(days=1)).isoformat())
+    for inst in mapa:
+        previa = anteriores.get(inst["id_registro"])
+        if inst["id_candidato"] in elegidos and previa and (
+                previa["inicio_solicitado"] != inicio.isoformat()
+                or previa["fin_solicitado"] != fin.isoformat()
+                or (previa["parametros_consulta"] and json.loads(previa["parametros_consulta"]) != parametros)):
+            raise ValueError("Periodo/parámetros distintos: utilice un inventario independiente con salida/--salida")
     filas, consultas = [], {}
     for instrumento in mapa:
         candidato = instrumento["id_candidato"]
@@ -232,21 +254,32 @@ def diagnosticar(candidatos=None, inicio="1997-01-01", fin="2026-08-01",
                     fecha_consulta=datetime.now(timezone.utc).isoformat(timespec="seconds"))
         fechas = None
         consultar = instrumento["consultar"] == "si" or (alternativas and instrumento["consultar"] == "alternativa")
+        accion = "omitida"
         if consultar and not solo_cache:
             ticker = instrumento["ticker_proveedor"]
+            from importlib.metadata import version
+            reutilizada = ticker in consultas or (not refrescar and leer_consulta_cache(
+                ticker, inicio, fin, cache, version("yfinance")) is not None)
             if ticker not in consultas:
                 consultas[ticker] = consultar_yahoo(ticker, inicio, fin, cache, refrescar)
                 print(f"{ticker}: {consultas[ticker]['estado']}", flush=True)
                 time.sleep(0.5)
             consulta = consultas[ticker]
+            accion = "reutilizada" if reutilizada else ("error_consulta_nueva" if consulta["estado"] == "error_consulta" else "consulta_nueva")
         elif consultar and solo_cache:
             # Consultar la misma clave mediante un lector local, sin importar yfinance.
-            disponibles = [json.loads(p.read_text(encoding="utf-8")) for p in Path(cache).glob("*.json")]
-            compatibles = [c for c in disponibles if c.get("ticker_cache") == instrumento["ticker_proveedor"]
-                           and c["parametros"] == dict(PARAMETROS, start=inicio.isoformat(), end=(fin + timedelta(days=1)).isoformat())]
-            consulta = max(compatibles, key=lambda c: c["fecha_consulta"]) if compatibles else None
+            consulta = leer_consulta_cache(instrumento["ticker_proveedor"], inicio, fin, cache)
+            accion = "reutilizada" if consulta else "sin_cache"
         else:
             consulta = None
+        revision = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        previa = anteriores.get(instrumento["id_registro"])
+        if consulta is None and previa:
+            # Omitir/reproducir sin caché no equivale a obtener evidencia nueva.
+            fila = dict(previa, accion_ejecucion=accion, fecha_revision=revision)
+            filas.append(fila)
+            continue
+        fila.update(accion_ejecucion=accion, fecha_revision=revision)
         if consulta:
             metadatos = consulta.get("metadatos", {})
             fila.update(estado_consulta=consulta["estado"], tipo_error=consulta.get("tipo_error", ""),
@@ -290,9 +323,7 @@ def diagnosticar(candidatos=None, inicio="1997-01-01", fin="2026-08-01",
         if any(e["estado"].startswith("sin_observaciones_cercanas") for e in eventos) and fila["estado_disponibilidad"] == "recuperada_identidad_verificada":
             fila["estado_disponibilidad"] = "recuperada_cobertura_parcial"
         filas.append(fila)
-    anteriores = leer_csv(salida) if Path(salida).exists() else []
     nuevas = {f["id_registro"]: f for f in filas}
-    anteriores = {f["id_registro"]: f for f in anteriores}
     anteriores.update(nuevas)
     guardar_csv(salida, list(anteriores.values()))
     return filas

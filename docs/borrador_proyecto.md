@@ -56,6 +56,8 @@ También es necesario distinguir al operador observado de su matriz histórica, 
 
 Algunos antecedentes, como Hydro-Québec en 1989, los satélites Anik en 1994 o Starlink en febrero de 2022, son útiles para justificar los mecanismos aunque la entidad no tuviera un activo bursátil directamente utilizable en el momento del evento o el episodio quede fuera de la cobertura física actual. Otros casos, como las tormentas de Halloween de 2003, las desviaciones de rutas polares en 2005 y 2012, las afectaciones eléctricas en Suecia en 2023 y la tormenta Gannon de mayo de 2024, permiten examinar distintos mecanismos dentro de la etapa exploratoria.
 
+Las correspondencias documentadas entre empresas y episodios permiten justificar mecanismos de exposición, pero no delimitan todas las combinaciones susceptibles de análisis. Como propuesta para discutir al integrar ambas líneas, podríamos estudiar una empresa durante otros episodios, aunque no se haya documentado una afectación propia, si su exposición tecnológica, operativa o económica era justificable en esa fecha, el episodio presentaba mecanismos físicos pertinentes y existe información de la identidad bursátil correspondiente. Una afectación GNSS puede motivar estudiar otras empresas dependientes de esa tecnología durante episodios comparables, anteriores o posteriores, sin atribuirles el incidente original. Adquirir series continuas de las 20 identidades verificadas preliminarmente mantiene abiertas esas posibilidades; los bloques de adquisición no son una muestra definitiva.
+
 Los registros documentales no constituyen necesariamente episodios independientes: una misma tormenta puede dar lugar a varias afectaciones. Tampoco son una muestra representativa de todos los eventos, pues la documentación pública puede favorecer casos severos o empresas visibles. Utilizaremos estos antecedentes para orientar la interpretación física y económica, no como criterio único para seleccionar los episodios de estimación.
 
 ## Caracterización de la actividad física y de los episodios
@@ -76,6 +78,8 @@ Estos umbrales no necesariamente coinciden y podrían variar según las caracter
 
 Por ello, una de las primeras tareas consistirá en caracterizar empíricamente la actividad geomagnética, identificar episodios de distintas intensidades y contrastarlos, cuando sea posible, con evidencia de afectaciones tecnológicas.
 
+La futura correspondencia entre empresas y episodios debería integrar los eventos con afectaciones documentadas, los preseleccionados por la línea física y otros que se identifiquen sistemáticamente en las series físicas continuas. Para cada combinación habrá que contrastar los mecanismos físicos presentes, la exposición empresarial vigente y la información financiera de la identidad pertinente. Esta ampliación se propone para discusión conjunta; todavía no establece reglas definitivas ni una matriz empresa–evento.
+
 La selección definitiva de umbrales deberá apoyarse en esta información y establecerse sin utilizar los resultados bursátiles de los eventos como criterio de selección.
 
 ### Dimensión histórica
@@ -86,7 +90,7 @@ Inicialmente contemplamos utilizar información desde aproximadamente el año 20
 
 No obstante, ampliar el horizonte histórico también introduce algunas consideraciones. Las tecnologías utilizadas por las empresas, su exposición operativa y sus estrategias de mitigación pueden cambiar considerablemente durante este periodo.
 
-Una tormenta de determinada intensidad podría tener consecuencias diferentes en distintos momentos históricos.
+Una tormenta de determinada intensidad podría tener consecuencias diferentes en distintos momentos históricos. Las afectaciones anteriores podrían impulsar aprendizaje operativo, medidas preventivas e inversiones que modifiquen la vulnerabilidad; también los participantes del mercado podrían aprender sobre la exposición empresarial. Estos mecanismos son posibilidades por investigar, no efectos demostrados ni necesariamente identificables con los datos disponibles.
 
 Si contamos con información suficiente, sería interesante explorar si la susceptibilidad de las empresas ha cambiado con el tiempo, por ejemplo, como resultado de mejoras tecnológicas o estrategias de prevención. En caso contrario, estos cambios deberán reconocerse como una posible limitación del análisis.
 
@@ -118,6 +122,8 @@ Sin embargo, trabajar con datos horarios también podría reducir considerableme
 
 Además, los fenómenos geomagnéticos ocurren de manera continua, mientras que los mercados financieros tienen horarios de negociación, días inhábiles y periodos de cierre. Esto deberá considerarse al sincronizar ambas fuentes de información.
 
+La fecha calendario de un precio diario no identifica su instante efectivo de cierre. Distinguiremos la fecha local y sesión del mercado, sus aperturas, cierres e interrupciones, el tiempo UTC del fenómeno y la fecha de divulgación de información. Dos mercados con la misma etiqueta de fecha pueden incorporar información distinta por sus horarios. Los calendarios implementados en bibliotecas permiten detectar discrepancias, pero sus excepciones históricas deben contrastarse antes de interpretar una ausencia como dato faltante. La regla definitiva de correspondencia entre eventos y sesiones permanece abierta.
+
 ### Anticipación y formación de expectativas
 
 La ocurrencia física de una tormenta no necesariamente coincide con el momento en el que los participantes del mercado reciben información sobre ella.
@@ -131,6 +137,8 @@ Por ello, nos interesa evaluar si la posible respuesta financiera comienza a man
 Si existe información histórica suficiente sobre alertas y pronósticos, podríamos explorar un indicador de **sorpresa geomagnética**, entendido como la diferencia entre la intensidad esperada del fenómeno y la finalmente observada.
 
 Desde una perspectiva financiera, una tormenta severa previamente anticipada podría generar una respuesta menor que otra de menor intensidad, pero cuyas consecuencias resulten inesperadas.
+
+La revisión de expectativas podría producirse aun cuando una alerta no termine en una afectación operativa. Operadores, fabricantes, accionistas y proveedores de tecnologías de mitigación podrían experimentar consecuencias diferentes, incluso de signos opuestos. La mitigación podría reducir pérdidas esperadas, mientras otros participantes podrían percibir nuevas oportunidades o costos. No presuponemos que esas respuestas existan ni que puedan distinguirse econométricamente. Habrá que reconstruir alertas, pronósticos e información pública disponible en cada momento, sin utilizar revelaciones retrospectivas como si el mercado las hubiera conocido entonces.
 
 La incorporación de esta dimensión dependerá de la disponibilidad de información y de su relevancia dentro del alcance definitivo del proyecto.
 
@@ -151,6 +159,10 @@ Una tormenta geomagnética podría incrementar la incertidumbre sobre las operac
 Por ello, además de los rendimientos, nos interesa explorar la disponibilidad de otras variables. La volatilidad realizada podría servir para estudiar cambios en la magnitud de las fluctuaciones bursátiles, el volumen negociado para examinar la actividad de los participantes del mercado, y la volatilidad implícita para investigar cambios en las expectativas de incertidumbre a partir del mercado de opciones. También podrían considerarse otros activos financieros si aportan una dimensión relevante al problema.
 
 Los rendimientos constituirán el punto de partida. La incorporación de las demás variables no representa un compromiso metodológico, sino un conjunto de posibilidades que deberán evaluarse durante el análisis exploratorio.
+
+Su interpretación dependerá de la identidad del instrumento y de la convención de precios. Un ticker actual puede incorporar historia de otra empresa o de un vehículo anterior, y las fusiones, quiebras o escisiones pueden cambiar la exposición económica aun dentro de una serie continua. La auditoría distingue tramos bursátiles preliminares; sus límites no prueban por sí solos continuidad económica. Habrá que justificar qué negocios y derechos financieros representa cada periodo antes de relacionarlo con la exposición tecnológica.
+
+Los rendimientos simples expresan cambios relativos del precio; los logarítmicos, diferencias de sus logaritmos, requieren precios estrictamente positivos y se acumulan sumando. En ambos casos deben compararse unidades compatibles. Close puede incorporar splits aunque no se active el autoajuste de la biblioteca; Adj Close pretende incorporar además distribuciones bajo la convención del proveedor, que debe verificarse. Las distribuciones en especie y escisiones exigen atención particular: un cambio de precio de la acción remanente no equivale necesariamente al rendimiento total del accionista. Tampoco una variación entre dos observaciones disponibles representa siempre una sola sesión si falta información intermedia. Los [criterios de tratamiento financiero](criterios_tratamiento_datos_financieros.md) desarrollan estos fundamentos sin adoptar aún la convención definitiva.
 
 ## Identificación del efecto financiero
 
@@ -250,6 +262,8 @@ Comparar directamente sus rendimientos podría llevarnos a confundir diferencias
 
 Los modelos de mercado y, eventualmente, los modelos multifactoriales permitirían caracterizar el comportamiento habitual de los rendimientos de cada empresa en función de sus sensibilidades a determinados factores financieros.
 
+La referencia tendrá que ser compatible con la moneda, horarios, cobertura y magnitud económica del rendimiento empresarial. Un índice de precios, un índice de rendimiento total y un ETF ajustado por distribuciones no son intercambiables. Las dos referencias finlandesas adquiridas difieren en composición y cobertura, por lo que no se empalman para completar artificialmente la historia de Fortum. La disponibilidad de un índice tampoco basta para asignarle el papel de factor financiero ni decidir que su inclusión no absorbe parte del mecanismo de interés.
+
 Una especificación inicial podría ser:
 
 $$
@@ -341,6 +355,8 @@ También será necesario considerar que ambos grupos podrían presentar distinta
 El efecto estimado tendría una interpretación relativa entre grupos, por lo que no necesariamente representaría el efecto financiero total de las tormentas.
 
 ### Modelos de panel y efectos fijos
+
+La cobertura financiera disponible cambia a lo largo del tiempo. Exigir un panel balanceado durante todo el periodo excluiría instrumentos recientes o restringiría fuertemente las fechas; un panel no balanceado conservaría más historia, pero introduciría cambios de composición. Las ventanas disponibles por empresa y episodio ofrecen otra alternativa por evaluar. Debemos distinguir falta de exposición, inexistencia histórica del instrumento y ausencia de información financiera: ninguna equivale a un rendimiento cero ni demuestra selección aleatoria del universo.
 
 Al estudiar simultáneamente distintas empresas a través del tiempo, podríamos encontrar características individuales no observadas que influyen sistemáticamente en sus rendimientos, así como acontecimientos temporales que afectan de manera simultánea a varias empresas.
 
@@ -496,7 +512,11 @@ La selección exclusiva de empresas actualmente cotizadas podría introducir un 
 
 Los episodios de CMP corresponden a identidades sucesivas de Central Maine Power, CMP Group y Energy East; Nova Scotia Power y NS Power Holdings también requieren distinguirse históricamente. RTN anterior a la fusión no se reemplaza automáticamente por RTX, ni United histórica por la serie de la entidad actual. Telesat ofrece un antecedente tecnológico en 1994, pero TSAT sólo comenzó a cotizar en 2021; de forma análoga, la acción posterior de CGN no permite estudiar Ling'ao en 2004. Reconstruir el emisor y el instrumento pertinentes evita atribuir precios de una sucesora a un activo que no existía. Utilizar un accionista o comparable como proxy cambia la exposición económica estudiada y exige justificar su alcance; no restaura la serie inexistente del operador ([identidades históricas](investigacion_empresas_candidatas/investigacion_complementaria/investigacion_documental_geomagnetica.md#5-empresas-entidades-y-alternativas)).
 
+Condicionar todas las combinaciones empresa–evento a afectaciones conocidas también podría sesgar la selección hacia episodios con fallas visibles o mayor documentación. La ausencia de un incidente localizado no prueba ausencia de exposición o efecto, y tampoco demuestra un efecto financiero. Examinar combinaciones justificadas por mecanismos, independientemente de sus movimientos bursátiles, permitiría evaluar esa limitación sin transferir incidentes entre empresas ni asumir que la exposición fue constante.
+
 La selección de empresas, umbrales y ventanas a partir de los resultados financieros podría favorecer artificialmente asociaciones significativas. Por ello los criterios deben justificarse antes del contraste definitivo, mediante evidencia física, económica y de disponibilidad de datos. A su vez, los rendimientos de distintas empresas pueden estar correlacionados y las observaciones de una misma tormenta no son necesariamente independientes. La inferencia deberá reconocer estas estructuras de dependencia, en lugar de asumir que todas las observaciones aportan información independiente.
+
+La detección de valores extremos también debe separarse de su exclusión. Una variación grande puede ser un movimiento económico, un ajuste corporativo o un error; su magnitud no permite decidirlo. Descartarla automáticamente podría eliminar precisamente los shocks que buscamos estudiar y alterar las colas y la volatilidad. Los umbrales diagnósticos activarán comprobaciones; cualquier corrección o exclusión requerirá evidencia independiente de la respuesta observada alrededor de tormentas. Los originales permanecerán separados de las transformaciones y se conservarán sus motivos para reconstruir los datos analizados.
 
 La información sobre alertas, afectaciones y divulgación tampoco será necesariamente completa. Una atribución física realizada retrospectivamente puede ser útil para justificar el mecanismo, pero no representa información disponible para los inversionistas en el momento del episodio. Estas diferencias, junto con los horarios de negociación, la coexistencia de otros shocks y la baja frecuencia de eventos, condicionarán la interpretación del efecto y la precisión de las estimaciones.
 
@@ -506,9 +526,11 @@ La investigación inicial cuenta con 76 referencias: 11 fuentes primarias y una 
 
 La recopilación de datos físicos y la investigación empresarial han avanzado inicialmente en paralelo. La revisión complementaria de los 15 episodios pendientes cierra provisionalmente la búsqueda documental empresarial. Aún debemos localizar los antecedentes de ambas investigaciones en las series físicas y obtener información adicional relevante cuando haga falta. Para cruzar ambos registros se conservarán fechas, fuentes, fenómenos y datos relacionados, distinguiendo cuando sea posible entre el momento físico, la afectación y su divulgación. La existencia de evidencia técnica para un episodio no garantiza identificar un emisor con una afectación económica propia.
 
-Antes de adquirir las series bursátiles debemos investigar las fuentes y comprobar preliminarmente sus instrumentos y cobertura. Se dará prioridad a precios diarios, precios ajustados, volumen y acciones corporativas en series continuas con suficiente historia previa cuando sea posible; intradía, opciones y volatilidad implícita se evaluarán después según su pertinencia. Posteriormente evaluaremos cobertura efectiva, calidad, frecuencia, continuidad de negociación y ajustes. La disponibilidad nominal de un proveedor o una muestra puntual no demuestra qué observaciones existen para cada empresa ni sus limitaciones. También interesa caracterizar su comportamiento habitual y evaluar posibles referencias financieras o empresas comparables. Las condiciones de acceso y redistribución forman parte de la viabilidad de cada fuente.
+La adquisición de las series bursátiles requiere investigar las fuentes y comprobar preliminarmente sus instrumentos y cobertura. Se priorizan precios diarios, precios ajustados, volumen y acciones corporativas en series continuas con suficiente historia previa cuando sea posible; intradía, opciones y volatilidad implícita se evaluarán después según su pertinencia. La auditoría posterior ya contrasta cobertura efectiva, calendarios y anomalías; quedan por completar la corroboración de continuidad, ajustes y la implementación del procesamiento. La disponibilidad nominal de un proveedor o una muestra puntual no demuestra qué observaciones existen para cada empresa ni sus limitaciones. También interesa caracterizar su comportamiento habitual y evaluar posibles referencias financieras o empresas comparables. Las condiciones de automatización, almacenamiento, uso académico interno, intercambio entre los dos integrantes y uso de productos derivados forman parte de la viabilidad de cada fuente; la redistribución pública no es un requisito de adquisición. El proyecto tiene fines exclusivamente universitarios y no comerciales. Al 17 de diciembre local (18 de diciembre UTC) se adquirieron series de 20 empresas y ocho referencias generales, tras confirmar el usuario que obtuvo el permiso previo; el documento está por anexar. Finlandia requiere distinguir OMX Helsinki All-Share PI, con último cierre en 2015, de OMX Helsinki 25, disponible desde 2013; no se empalman ni asignan benchmarks definitivos. El registro de disponibilidad anterior se conserva como diagnóstico, separado de las adquisiciones concretas.
 
 Al integrar ambas líneas, examinaremos primero si los indicadores disponibles representan razonablemente el mecanismo tecnológico que podría afectar a cada empresa. Después estudiaremos la correspondencia de dichos indicadores con los eventos documentados y, finalmente, cruzaremos los episodios con los periodos efectivos de cotización y de exposición tecnológica. Esto implica considerar los horarios y calendarios de los mercados, la resolución temporal y la disponibilidad de suficientes observaciones anteriores y posteriores. No será suficiente conocer el número total de tormentas o la extensión histórica de los precios por separado.
+
+Como antecedente del procesamiento ya se reprodujo una [auditoría de los originales financieros](../datos/bursatiles/auditoria_calidad.md) y se prepararon los [fundamentos de tratamiento](criterios_tratamiento_datos_financieros.md). La integridad de archivos quedó comprobada, pero no equivale a calidad financiera completa; quedan corroboraciones de continuidad, calendarios y ajustes. Los criterios estructurales de consistencia se distinguen de propuestas operativas y decisiones conjuntas pendientes. Aún no se implementaron funciones definitivas de validación ni se construyeron series procesadas, rendimientos definitivos o exploración financiera.
 
 Con estos resultados podremos comparar la viabilidad de estudiar redes eléctricas, operadores satelitales, agricultura de precisión, perforación, aviación u otros mecanismos identificados. También podremos valorar si resulta más interesante centrarnos en la exposición diferencial entre empresas o en una dimensión como las alertas y la percepción de riesgo. No pretendemos implementar todos estos ejes. Buscaremos uno principal y, únicamente si resulta razonable, algún análisis complementario.
 

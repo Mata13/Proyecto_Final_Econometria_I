@@ -1,10 +1,149 @@
-# Diagnóstico preliminar de información bursátil
+# Información bursátil: diagnóstico y adquisición local
 
-**Consulta: 16 de diciembre de 2026.** Esta etapa investiga fuentes y disponibilidad; no constituye adquisición definitiva, muestra econométrica ni validación completa. No se calcularon rendimientos. Las investigaciones documentales originales y la línea física permanecen intactas.
+**Diagnóstico: 16 de diciembre de 2026; adquisición: 17 de diciembre local / 18 de diciembre de 2026 UTC; auditoría posterior: 17 de diciembre, UTC−6.** Se adquirieron series originales locales para 20 empresas y ocho referencias. No constituyen muestra econométrica ni validación completa. La auditoría calculó variaciones únicamente diagnósticas; no hay base definitiva de rendimientos. Las investigaciones documentales originales y la línea física permanecen intactas.
+
+## Auditoría de calidad y preparación del procesamiento
+
+La [auditoría empírica](auditoria_calidad.md) reproduce los principales hallazgos de la revisión independiente de ChatGPT sobre el commit `0df32e7c6381124e8685c7cdd5df23cbd1beca12`, con procedimientos locales y fuentes externas identificadas. Las 56 huellas coinciden; los **172,299 cierres no nulos** no son un conteo de observaciones financieramente utilizables. Incluyen un cierre cero de ENB, señales de precios arrastrados y observaciones anteriores a los tramos preliminares de identidad. Integridad de adquisición y calidad financiera son comprobaciones distintas.
+
+Se documentaron calendarios con exchange_calendars 4.13.1, 215 filas vacías canadienses fuera de sus sesiones, 69 señales de arrastre de Fortum y dos inconsistencias de apertura frente al máximo. Los cierres extraordinarios de HKEX explican ausencias que el calendario propone como sesiones; Toronto 2001-09-11 también requiere reconocer negociación interrumpida. OMXHPI tiene un hueco de 261 sesiones y termina en 2015; OMXH25 empieza en 2013 y presenta otras discrepancias. Sus índices no se empalman. Los ajustes de escisiones, continuidad y varias excepciones siguen por corroborar.
+
+Los [criterios de tratamiento](../../docs/criterios_tratamiento_datos_financieros.md) separan requisitos estructurales, propuestas operativas y decisiones pendientes. La documentación prepara las funciones de validación y los notebooks posteriores; todavía no se implementaron ni se construyeron series procesadas. Las secciones de adquisición y diagnóstico siguientes conservan sus resultados históricos; sus pendientes se precisan mediante esta auditoría.
 
 Se examinaron **28 candidatos**, con **37 combinaciones de candidato, instrumento y proveedor**: 28 principales, tres cotizaciones alternativas y seis rutas especializadas. Se intentaron 25 símbolos distintos de Yahoo (CTP sirve como sondeo para dos identidades separadas). Se recuperaron **21 series**, de las cuales **20** coinciden preliminarmente en nombre, símbolo, mercado, moneda y tipo de instrumento; Gazprom coincide como emisor actual, pero conserva pendiente el enlace histórico. Esto no acredita continuidad de todos los precios retrospectivos.
 
 Hay evidencia de observaciones cercanas para **13 candidatos y 33 registros de episodios o intervalos**. No son 33 tormentas independientes; los dos meses de Delta se contabilizan por separado. Otros siete candidatos con serie e identidad preliminarmente verificadas tienen eventos fuera del periodo, anteriores a su instrumento o sin fecha. Gazprom carece de cobertura para sus episodios.
+
+
+## Preparación y ejecución de la adquisición: 17 de diciembre de 2026
+
+**Resultado: 20/20 empresas y 8/8 referencias recuperadas**, con yfinance 0.2.64, periodo solicitado **1997-01-01–2026-08-01 inclusivo** (`end=2026-08-02`), diario. Se incluyeron las siete referencias iniciales y una adicional finlandesa, OMX Helsinki 25, tras comprobar que el All-Share PI sólo entrega cierres hasta 2015. Se conservan ambos índices por separado. Las descargas ocurrieron entre 2026-12-18T02:18:52 y 02:20:45 UTC, correspondientes al 17 de diciembre por la noche en UTC−6.
+
+El usuario confirmó expresamente que ya obtuvo el permiso previo y que incorporará el documento al repositorio privado junto con los datos. Se procedió sobre esa confirmación, registrada localmente en `.cache/confirmacion_permiso_usuario.json`, con huella en cada adquisición. **El documento todavía no se inspeccionó**; el respaldo figura como `declaracion_usuario`, `documento_pendiente=True`, sin inventar fecha de concesión ni vencimiento. No se cambió la visibilidad ni se incluyeron originales en Git.
+
+El [registro de descargas](registro_descargas.csv) conserva **57 filas de historial**: 27 no adquiridas en la primera ejecución sin permiso, un error DNS de DE en el entorno restringido, 28 adquisiciones exitosas tras habilitar red y una reutilización real de DE comprobada sin red. Son **28 adquisiciones únicas**, cada una con CSV y JSON lateral (56 archivos, aproximadamente 22 MB en conjunto). No se borraron los resultados anteriores. El [inventario del diagnóstico](inventario_disponibilidad.csv) permanece intacto; no se utilizó su caché resumida como fuente de precios.
+
+La verificación de adquisición comprueba **28 archivos de series legibles y sus 28 JSON, todas las huellas y correspondencias, sin inconsistencias de archivos**. En total se recibieron **175,585 filas y 172,299 cierres no nulos**; 120,424 cierres empresariales y 51,875 de referencias. La identidad actual coincide preliminarmente para los 28 bajo el mapa revisado. TSX conserva una alerta inicial por el código de difusión esperado: `TOR` se amplió a `TSI|TOR` al recibir `exchangeName=TSI`, `fullExchangeName=Toronto`, CAD, `INDEX` y el nombre correcto. La verificación comunica esta reevaluación informativa; el registro y el JSON de adquisición conservan la alerta original y no se reescriben.
+
+### Cobertura por instrumento del lote
+
+Las fechas corresponden a cierres no nulos del **conjunto completo recibido**; N excluye filas sin Close. El tramo de identidad se registra por separado. Una serie recuperada no implica que cubra todo el periodo ni que su continuidad esté acreditada.
+
+| Grupo | ID / símbolo | Primer cierre | Último cierre | N cierres | Sin cierre |
+|---|---|---|---|---:|---:|
+| adicional | PEG / `PEG` | 1997-01-02 | 2026-07-31 | 7,441 | 0 |
+| principal | H / `H.TO` | 2015-11-17 | 2026-07-31 | 2,687 | 0 |
+| adicional | FTS / `FTS.TO` | 1997-01-02 | 2026-07-31 | 7,433 | 72 |
+| principal | IRDM / `IRDM` | 2008-03-20 | 2026-07-31 | 4,620 | 0 |
+| principal | GSAT / `GSAT` | 2006-11-02 | 2026-07-31 | 4,965 | 0 |
+| principal | VSAT / `VSAT` | 1997-01-02 | 2026-07-31 | 7,441 | 0 |
+| adicional | TSAT / `TSAT` | 2005-07-27 | 2026-07-31 | 5,286 | 0 |
+| principal | DE / `DE` | 1997-01-02 | 2026-07-31 | 7,441 | 0 |
+| adicional | HAL / `HAL` | 1997-01-02 | 2026-07-31 | 7,441 | 0 |
+| principal | SLB / `SLB` | 1997-01-02 | 2026-07-31 | 7,441 | 0 |
+| adicional | UAL / `UAL` | 2006-02-06 | 2026-07-31 | 5,153 | 0 |
+| principal | DAL / `DAL` | 2007-05-03 | 2026-07-31 | 4,842 | 0 |
+| adicional | ALK / `ALK` | 1997-01-02 | 2026-07-31 | 7,441 | 0 |
+| principal | ENB / `ENB.TO` | 1997-01-02 | 2026-07-31 | 7,434 | 71 |
+| principal | FORTUM / `FORTUM.HE` | 2000-01-03 | 2026-07-31 | 6,745 | 0 |
+| adicional | CGN / `1816.HK` | 2014-12-10 | 2026-07-31 | 2,864 | 0 |
+| principal | RTX / `RTX` | 1997-01-02 | 2026-07-31 | 7,441 | 0 |
+| principal | EXC / `EXC` | 1997-01-02 | 2026-07-31 | 7,441 | 0 |
+| principal | RKLB / `RKLB` | 2020-11-24 | 2026-07-31 | 1,426 | 0 |
+| principal | TRMB / `TRMB` | 1997-01-02 | 2026-07-31 | 7,441 | 0 |
+| referencia | SP500 / `^GSPC` | 1997-01-02 | 2026-07-31 | 7,441 | 0 |
+| referencia | NDX / `^NDX` | 1997-01-02 | 2026-07-31 | 7,441 | 0 |
+| referencia | SPY / `SPY` | 1997-01-02 | 2026-07-31 | 7,441 | 0 |
+| referencia | QQQ / `QQQ` | 1999-03-10 | 2026-07-31 | 6,891 | 0 |
+| referencia | TSX / `^GSPTSE` | 1997-01-02 | 2026-07-31 | 7,433 | 72 |
+| referencia | OMXH / `^OMXHPI` | 1997-01-01 | 2015-12-18 | 4,590 | 2936 |
+| referencia | HSI / `^HSI` | 1997-01-02 | 2026-07-31 | 7,287 | 121 |
+| referencia | OMXH25 / `^OMXH25` | 2013-03-05 | 2026-07-31 | 3,351 | 14 |
+
+Los 20 candidatos previstos tienen correspondencia única en el mapa empresarial, sin discrepancias de símbolo respecto del diagnóstico. Siguen pendientes GAZP, CMP98, CTP00, NSI98, NSH99, EAS, RTN y UAL-HIST; no se buscaron exhaustivamente fuentes adicionales ni se sustituyeron por sucesoras.
+
+Límites preliminares: IRDM desde 2009-09-29 (4,235 cierres), TSAT desde 2021-11-19 (1,177), RTX desde 2020-04-03 (1,589), EXC desde 2000-10-23 (6,480) y RKLB desde 2021-08-25 (1,238). Los originales anteriores se conservan sin atribuirlos a esas identidades. Se mantienen las reservas sobre GHL, Loral, UTX, SPAC Vector, predecesoras/reorganizaciones EXC y su escisión de 2022; UAL/DAL posteriores a quiebra; GSAT y sus cambios de mercado/split; Fortum/Neste y cotizaciones distintas de ENB. El recorte por fecha no prueba continuidad económica.
+
+### Referencias generales investigadas
+
+La [correspondencia de referencias](../../codigo/financiero/referencias_mercado.csv) está separada de candidatos/disponibilidad. Los símbolos se localizaron en fichas de Yahoo; las convenciones e historia documental se contrastaron con administradores/emisores. Los extremos y conteos efectivos están en la tabla anterior y se contrastaron con metadatos. Las fechas de creación/base siguientes no acreditan historia Yahoo adicional ni integridad diaria. Se corrigió el código esperado de difusión TSX tras recibir `TSI`.
+
+| ID | Símbolo Yahoo e identidad | Convención e historia documental |
+|---|---|---|
+| SP500 | [^GSPC](https://finance.yahoo.com/quote/%5EGSPC/) | Índice S&P 500 de precios, USD; [S&P DJI](https://www.spglobal.com/spdji/en/indices/equity/sp-500/) fecha su lanzamiento en 1957. No es la variante de retorno total. |
+| NDX | [^NDX](https://finance.yahoo.com/quote/%5ENDX/) | Nasdaq-100 de precios, USD. La [ficha Nasdaq](https://indexes.nasdaqomx.com/docs/fs_xndx.pdf) distingue NDX de XNDX (retorno total) y documenta historia de la familia desde 1985. |
+| SPY | [SPY](https://finance.yahoo.com/quote/SPY/) | ETF S&P 500, USD; [emisor](https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy): inicio 1993-01-22, distribuciones trimestrales. Precio negociado, gastos y distribuciones propios. |
+| QQQ | [QQQ](https://finance.yahoo.com/quote/QQQ/) | ETF Nasdaq-100, USD; [Invesco](https://www.invesco.com/qqq-etf/en/home.html): inicio 1999-03-10. No puede representar 1997 ni se equipara con NDX. Revisar cambios de estructura del fondo durante la historia. |
+| TSX | [^GSPTSE](https://sg.finance.yahoo.com/quote/%5EGSPTSE/) | S&P/TSX Composite de precios, CAD; [S&P DJI](https://www.spglobal.com/spdji/en/indices/equity/sp-tsx-composite-index): lanzamiento 1977 y variantes Price, Total y Net Total diferentes. |
+| OMXH | [^OMXHPI](https://finance.yahoo.com/quote/%5EOMXHPI/history/) | OMX Helsinki All-Share PI; [Nasdaq](https://indexes.nasdaqomx.com/index/overview/omxhpi): base 1990-12-28. [Aviso Nasdaq](https://view.news.eu.nasdaq.com/view?id=bef869bb289b5836a9119746accc2a499&lang=en) distingue PI de GI. Yahoo etiqueta Stockholm/EUR: verificar mercado de difusión y convención anterior al euro; no asumir activo sueco. |
+| HSI | [^HSI](https://finance.yahoo.com/quote/%5EHSI/) | Hang Seng, HKD; identidad contrastada con [administrador HSI](https://www.hsi.com.hk/eng/indexes/all-indexes/hsi). Se propone la variante de precios, sin asumir retorno total. |
+| OMXH25 | [^OMXH25](https://finance.yahoo.com/quote/%5EOMXH25/history/) | Referencia adicional ante el truncamiento de OMXHPI. [Nasdaq](https://indexes.nasdaqomx.com/Index/Overview/OMXH25) describe una cesta de 25 valores líquidos; su [tabla de variantes](https://indexes.nasdaqomx.com/docs/Index_Versions_OMXH25.pdf) identifica OMXH25 como Price Return, EUR. Composición distinta de All-Share PI; no empalmar. |
+
+Hay referencias adquiridas para los cuatro mercados. Estados Unidos y Canadá alcanzan los extremos objetivo; HSI/Hong Kong también, con filas vacías intermedias por revisar. Para Finlandia, OMXHPI sirve preliminarmente hasta 2015 y OMXH25 desde 2013 hasta 2026; ninguno ofrece por sí solo toda la cobertura objetivo y no se unen automáticamente. SPY/QQQ aportan la posibilidad de conservar precios ajustados por distribuciones además de los índices de precios. **Adj Close en un índice de precios no lo convierte en retorno total.** Tampoco el precio ajustado de un ETF equivale exactamente al índice: incorpora condiciones del fondo, gastos, distribuciones y metodología del proveedor. No se adquirieron variantes adicionales de retorno total ni se asignaron benchmarks definitivos a empresas.
+
+### Condiciones de acceso, uso y almacenamiento revisadas el 17 de diciembre
+
+El uso previsto es exclusivamente universitario, académico, interno y no comercial. Las [condiciones oficiales Yahoo para México](https://legal.yahoo.com/mx/es/yahoo/terms/otos/index.html) localizadas inicialmente exigen permiso previo para automatizar. Tras la primera ejecución sin adquisición, el usuario confirmó que **ya obtuvo ese permiso** y pidió proceder. Se acepta esa confirmación como respaldo operativo de esta ejecución y se distingue del documento, que sigue por anexar y no fue examinado. El registro identifica esa procedencia y la huella de la declaración local, sin presentar como verificado un contrato no recibido.
+
+La [ayuda de proveedores](https://help.yahoo.com/kb/account/SLN2310.html) restringe redistribución; un repositorio privado por sí solo no concede derechos. Se mantiene el alcance académico indicado y los originales excluidos de Git; el usuario gestionará la incorporación del permiso y datos conforme a su autorización. No se publicó información, modificó visibilidad, compraron servicios ni usaron credenciales. La licencia Apache del [código yfinance](https://github.com/ranaroussi/yfinance) es distinta de los derechos de los datos y derivados.
+
+Las páginas legales se localizaron indexadas; falló su apertura íntegra y no se afirma una revisión completa de todos los términos. La [ayuda oficial de CSV](https://help.yahoo.com/kb/finance-app-for-ios/download-historical-data-yahoo-finance-sln2311.html) describe otra vía de descarga, no utilizada. La confirmación del usuario resolvió el impedimento operativo anterior sin atribuir un alcance contractual adicional ni inventar vigencia. El [procedimiento del código](../../codigo/financiero/README.md#permiso-previo-y-ejecución-autorizada) explica ambos tipos de respaldo.
+
+### Organización y convenciones del descargador
+
+```text
+datos/bursatiles/
+├── README.md
+├── inventario_disponibilidad.csv   # diagnóstico del día 16, conservado
+├── registro_descargas.csv          # historial de ejecuciones/adquisiciones concretas
+└── descargas_locales/              # originales locales excluidos de Git
+    ├── empresas/                  # CSV + JSON por adquisición/instrumento
+    └── benchmarks/                # referencias separadas
+```
+
+`descargas_locales/` y `.cache/` ya están excluidas por [`.gitignore`](../../.gitignore). No se crearon carpetas procesadas vacías ni panel. Los originales financieros adquiridos permanecen locales y fuera de los cambios de Git. Se mantiene el repositorio con su visibilidad actual.
+
+El [script](../../codigo/financiero/descargar_datos.py) conserva **todas** las filas y columnas de `history` en CSV, con metadatos JSON, parámetros, versión y UTC; son la respuesta original de la biblioteca, no el HTTP bruto anterior a yfinance. El lector restaura la zona horaria y verifica archivos. Cada adquisición usa un nombre nuevo con ID, clave de solicitud y UUID. Cambios de parámetros/resultados no sobrescriben originales; la reconsulta explícita crea otra versión. Una reutilización conserva archivo y fecha de adquisición y registra otra ejecución. Cada CSV/JSON tiene SHA-256 en el registro; se verificaron las 56 huellas reales. Los cambios de criterio de identidad se informan por separado, sin alterar las adquisiciones originales.
+
+Parámetros y variables objetivo siguen los del diagnóstico: Open, High, Low, Close, Adj Close, Volume, Dividends, Stock Splits y Capital Gains si se reciben, con `auto_adjust=False`, `back_adjust=False`, `actions=True`, `repair=False`, `keepna=True`, diario. OHLC puede estar ajustado por splits Yahoo; no se afirma precio original de cinta. No se convierte moneda, interpola, ajusta manualmente ni construyen rendimientos. La presencia de un campo o un cero de acción corporativa no prueba su integridad histórica.
+
+El conjunto completo recibido y el tramo de identidad se resumen por separado, sin guardar un recorte como si probara continuidad. Mantener atención sobre GHL/IRDM, Loral/TSAT, UTX/RTX, Vector/RKLB, predecesoras/EXC y escisión 2022, UAL/DAL posteriores a reorganización, GSAT y sus cambios de mercado/split, Fortum/Neste y cotizaciones separadas de ENB. Los [límites del mapa](../../codigo/financiero/instrumentos_proveedores.csv) se respetan; los campos vacíos no acreditan continuidad completa.
+
+### Diferencias, validaciones y siguiente etapa
+
+Los 20 instrumentos empresariales reproducen **sin diferencias** los extremos, filas recibidas, cierres no nulos, filas sin cierre y conteos/extremos de identidad del diagnóstico del día 16. No se comparan valores de precios con aquel diagnóstico porque sólo conservó resúmenes. La nueva contribución empírica es conservar originales de las 20 empresas y ocho referencias con trazabilidad y controles básicos.
+
+No se encontraron fechas duplicadas en ninguna de las **175,585 filas**, desorden temporal ni filas fuera del periodo solicitado. Todos los archivos contienen Open, High, Low, Close, Adj Close, Volume, Dividends y Stock Splits; SPY y QQQ incluyen además Capital Gains. Todos tienen Adj Close disponible para sus cierres no nulos, sin certificar la metodología de ajuste. Hay dividendos registrados en 18 de los 28 instrumentos y splits en 13; estos conteos incluyen el conjunto completo, incluso predecesoras, y no se atribuyen automáticamente al tramo posterior de identidad. Capital Gains no presenta importes distintos de cero.
+
+Se conservaron **3,286 filas sin Close**, sin atribuirlas a sesiones faltantes:
+
+| Instrumento | Sin Close | Intervalo de esas filas | Observación básica |
+|---|---:|---|---|
+| FTS.TO | 72 | 1997-03-28–2004-12-28 | Reproduce diagnóstico. |
+| ENB.TO | 71 | 1997-03-28–2004-12-28 | Reproduce diagnóstico. |
+| ^GSPTSE | 72 | 1997-03-28–2004-12-28 | Filas vacías por contrastar con calendario canadiense. |
+| ^OMXHPI | 2,936 | 2006-10-16–2026-07-31 | Último cierre no nulo 2015-12-18; filas posteriores no aportan cobertura. |
+| ^HSI | 121 | 1997-02-06–2017-08-23 | Contrastar calendario y respuesta Yahoo. |
+| ^OMXH25 | 14 | 2013-06-21–2024-12-06 | Contrastar calendario y respuesta Yahoo. |
+
+Estas filas carecen de todos los OHLC y no registran acciones corporativas distintas de cero. El resto de instrumentos no presenta filas sin cierre. No se eliminaron, interpolaron ni clasificaron como días hábiles faltantes.
+
+Validaciones ejecutadas: 19 pruebas sin red (ocho originales + cuatro de conservación + siete del descargador, ahora también con confirmación explícita y reevaluación de identidad); auditoría real de 28 CSV y 28 JSON, huellas y correspondencias; selección de 20 empresas y ocho referencias; comparación de resúmenes empresariales con diagnóstico; reutilización real de DE con consulta de red bloqueada; exclusión Git, enlaces y conservación de la línea física/investigación original. El error DNS inicial quedó en el historial y se resolvió al ejecutar con red habilitada. La auditoría tiene cero inconsistencias y una reevaluación informativa de TSX.
+
+Pendientes concretos:
+
+1. Incorporar el documento del permiso anunciado por el usuario y relacionarlo con la confirmación provisional, conservando las huellas históricas.
+2. Completar corroboraciones de calendarios históricos y excepciones a partir de la [auditoría](auditoria_calidad.md), que ya contrasta las filas vacías y las sesiones con bibliotecas versionadas. No asumir continuidad por extremos coincidentes ni eliminar contradicciones automáticamente.
+3. Verificar acciones corporativas, liquidez, ajustes, moneda histórica y continuidad económica por fecha antes de construir rendimientos. Investigar el inicio de Hydro One y Fortum si se requieren esos tramos. Evaluar las dos referencias finlandesas sin empalmarlas ni asignar aún benchmark definitivo.
+4. Explorar después rendimientos/volumen/variabilidad y cruzar mecanismos físicos, exposición vigente y cronología informativa. Las decisiones conjuntas de muestra, pregunta, hipótesis y metodología siguen pendientes; no se seleccionó por movimientos bursátiles.
+
+Los cambios abarcan el descargador y sus pruebas, mapa de referencias, registro, diagnóstico y pruebas previas, ambos README financieros y README/bitácora/itinerario/borrador. No se modificaron dependencias, mapa empresarial, inventario diagnóstico, investigaciones originales, datos físicos, notebooks ni resultados físicos. No se realizaron commits ni push.
+
+---
+
+## Antecedente: diagnóstico del 16 de diciembre de 2026
+
+Las secciones siguientes conservan los resultados y reservas de la intervención anterior; el plan de entonces queda actualizado por la ejecución descrita arriba.
 
 ## Objetivo y archivos
 
@@ -50,7 +189,7 @@ Las fechas son **primera y última observación con Close no nulo**. «Tramo» a
 | RKLB | RKLB / Yahoo | 2020-11-24–2026-07-31; 1,426 | Tramo Rocket Lab desde 2021-08-25: 1,238 observaciones; antes Vector/SPAC. Observaciones noviembre 2025. |
 | TRMB | TRMB / Yahoo | 1997-01-02–2026-07-31; 7,441 | Identidad preliminar verificada y ticker histórico documentado; observaciones cercanas a ocho episodios 1998–2005. |
 
-Las filas sin cierre se excluyen del conteo de observaciones; podrían ser filas de acciones corporativas, celdas vacías o problemas del proveedor. **No se etiquetan como sesiones faltantes**. No se detectaron fechas duplicadas entre las observaciones con cierre. No se han comprobado calendarios bursátiles, integridad diaria, precios atípicos ni ajustes completos.
+Las filas sin cierre se excluyen del conteo de observaciones; podrían ser filas de acciones corporativas, celdas vacías o problemas del proveedor. **No se etiquetan como sesiones faltantes**. No se detectaron fechas duplicadas entre las observaciones con cierre. En aquel diagnóstico no se comprobaron calendarios bursátiles, integridad diaria, precios atípicos ni ajustes completos; la auditoría posterior documenta los contrastes realizados y las corroboraciones pendientes.
 
 ## Fuentes investigadas y grado de comprobación
 
@@ -92,7 +231,7 @@ Los campos solicitados se complementan con:
 
 - `estado_consulta`: `recuperada`, `error_consulta`, `vacia_no_concluyente` o `no_consultada`; separa resultado técnico de elegibilidad.
 - `fin_api_exclusivo`, `version_yfinance`, `parametros_consulta`: versión exacta y solicitud reproducible.
-- `numero_filas_respuesta`, `filas_sin_cierre`, `fechas_duplicadas`, `conteos_no_nulos`: separan filas devueltas de observaciones financieras válidas para este diagnóstico.
+- `numero_filas_respuesta`, `filas_sin_cierre`, `fechas_duplicadas`, `conteos_no_nulos`: separan filas devueltas de observaciones con cierre no nulo para este diagnóstico.
 - `primera/ultima_observacion_identidad`, `observaciones_identidad`: fechas con cierre dentro del tramo preliminar, además de la cobertura total recibida. No se exporta la serie recortada. Los conteos de variables/acciones corresponden a **toda la respuesta**, por lo que, por ejemplo, los dividendos TSAT anteriores a 2021 no se atribuyen a Telesat.
 - `metadatos_proveedor`, `url_identidad`, `estado_identidad`: evidencia y grado de identificación. La verificación automática comprueba emisor actual y correspondencia con el mapa; no certifica clase/ISIN, mercados por año ni toda la historia retrospectiva.
 - `cobertura_eventos`: JSON con ID y precisión original, conteos antes/durante/después, fechas cercanas y restricciones. `fecha_consulta` es la fecha UTC de consulta de precios conservada en caché; en filas sin extracción es la fecha de revisión del registro.
