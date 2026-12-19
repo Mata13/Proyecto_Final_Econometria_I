@@ -74,6 +74,12 @@ RELLENOS_EVENTO = {
 FIN_DST_FINAL = pd.Timestamp("2020-12-31 23:00")
 FIN_DST_PROVISIONAL = pd.Timestamp("2026-09-30 23:00")
 
+# Versiones del AE (y AL, AU) en OMNI según ow_data.html, sección 2 (consultado el 18 dic 2026):
+# provisional de 1990-01-01 a 2020-12-31 y "quick look" desde 2021-01-01. Antes de 1990 la
+# página no da versión (y de jul-1988 a dic-1989 no hay AE, salvo marzo de 1989).
+INICIO_AE_PROVISIONAL = pd.Timestamp("1990-01-01 00:00")
+FIN_AE_PROVISIONAL = pd.Timestamp("2020-12-31 23:00")
+
 
 def _poner_tiempo_ut(datos: pd.DataFrame) -> pd.DataFrame:
     """Construye el índice de tiempo UT a partir de año, día del año y hora."""
@@ -120,3 +126,12 @@ def version_dst(tiempo: pd.DatetimeIndex) -> pd.Series:
         np.where(tiempo <= FIN_DST_PROVISIONAL, "provisional", "quick look"),
     )
     return pd.Series(version, index=tiempo, name="version_dst")
+
+
+def version_ae(tiempo: pd.DatetimeIndex) -> pd.Series:
+    """Etiqueta cada hora con la versión del AE que publica OMNI ("sin versión" antes de 1990)."""
+    version = np.where(
+        tiempo < INICIO_AE_PROVISIONAL, "sin versión",
+        np.where(tiempo <= FIN_AE_PROVISIONAL, "provisional", "quick look"),
+    )
+    return pd.Series(version, index=tiempo, name="version_ae")
