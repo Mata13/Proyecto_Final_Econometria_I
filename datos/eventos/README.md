@@ -52,6 +52,8 @@ afectaciones, entidades y empresas de las listas de Luis.
 | Columna | Qué es |
 |---|---|
 | `id_episodio` | ID de la ventana física (`E..`, `EV-..`, `CTRL-..`) |
+| `fecha_evento_ut` | **Fecha del evento**: día (UT) del Dst mínimo dentro de la ventana. Mismo criterio físico para los 28 episodios |
+| `fecha_documentada` | Fecha o rango tal como lo anotó la fuente: `event_date` de Luis en E01–E15; «Fecha o referencia temporal» de su inventario en los EV (separadas por « \| » si la ventana junta varios IDs); la fecha de la afectación en EV-2001-11-06; vacía en las tormentas de control |
 | `ids_luis` | IDs de las listas de Luis que comparten esa ventana (vacío si no viene de sus listas) |
 | `id_regla` | Evento por umbral físico asignado (vacío si no cumple o es anterior a 1998) |
 | `criterio` | Por qué está en el catálogo: umbral físico, afectación documentada, ambos, o tormenta de control |

@@ -143,6 +143,7 @@ def documentacion_e() -> pd.DataFrame:
     registros["entidad"] = registros["entity_id"].map(nombres).fillna(registros["entity_id"])
     registros["afectacion"] = registros["entidad"] + ": " + registros["documented_impact"]
     return registros.groupby("event_id").agg(
+        fecha_documentada=("event_date", unir_sin_repetir),
         entidades_afectadas=("entidad", unir_sin_repetir),
         afectaciones_documentadas=("afectacion", lambda s: " | ".join(s)),
         fenomeno_documentado=("physical_phenomenon", unir_sin_repetir),
@@ -161,7 +162,7 @@ def variables_inventario_ev() -> dict:
     for linea in INVENTARIO_EV.read_text(encoding="utf-8").splitlines():
         if re.match(r"^\| EV-", linea):
             celdas = [c.strip() for c in linea.strip("|").split("|")]
-            salida[celdas[0]] = {"fenomeno": celdas[3], "variables": celdas[4]}
+            salida[celdas[0]] = {"fecha": celdas[2], "fenomeno": celdas[3], "variables": celdas[4]}
     return salida
 
 
@@ -222,6 +223,23 @@ def main() -> None:
     catalogo["fenomeno_documentado"] = catalogo["fenomeno"]
     for columna in ["entidades_afectadas", "afectaciones_documentadas", "fenomeno_documentado"]:
         catalogo.loc[es_e, columna] = catalogo.loc[es_e, "id_episodio"].map(doc_e[columna])
+
+    # Dos fechas: la física (mismo criterio para todos) y la que anotó la fuente documental.
+    catalogo["fecha_evento_ut"] = catalogo["dst_min_ut"].dt.strftime("%Y-%m-%d")
+
+    def fecha_documentada(fila: pd.Series) -> str:
+        if fila["id_episodio"] in doc_e.index:
+            return doc_e.loc[fila["id_episodio"], "fecha_documentada"]
+        ids = ["EV-2012-01/03"] if fila["id_episodio"].startswith("EV-2012") else IDS_LUIS.get(
+            fila["id_episodio"], [fila["id_episodio"]])
+        fechas = [f"{i}: {inventario[i]['fecha']}" for i in ids if i in inventario]
+        if fechas:
+            return " | ".join(fechas)
+        if fila["tipo"] == "evento" and isinstance(fila["afectacion_inicio_utc"], str):
+            return f"{fila['afectacion_inicio_utc'][:10]} (afectación, investigación del 17 dic)"
+        return ""
+
+    catalogo["fecha_documentada"] = catalogo.apply(fecha_documentada, axis=1)
     catalogo["empresas_candidatas_luis"] = catalogo["id_episodio"].map(empresas).fillna("")
 
     def variables(fila: pd.Series) -> tuple:
@@ -245,7 +263,7 @@ def main() -> None:
     catalogo["dentro_periodo_precios"] = catalogo["dst_min_ut"] >= INICIO_PRECIOS
 
     columnas = [
-        "id_episodio", "ids_luis", "id_regla", "criterio", "tipo", "en_lista_luis",
+        "id_episodio", "fecha_evento_ut", "fecha_documentada", "ids_luis", "id_regla", "criterio", "tipo", "en_lista_luis",
         "dentro_periodo_precios", "origen",
         "ventana_inicio_ut", "ventana_fin_ut", "regla_inicio_ut", "regla_fin_ut",
         "dst_min_nT", "dst_min_ut", "dst_max_nT", "ae_max_nT", "ae_max_ut", "ae_min_nT",
@@ -276,7 +294,8 @@ def escribir_vista_md(catalogo: pd.DataFrame, n_reglas: int) -> None:
         return str(valor).replace("|", "/")
 
     vista = [
-        ("Episodio", "id_episodio"), ("IDs de Luis", "ids_luis"), ("Evento por umbral", "id_regla"),
+        ("Episodio", "id_episodio"), ("Fecha del evento (día del Dst mín, UT)", "fecha_evento_ut"),
+        ("Fecha documentada", "fecha_documentada"), ("IDs de Luis", "ids_luis"), ("Evento por umbral", "id_regla"),
         ("Criterio", "criterio"), ("Ventana de datos (UT)", None),
         ("Dst mín (nT)", "dst_min_nT"), ("Hora Dst mín", "dst_min_ut"), ("Dst máx (nT)", "dst_max_nT"),
         ("AE máx (nT)", "ae_max_nT"), ("Hora AE máx", "ae_max_ut"), ("AE mín (nT)", "ae_min_nT"),
