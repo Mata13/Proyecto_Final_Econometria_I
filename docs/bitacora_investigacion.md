@@ -1,5 +1,19 @@
 # Bitácora de investigación
 
+**20 de diciembre de 2026 (UTC−6) — Selección empresarial definitiva B3**
+
+Se adoptan los acuerdos proporcionados por el equipo: B3 global continuo por regímenes, una regresión por empresa, beta y sensibilidades constantes, mínimo Dst y máximo AE por cierre a cierre UTC, rendimiento logarítmico ajustado y SPY ajustado único; sin interacciones Dst–AE, términos explícitos de agravamiento/recuperación ni rezagos. Los umbrales siguen pendientes. Este acuerdo actualiza las alternativas de los registros históricos siguientes.
+
+Se reutilizaron investigaciones, inventario empresarial, correspondencias, disponibilidad, registro, referencias y auditoría, sin nuevas consultas ni descargas. Se evaluaron 28 registros: **nueve seleccionados (PEG, IRDM, GSAT, DE, HAL, SLB, RTX, EXC y TRMB) y 19 excluidos**, con decisiones individuales en el [inventario ampliado](investigacion_empresas_candidatas/empresas_candidatas.csv). Sus 18 campos originales se conservaron exactamente. Se distinguen registros propios, exposición potencial, proxies económicos y evidencia insuficiente; ni falta de incidentes propios ni movimientos bursátiles determinan la selección.
+
+La simplificación US/USD evita monedas y calendarios internacionales con SPY. Se admiten canales geomagnéticos indirectamente representados por Dst/AE: GIC, campo para MWD, ionosfera/GNSS y calentamiento/arrastre LEO. VSAT/TSAT, aerolíneas y RKLB no ingresan automáticamente por fenómenos dominados por partículas/R/S o vínculos insuficientes. Las extranjeras e históricas conservan su documentación sin reconstruirlas. IRDM empieza tras GHL, GSAT desde su tramo documentado, EXC desde 2022-02-03 para no cruzar la distribución CEG pendiente, y RTX desde el contrato WAAS de 2022-09-14. Las cinco series largas usan cierres desde 1998-01-02. Todos los finales son 2026-07-31.
+
+El [script local reproducible](../codigo/financiero/seleccionar_universo_b3.py) verificó las 56 huellas y pares de cierres ajustados finitos/positivos de empresa y SPY, sin calcular rendimientos. Examinó 784 combinaciones del catálogo y conservó 314 relaciones sustentadas: 82 vínculos cubiertos de las seleccionadas corresponden a 19 episodios únicos. Las analogías adicionales se distinguen de los vínculos previos y no se convierten en daños empresariales. Las ventanas existentes sólo comprueban disponibilidad documental cercana, no delimitan B3. El [informe](seleccion_universo_b3.md), [resumen](../resultados/seleccion_b3_resumen.md) y [manifiesto](../resultados/seleccion_b3_validacion.json) documentan conteos, fuentes, restricciones y reproducción.
+
+Al inicio `feat/add_financial_data` no contenía los últimos cambios de master. Se integraron con `git merge --no-commit --no-ff master`, sin conflictos, preservando catálogo, datos y cuadernos recibidos. La integración queda abierta sin commit; no hubo commit ni push. No se calcularon rendimientos, correlaciones ni regresiones, se fijaron umbrales ni se hizo diagnóstico estadístico detallado de Dst/AE. La siguiente etapa construirá la base continua sincronizada y verificará soporte de regímenes; no requiere resolver instrumentos excluidos. La constancia de coeficientes y los índices globales son simplificaciones con límites, no estabilidad tecnológica ni causalidad comprobadas.
+
+## Registro anterior (se conserva como historial)
+
 **Actualización: 17 de diciembre de 2026, UTC−6 — Auditoría financiera documentada y fundamentos de tratamiento**
 
 Se conservan los acuerdos de la reunión del 15 de diciembre; esta actualización registra avances y la secuencia de trabajo, sin fijar muestra ni metodología.

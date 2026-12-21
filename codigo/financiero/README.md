@@ -1,5 +1,19 @@
 # Línea empresarial y financiera
 
+## Selección B3 vigente (20 de diciembre de 2026)
+
+[`seleccionar_universo_b3.py`](seleccionar_universo_b3.py) reutiliza evaluaciones y originales, sin red, y amplía `empresas_candidatas.csv` sin cambiar sus 18 campos anteriores. Las decisiones documentales están en [`criterios_seleccion_b3.py`](criterios_seleccion_b3.py); los precios sólo comprueban disponibilidad, positividad y pares consecutivos, sin calcular retornos. Se seleccionan nueve empresas con SPY ajustado único. Fundamento, diccionario y límites: [selección documentada](../../docs/seleccion_universo_b3.md).
+
+```bash
+python3 codigo/financiero/seleccionar_universo_b3.py
+# Comparación sin sobrescribir las salidas vigentes:
+python3 codigo/financiero/seleccionar_universo_b3.py --directorio-salida /tmp/revision_b3
+```
+
+Requiere originales locales verificables, pandas y NumPy; no agrega dependencias ni instala calendarios. Produce `resultados/tabla_19_empresa_episodio_b3.csv`, `seleccion_b3_resumen.md` y `seleccion_b3_validacion.json`. Las 56 huellas se verifican antes y después. Los conteos por episodio usan los soportes documentales existentes, sin definir ventanas econométricas. Las alternativas, benchmarks pendientes y planes previos que siguen quedan como historial, no como tareas para avanzar con B3.
+
+## Antecedentes de consolidación, diagnóstico y adquisición
+
 Aquí se agrupa el código financiero. Al 16 de diciembre de 2026 se implementó y ejecutó el diagnóstico preliminar de los 28 candidatos. Se recuperaron temporalmente 21 series; de ese diagnóstico sólo se conservan resultados de disponibilidad. El 17 de diciembre local / 18 UTC se adquirieron 20 empresas y ocho referencias, tras confirmar el usuario haber obtenido permiso previo. Se conservan las primeras ejecuciones sin adquisición y el error DNS inicial resuelto. La revisión posterior de los originales quedó en la [auditoría de calidad](../../datos/bursatiles/auditoria_calidad.md), acompañada de [fundamentos de tratamiento](../../docs/criterios_tratamiento_datos_financieros.md). El procesamiento sigue pendiente. Los notebooks físicos y `codigo/omni.py` conservan su ubicación.
 
 ## Procedimiento de consolidación documental

@@ -1,5 +1,7 @@
 # Información bursátil: diagnóstico y adquisición local
 
+**Actualización 2026-12-20:** se cerró la [selección B3 de nueve empresas](../../docs/seleccion_universo_b3.md), reutilizando la auditoría y los originales locales. La [tabla central ampliada](../../docs/investigacion_empresas_candidatas/empresas_candidatas.csv) y el [resumen generado](../../resultados/seleccion_b3_resumen.md) contienen tramos, pares ajustados consecutivos con SPY y las 19 exclusiones. No hubo nuevas descargas ni cambios de originales. El diagnóstico y las propuestas de adquisición que siguen se conservan como antecedentes; SPY ajustado ya es el benchmark único acordado.
+
 **Diagnóstico: 16 de diciembre de 2026; adquisición: 17 de diciembre local / 18 de diciembre de 2026 UTC; auditoría posterior: 17 de diciembre, UTC−6.** Se adquirieron series originales locales para 20 empresas y ocho referencias. No constituyen muestra econométrica ni validación completa. La auditoría calculó variaciones únicamente diagnósticas; no hay base definitiva de rendimientos. Las investigaciones documentales originales y la línea física permanecen intactas.
 
 ## Auditoría de calidad y preparación del procesamiento

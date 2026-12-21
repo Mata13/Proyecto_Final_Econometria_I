@@ -1,5 +1,7 @@
 # Investigación documental sobre empresas candidatas
 
+**Selección vigente (2026-12-20):** el [inventario central](empresas_candidatas.csv) se amplió para B3, preservando exactamente los 18 campos previos y las investigaciones originales. Se eligieron nueve empresas y se excluyeron 19 registros. Véanse [fundamento y reproducción](../seleccion_universo_b3.md), [resumen](../../resultados/seleccion_b3_resumen.md) y [relación empresa–episodio](../../resultados/tabla_19_empresa_episodio_b3.csv). Las afirmaciones de muestra/metodología pendientes del cierre documental anterior son antecedentes.
+
 Esta carpeta reúne evidencia para justificar la exposición física, tecnológica o económica de posibles emisores antes de observar sus rendimientos. Orienta el cruce con la información física y la posterior investigación financiera. El cierre documental del 16 de diciembre de 2026 es provisional: no fija muestra, fenómenos definitivos, hipótesis ni metodología.
 
 Las dos investigaciones se conservan como insumos independientes, con sus identificadores, referencias, clasificaciones y limitaciones originales. El inventario unificado facilita su uso operativo; no reemplaza los reportes ni sus tablas.
@@ -68,7 +70,13 @@ Los prefijos `inicial:` y `complementaria:` evitan colisiones de IDs:
 
 Las fechas conocidas siguen ISO: `AAAA-MM-DD`; los intervalos usan `inicio/fin`, con extremos completos. Las fechas parciales conservan su precisión (`AAAA-MM` o año); `2012-01,2012-03` son dos meses separados, no un intervalo continuo. La fecha complementaria es la clave del mínimo proporcionado en su inventario, que puede diferir del día de la afectación. Se conservan diferencias, intervalos multipico y discrepancias de Dst entre fuentes sin modificar OMNI. Para alertas, efectos y divulgación deben consultarse los campos originales, conservando UTC cuando se conoce y sin asignar horas ficticias.
 
-## Mantenimiento y siguiente etapa
+## Campos de selección B3 y mantenimiento actual
+
+Los campos nuevos terminan en `_b3`, salvo `inicio_cobertura_local_identidad`, `fin_cobertura_local_identidad`, `cierres_coincidentes_spy_diagnostico` y `pares_spy_diagnostico`. Identifican instrumento elegido, clase de exposición (1–4), pertinencia Dst/AE, calidad documental, cobertura local, tramo de uso, extremos y número de pares, compatibilidad SPY, episodios propios/adicionales, costo, decisión, justificación y fuentes. Los conteos de episodios distinguen propios, vínculos previos y analogías adicionales (propios es subconjunto de previos). Vacío en tramos/sesiones B3 significa excluido; vacío en conteos diagnósticos significa sin original local, no cero observaciones. `episodios_propios_sin_fecha_b3` conserva SAGD/HAL sin inventar fecha.
+
+La actualización reproducible usa `codigo/financiero/seleccionar_universo_b3.py`; las valoraciones humanas explícitas están en `criterios_seleccion_b3.py`. No se duplica el inventario en otra tabla empresarial completa. La siguiente etapa construirá intervalos continuos de las nueve empresas con SPY y diagnosticará Dst/AE; no requiere ampliar la investigación ni adquirir instrumentos excluidos.
+
+## Procedimiento previo (historial)
 
 La consolidación se realizó mediante revisión documental directa: resolver relaciones e identidades requiere criterio histórico y el volumen es pequeño. No se incorpora un script con equivalencias que aparenten resolver automáticamente esas decisiones. El procedimiento y las convenciones de desarrollo están en [codigo/financiero/README.md](../../codigo/financiero/README.md).
 

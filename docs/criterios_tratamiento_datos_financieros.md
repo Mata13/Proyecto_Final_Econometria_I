@@ -1,5 +1,7 @@
 # Criterios para el tratamiento de datos financieros
 
+**Acuerdo posterior, 2026-12-20:** la [selección B3](seleccion_universo_b3.md) fija nueve empresas, SPY ajustado, rendimientos logarítmicos y cierres a cierres UTC con mínimo Dst/máximo AE. Los criterios estructurales siguientes siguen aplicando; sus alternativas de benchmark/muestra/convención quedan como antecedentes. EXC se limita desde 2022-02-03 para no cruzar la distribución pendiente, y RTX desde el contrato WAAS de 2022-09-14. No se calculan todavía rendimientos ni se implementa el procesamiento.
+
 **17 de diciembre de 2026 (UTC−6). Estado: fundamentos y propuestas para revisión.**
 
 Este documento orienta la implementación posterior de validación y procesamiento del proyecto de Econometría I. Los resultados sobre archivos concretos, fechas y conteos están en la [auditoría empírica](../datos/bursatiles/auditoria_calidad.md); la adquisición se describe en el [README bursátil](../datos/bursatiles/README.md). Aquí se explica qué significan las transformaciones y qué condiciones deberían satisfacer. No se fija la muestra, los benchmarks ni una especificación econométrica; tampoco se construyen series procesadas.

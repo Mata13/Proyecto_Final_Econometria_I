@@ -1,0 +1,341 @@
+{
+  "fecha_revision": "2026-12-20",
+  "entorno": {
+    "python": "3.10.12",
+    "pandas": "2.1.1",
+    "numpy": "1.26.0"
+  },
+  "candidatos": 28,
+  "seleccionados": 9,
+  "excluidos": 19,
+  "relaciones_empresa_episodio": 314,
+  "pares_candidatos_catalogo_examinados": 784,
+  "adquisiciones_verificadas": 28,
+  "originales_csv_json_verificados": 56,
+  "sesiones_spy": 7441,
+  "desde_fisica": "1998-01-01",
+  "hasta_fisica": "2026-08-01",
+  "fuente_calendario": "Fechas SPY local, auditoría de sesiones US contra exchange_calendars 4.13.1; sin nueva dependencia",
+  "inventario_base_sha256": "67c1cc4bf4acd5159f60471bfc864a88dd2a6e3a65d15f55f2029d3321a99f6a",
+  "fuentes_sha256": {
+    "resultados/tabla_18_catalogo_episodios.csv": "ae8c095c60ab0f12ae99b1c247cbbab7b3dff26b98230af2bca3ca914421a7a5",
+    "resultados/tabla_18_catalogo_episodios.md": "00bb1d92b54f3264653925eaf3e7865f12763ad33d9fd4f60f37ba2521117ca5",
+    "resultados/tabla_16_serie_continua_dst_ae.csv": "95aaa576250789ce859e261d40e30259e2d78c4a2357e3b963f6e430a09e31cf",
+    "datos/bursatiles/registro_descargas.csv": "c33d2865a0dc5e396bfbda03082a40921d01125d81174ff7db2033d48fefac45",
+    "codigo/financiero/instrumentos_proveedores.csv": "08df3da07e4f3c898e642912e8aa882a0a37dd8eca06e2ad4f4645093a650bd5",
+    "codigo/financiero/referencias_mercado.csv": "91cbca8dd47f25b4ed54f7417529b7e170013a309130a00b4ac449d9fa524f17",
+    "datos/bursatiles/inventario_disponibilidad.csv": "17ab877a1a2302b0cf25147394461ed2e3b6ee4b5a5170b122226a2d516f5fc8",
+    "datos/bursatiles/auditoria_calidad.md": "4665588db6009a6562e7e1d8c334f18ed8d18c6ea0722f57f8d9062a307b1112",
+    "docs/criterios_tratamiento_datos_financieros.md": "3f5bbb36158f990065070f3ed3611d2d51dd69a80a6fc481a5872ebc6716738c",
+    "codigo/financiero/seleccionar_universo_b3.py": "8c51429ae2ecbfa34c77015749f1ace6254869c5ad0382847fadb3703c8dd52d",
+    "codigo/financiero/criterios_seleccion_b3.py": "d6d734ed73bf3bc4eb74dbc844dbd94e9014ff0588575c0c31771c5d95912c35",
+    "docs/investigacion_empresas_candidatas/investigacion_inicial/eventos_documentados_investigacion_empresas.md": "844c91e9f28ce4f0b3659ba5193ac13f2c0f328fbcb8782b2f25a89431c91980",
+    "docs/investigacion_empresas_candidatas/investigacion_inicial/reference-verification.md": "d0813f8c00febb1188a005611e7aa7a9085d2da9e87aa465654fac2b34785548",
+    "docs/investigacion_empresas_candidatas/investigacion_inicial/references.csv": "009550abf11d4ec807fe55b6bf676bc25300884c553e7b41e2045a2b268c98a9",
+    "docs/investigacion_empresas_candidatas/investigacion_inicial/reporte_investigacion_empresas.md": "bd58fc9d3daa7f6ce87a2aeb8594e0d69d69aaa7d38fd48a00f4635dd81a0741",
+    "docs/investigacion_empresas_candidatas/investigacion_complementaria/afectaciones_geomagneticas.csv": "767a7455811734e3e27e17047ac2bb7930b627edc13baf6384aeeb4f7fda35fa",
+    "docs/investigacion_empresas_candidatas/investigacion_complementaria/disponibilidad_financiera.csv": "01ca744b6e532510693e43000acbfcd94372f117206f724d204e64a903b21c95",
+    "docs/investigacion_empresas_candidatas/investigacion_complementaria/entidades_y_proxies.csv": "07df2e803bb54ef06de2f01f2bc2f25e5acadffc941ea89e6b8760be6f5e6b3c",
+    "docs/investigacion_empresas_candidatas/investigacion_complementaria/investigacion_documental_geomagnetica.md": "de391d6aefdbadc47cba8e18c5668c866b71bcc5ab68176d34d7a9d4fa7fdb27"
+  },
+  "originales": [
+    {
+      "id_adquisicion": "9c8bcf09150d46cd82ce9f327b5b7ab3",
+      "id_instrumento": "PEG-YF-PEG",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/PEG-YF-PEG__ab136cfc4c53__9c8bcf09150d46cd82ce9f327b5b7ab3.csv",
+      "sha256": "5bfa3d7d3b0cfb1e1da4c254f7c113ba27e2d13fab8eebc56f31c714fbc933d4",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/PEG-YF-PEG__ab136cfc4c53__9c8bcf09150d46cd82ce9f327b5b7ab3.json",
+      "sha256_metadatos": "68ca5087d1f384f3e98b4c4dff5242f76ac5d6d0d348a900e9f0581553ca90fa"
+    },
+    {
+      "id_adquisicion": "0f0833712f064550b5c4ec33afac8225",
+      "id_instrumento": "H-YF-H.TO",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/H-YF-H.TO__bb97672030ef__0f0833712f064550b5c4ec33afac8225.csv",
+      "sha256": "3bacf540fcc0a5690e9195b63c932014bf0b5d7156b0977de7a83be48b23b9d2",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/H-YF-H.TO__bb97672030ef__0f0833712f064550b5c4ec33afac8225.json",
+      "sha256_metadatos": "502ee849007406096334cabbd6dcfdc0d487fe933209d1ffd95852b61f9b16ac"
+    },
+    {
+      "id_adquisicion": "8240c8ae7cf94079aa45b3cfb515385a",
+      "id_instrumento": "FTS-YF-FTS.TO",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/FTS-YF-FTS.TO__b6791ece675b__8240c8ae7cf94079aa45b3cfb515385a.csv",
+      "sha256": "0f50c115da21fbfb0f167ec41e3aafeb717833b732582e107cd924495d8100a8",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/FTS-YF-FTS.TO__b6791ece675b__8240c8ae7cf94079aa45b3cfb515385a.json",
+      "sha256_metadatos": "a5a23ec693e1da890338f0cf60ed3d71e012ffbad4c4800a957822f30c1e0025"
+    },
+    {
+      "id_adquisicion": "85ac0f9567e2420db3505f1c05caa902",
+      "id_instrumento": "IRDM-YF-IRDM",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/IRDM-YF-IRDM__c93f516def91__85ac0f9567e2420db3505f1c05caa902.csv",
+      "sha256": "f5447cf085161fb787b6532f19a6155ffb74e0489ed69815613dc6bda7556f68",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/IRDM-YF-IRDM__c93f516def91__85ac0f9567e2420db3505f1c05caa902.json",
+      "sha256_metadatos": "cc0556a6a5d7a3cf45df93e48f7e6f90f6ca46f74c3b5989d08a9f24e263abe1"
+    },
+    {
+      "id_adquisicion": "a7aff8d3f19542309f64bca372ebf25a",
+      "id_instrumento": "GSAT-YF-GSAT",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/GSAT-YF-GSAT__1d0f664de19b__a7aff8d3f19542309f64bca372ebf25a.csv",
+      "sha256": "d2f01e2d804e52613afd432142f1fb23305d7d2ca5448f5719bccb2c948088c4",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/GSAT-YF-GSAT__1d0f664de19b__a7aff8d3f19542309f64bca372ebf25a.json",
+      "sha256_metadatos": "21af74d2e4edbb52d3de3a099fc06402e6bdc8fd6acc631e80db51b2e560f2e6"
+    },
+    {
+      "id_adquisicion": "6f5d558847fd4d7cac2b71f7d922ad56",
+      "id_instrumento": "VSAT-YF-VSAT",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/VSAT-YF-VSAT__63a1cf732b06__6f5d558847fd4d7cac2b71f7d922ad56.csv",
+      "sha256": "a6e0da4dc3e1ad4695235b1b13f4fd43be157ca11ee8148757074dd841d95319",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/VSAT-YF-VSAT__63a1cf732b06__6f5d558847fd4d7cac2b71f7d922ad56.json",
+      "sha256_metadatos": "4dd32951818c38c8b5c69d53b6f64e1ae1569af3a00fbc48b406d343c1cfd702"
+    },
+    {
+      "id_adquisicion": "0228b4c6587c469c8965f8d9939bbd6a",
+      "id_instrumento": "TSAT-YF-TSAT",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/TSAT-YF-TSAT__4a88864df433__0228b4c6587c469c8965f8d9939bbd6a.csv",
+      "sha256": "f70539cd1423b1d3a316c3c738f2ca69b1f6c074778fb1684d0cd96bcd5e7095",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/TSAT-YF-TSAT__4a88864df433__0228b4c6587c469c8965f8d9939bbd6a.json",
+      "sha256_metadatos": "08de90eb091662e77cdd2448873c20811092b97710ff779a0a744845edadcd12"
+    },
+    {
+      "id_adquisicion": "3e39253d1c8d497384debf49c6077edd",
+      "id_instrumento": "DE-YF-DE",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/DE-YF-DE__c85f0bff027f__3e39253d1c8d497384debf49c6077edd.csv",
+      "sha256": "be4a8a24234627d8363a0c7bee2e6565a90c9b967cd46b90423cbcb5748864c2",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/DE-YF-DE__c85f0bff027f__3e39253d1c8d497384debf49c6077edd.json",
+      "sha256_metadatos": "98908fb0730206074d8e97addfb76b3214ccc5863acf945a01ff2a9df48add83"
+    },
+    {
+      "id_adquisicion": "bda83e8ef88e4aea81e053b039a32739",
+      "id_instrumento": "HAL-YF-HAL",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/HAL-YF-HAL__64d9c1f9f987__bda83e8ef88e4aea81e053b039a32739.csv",
+      "sha256": "fddf57a756ac1c93a4069604add9ae73fdd4dfcb0ebb6cb7abbc65eb7258e1bb",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/HAL-YF-HAL__64d9c1f9f987__bda83e8ef88e4aea81e053b039a32739.json",
+      "sha256_metadatos": "79dcd457f65d47bd617a2806b0104a6369b0f916e721e5bf06baec58a2a8cc14"
+    },
+    {
+      "id_adquisicion": "03e6a89447fb4300986a3e77f5ba4cfb",
+      "id_instrumento": "SLB-YF-SLB",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/SLB-YF-SLB__b32d98f45d94__03e6a89447fb4300986a3e77f5ba4cfb.csv",
+      "sha256": "77918d4e1799e75e3e8aa430e126d52bf284a143f73c1a4504a58055517e1900",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/SLB-YF-SLB__b32d98f45d94__03e6a89447fb4300986a3e77f5ba4cfb.json",
+      "sha256_metadatos": "5a6b31cb4dcd752a6a9c231480010998ba4e5d862c8f975fd06723c2bfb3bc68"
+    },
+    {
+      "id_adquisicion": "2316abdf2b874f499752c3c6e86ee02d",
+      "id_instrumento": "UAL-YF-UAL",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/UAL-YF-UAL__39773e5195ad__2316abdf2b874f499752c3c6e86ee02d.csv",
+      "sha256": "9349fe589baaaf3890015bde2b5b4a605bb835550557e330d03270d6b9f3f9e8",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/UAL-YF-UAL__39773e5195ad__2316abdf2b874f499752c3c6e86ee02d.json",
+      "sha256_metadatos": "a3652052874ea694392f67196891e4fc98e07ac852ce49744dc944241febb7da"
+    },
+    {
+      "id_adquisicion": "7796720129de4ffa9be909fad067dcc1",
+      "id_instrumento": "DAL-YF-DAL",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/DAL-YF-DAL__5c7539c32fd4__7796720129de4ffa9be909fad067dcc1.csv",
+      "sha256": "1f7cd92b725ab50b2d1e0927d36b579ce6efb3ee7d992f363ce7dcf7424ca6b0",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/DAL-YF-DAL__5c7539c32fd4__7796720129de4ffa9be909fad067dcc1.json",
+      "sha256_metadatos": "be936280fb95cb78014c89a791aae1b8dc0103393064e47505c08eafcae25256"
+    },
+    {
+      "id_adquisicion": "8a332bc9a6754bc8a41231e5f968870e",
+      "id_instrumento": "ALK-YF-ALK",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/ALK-YF-ALK__cfe4bbd8143c__8a332bc9a6754bc8a41231e5f968870e.csv",
+      "sha256": "11fee23a1e0156ebbea637b0efb2010810b1aa19dcaf6b82d292c894d9c891c9",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/ALK-YF-ALK__cfe4bbd8143c__8a332bc9a6754bc8a41231e5f968870e.json",
+      "sha256_metadatos": "37ef52b6ea3c12ca325bbd168e044c4aa23f5fc25bb5e2318c595b659816f503"
+    },
+    {
+      "id_adquisicion": "bf75116b56ad453a98ae541d32306181",
+      "id_instrumento": "ENB-YF-ENB.TO",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/ENB-YF-ENB.TO__d9ac322674ba__bf75116b56ad453a98ae541d32306181.csv",
+      "sha256": "052a145124bd66f4678eb5ef461a6fb8ac6b1642250051d85cbb0b8deec8a26c",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/ENB-YF-ENB.TO__d9ac322674ba__bf75116b56ad453a98ae541d32306181.json",
+      "sha256_metadatos": "09b96b23be093f8a6f609db8a334ddf45526263c102b0fe2239bbd31c5689923"
+    },
+    {
+      "id_adquisicion": "7c4b72ae197e47aab826f1b84561513f",
+      "id_instrumento": "FORTUM-YF-FORTUM.HE",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/FORTUM-YF-FORTUM.HE__772b5f608779__7c4b72ae197e47aab826f1b84561513f.csv",
+      "sha256": "ab24336ddee2ab00ce56156c695924f67418e048990cdb71a3b4af9d2e5c0272",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/FORTUM-YF-FORTUM.HE__772b5f608779__7c4b72ae197e47aab826f1b84561513f.json",
+      "sha256_metadatos": "96f0754157c8c6cea91527771435a15c154e1293846b0ed26bc3e9a545ca5e03"
+    },
+    {
+      "id_adquisicion": "15d582212ff141d7aac7543106c99a99",
+      "id_instrumento": "CGN-YF-1816.HK",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/CGN-YF-1816.HK__b9d02b7079fc__15d582212ff141d7aac7543106c99a99.csv",
+      "sha256": "65fe6bd84b69a0e3f00d24adf0cdf00e44abe18e24c841affd7a4997b4c2f338",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/CGN-YF-1816.HK__b9d02b7079fc__15d582212ff141d7aac7543106c99a99.json",
+      "sha256_metadatos": "7e9d76378c09225d4aca036c13c0b9ac9122008a51e78ea060d481bb939e01ad"
+    },
+    {
+      "id_adquisicion": "0a45271f5897491c80c7d2774dfc16b0",
+      "id_instrumento": "RTX-YF-RTX",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/RTX-YF-RTX__d8dfbb3e0aee__0a45271f5897491c80c7d2774dfc16b0.csv",
+      "sha256": "3fbfbc51b64e9de21ec9bd088145987be218014747d71abf98ff48f05e1401ca",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/RTX-YF-RTX__d8dfbb3e0aee__0a45271f5897491c80c7d2774dfc16b0.json",
+      "sha256_metadatos": "ee0c07821836dec2453863c2b3627ee5ba7040d4cc281a7b39efe96e4e7e671b"
+    },
+    {
+      "id_adquisicion": "adb31d3c76044c7b938d30e50c8e1ff0",
+      "id_instrumento": "EXC-YF-EXC",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/EXC-YF-EXC__f855a4555b9b__adb31d3c76044c7b938d30e50c8e1ff0.csv",
+      "sha256": "a25540975ea4b059cd374aca238192f364efe951c5377b4581ed954e6859e246",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/EXC-YF-EXC__f855a4555b9b__adb31d3c76044c7b938d30e50c8e1ff0.json",
+      "sha256_metadatos": "93000d9b3414bf03c68eeaba2a957d02fc7ba1d727e5ea197e512549210b1c0a"
+    },
+    {
+      "id_adquisicion": "f1d60666655b4a56bf38d83014510327",
+      "id_instrumento": "RKLB-YF-RKLB",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/RKLB-YF-RKLB__721f063383c2__f1d60666655b4a56bf38d83014510327.csv",
+      "sha256": "195ab3d2a1b6d5f78041932c75cea4de866d4910c2b91fceef7b27ec042e2712",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/RKLB-YF-RKLB__721f063383c2__f1d60666655b4a56bf38d83014510327.json",
+      "sha256_metadatos": "e9dcd9706e214dbd60c7ec4cefbebc1283938a03a3e495208718b250c0511fdc"
+    },
+    {
+      "id_adquisicion": "f15960893417413db477622187c24c40",
+      "id_instrumento": "TRMB-YF-TRMB",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/empresas/TRMB-YF-TRMB__301b48c1c2f3__f15960893417413db477622187c24c40.csv",
+      "sha256": "439849dff1281a48adf102003ae3f71536147dbd8990781ae2db7e9b49bf778b",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/empresas/TRMB-YF-TRMB__301b48c1c2f3__f15960893417413db477622187c24c40.json",
+      "sha256_metadatos": "018b4fcf4541ee24503abbc2694c791d12d810fab5d033d85ab31b4f4f6821e4"
+    },
+    {
+      "id_adquisicion": "fdf916f54f23493883adf23379f73d49",
+      "id_instrumento": "SP500-YF",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/benchmarks/SP500-YF__64f7d2e93e6a__fdf916f54f23493883adf23379f73d49.csv",
+      "sha256": "afa5569ddd8659620cb6215c7c450c18714cf933e71c4188baee1ad254d2b806",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/benchmarks/SP500-YF__64f7d2e93e6a__fdf916f54f23493883adf23379f73d49.json",
+      "sha256_metadatos": "e05de9e4a71c4dc0364f139c9b9cabfa31d230d290d7bfcbb2ecbdb3146f0f3b"
+    },
+    {
+      "id_adquisicion": "692433abce814f45993e6e9802523889",
+      "id_instrumento": "NDX-YF",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/benchmarks/NDX-YF__e5c1dd1b0c9d__692433abce814f45993e6e9802523889.csv",
+      "sha256": "1ad04bc9d7bc15046b4754adbacb55de94f781c70a9d3e71537a4ba92728f8db",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/benchmarks/NDX-YF__e5c1dd1b0c9d__692433abce814f45993e6e9802523889.json",
+      "sha256_metadatos": "96b27beac02b0e97861850d10a761925c76b3c63927851e75610a3cfbe342692"
+    },
+    {
+      "id_adquisicion": "d45b33e4d16c4c069396ef265abe2c37",
+      "id_instrumento": "SPY-YF",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/benchmarks/SPY-YF__2fd049054dde__d45b33e4d16c4c069396ef265abe2c37.csv",
+      "sha256": "6dbc59527c5cbc68bd0b56deb7328e78d49e8bf60c75b5fb7a58e2db65d54e85",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/benchmarks/SPY-YF__2fd049054dde__d45b33e4d16c4c069396ef265abe2c37.json",
+      "sha256_metadatos": "153fd16e7b589a2b0ed8a5c5f9068e847bf90065cfce2d6b716dedeb42dff2df"
+    },
+    {
+      "id_adquisicion": "808305103bf14180b21690e893d93bda",
+      "id_instrumento": "QQQ-YF",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/benchmarks/QQQ-YF__ec5d60a0e635__808305103bf14180b21690e893d93bda.csv",
+      "sha256": "1adb2f23b837a15a93c75f5415bb28d62fa5b6dcaedae7da1a2be893cd1ba56a",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/benchmarks/QQQ-YF__ec5d60a0e635__808305103bf14180b21690e893d93bda.json",
+      "sha256_metadatos": "8c5781fdf607a59e7a5cf60cb97870c70e6350d5468fb46940e13dbe3943c70d"
+    },
+    {
+      "id_adquisicion": "354f39bd9f424e4ca76371950ae1b939",
+      "id_instrumento": "TSX-YF",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/benchmarks/TSX-YF__56c01fd17b9a__354f39bd9f424e4ca76371950ae1b939.csv",
+      "sha256": "97980a169f3eb9ef384be8774f5108923cc80d83a7cddd3c2bc815d7e2148d3b",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/benchmarks/TSX-YF__56c01fd17b9a__354f39bd9f424e4ca76371950ae1b939.json",
+      "sha256_metadatos": "63a3af95828fb348da7410b6c92892dd314a8aa532163a0fb6e61bc7ee91ae7c"
+    },
+    {
+      "id_adquisicion": "47bc0652b44b41af8db890628f07d368",
+      "id_instrumento": "OMXH-YF",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/benchmarks/OMXH-YF__5f2b67b432a5__47bc0652b44b41af8db890628f07d368.csv",
+      "sha256": "2093ea48b79e564a4ab59af6b102770c98c316cad6a43634412db9729c2b0a96",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/benchmarks/OMXH-YF__5f2b67b432a5__47bc0652b44b41af8db890628f07d368.json",
+      "sha256_metadatos": "76768c43ab84dac5e1015df012bb5c6b870aec1096adfdef65b9402791673f51"
+    },
+    {
+      "id_adquisicion": "d5f0404a37b0470b804e6b1f9582e537",
+      "id_instrumento": "HSI-YF",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/benchmarks/HSI-YF__92dfe1873086__d5f0404a37b0470b804e6b1f9582e537.csv",
+      "sha256": "55b4b886cf9446d9e607896d56488aa1c689175485727a69991a3e7316c763ef",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/benchmarks/HSI-YF__92dfe1873086__d5f0404a37b0470b804e6b1f9582e537.json",
+      "sha256_metadatos": "6a0ba1bf1b646150a64003833a32990e376d417f6ddb4d2043d8989acb3e6c22"
+    },
+    {
+      "id_adquisicion": "6b0f538f558047cf82e18b95934f5749",
+      "id_instrumento": "OMXH25-YF",
+      "ruta_archivo": "datos/bursatiles/descargas_locales/benchmarks/OMXH25-YF__6d9dac05fa01__6b0f538f558047cf82e18b95934f5749.csv",
+      "sha256": "df83e282e18509a0c632c9755b671fc97dafc8a08ed249e84ce787fa5936934a",
+      "ruta_metadatos": "datos/bursatiles/descargas_locales/benchmarks/OMXH25-YF__6d9dac05fa01__6b0f538f558047cf82e18b95934f5749.json",
+      "sha256_metadatos": "42f5336084153bc9f6253a671be44c3bd2635773056a151eec67ed2d98d10eb7"
+    }
+  ],
+  "seleccionados_resumen": [
+    {
+      "id_candidato": "PEG",
+      "inicio_tramo_utilizable_b3": "1998-01-02",
+      "fin_tramo_utilizable_b3": "2026-07-31",
+      "sesiones_cierres_validos_b3": 7188,
+      "pares_consecutivos_potenciales_b3": 7187,
+      "numero_episodios_relevantes_cubiertos_b3": 12
+    },
+    {
+      "id_candidato": "IRDM",
+      "inicio_tramo_utilizable_b3": "2009-09-29",
+      "fin_tramo_utilizable_b3": "2026-07-31",
+      "sesiones_cierres_validos_b3": 4235,
+      "pares_consecutivos_potenciales_b3": 4234,
+      "numero_episodios_relevantes_cubiertos_b3": 3
+    },
+    {
+      "id_candidato": "GSAT",
+      "inicio_tramo_utilizable_b3": "2006-11-02",
+      "fin_tramo_utilizable_b3": "2026-07-31",
+      "sesiones_cierres_validos_b3": 4965,
+      "pares_consecutivos_potenciales_b3": 4964,
+      "numero_episodios_relevantes_cubiertos_b3": 3
+    },
+    {
+      "id_candidato": "DE",
+      "inicio_tramo_utilizable_b3": "1998-01-02",
+      "fin_tramo_utilizable_b3": "2026-07-31",
+      "sesiones_cierres_validos_b3": 7188,
+      "pares_consecutivos_potenciales_b3": 7187,
+      "numero_episodios_relevantes_cubiertos_b3": 15
+    },
+    {
+      "id_candidato": "HAL",
+      "inicio_tramo_utilizable_b3": "1998-01-02",
+      "fin_tramo_utilizable_b3": "2026-07-31",
+      "sesiones_cierres_validos_b3": 7188,
+      "pares_consecutivos_potenciales_b3": 7187,
+      "numero_episodios_relevantes_cubiertos_b3": 13
+    },
+    {
+      "id_candidato": "SLB",
+      "inicio_tramo_utilizable_b3": "1998-01-02",
+      "fin_tramo_utilizable_b3": "2026-07-31",
+      "sesiones_cierres_validos_b3": 7188,
+      "pares_consecutivos_potenciales_b3": 7187,
+      "numero_episodios_relevantes_cubiertos_b3": 13
+    },
+    {
+      "id_candidato": "RTX",
+      "inicio_tramo_utilizable_b3": "2022-09-14",
+      "fin_tramo_utilizable_b3": "2026-07-31",
+      "sesiones_cierres_validos_b3": 973,
+      "pares_consecutivos_potenciales_b3": 972,
+      "numero_episodios_relevantes_cubiertos_b3": 5
+    },
+    {
+      "id_candidato": "EXC",
+      "inicio_tramo_utilizable_b3": "2022-02-03",
+      "fin_tramo_utilizable_b3": "2026-07-31",
+      "sesiones_cierres_validos_b3": 1126,
+      "pares_consecutivos_potenciales_b3": 1125,
+      "numero_episodios_relevantes_cubiertos_b3": 3
+    },
+    {
+      "id_candidato": "TRMB",
+      "inicio_tramo_utilizable_b3": "1998-01-02",
+      "fin_tramo_utilizable_b3": "2026-07-31",
+      "sesiones_cierres_validos_b3": 7188,
+      "pares_consecutivos_potenciales_b3": 7187,
+      "numero_episodios_relevantes_cubiertos_b3": 15
+    }
+  ]
+}

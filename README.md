@@ -6,7 +6,9 @@ El proyecto busca investigar si las perturbaciones asociadas al clima espacial p
 
 Partimos de la idea de que las afectaciones tecnológicas, los costos operativos y los cambios en la percepción del riesgo pueden modificar las expectativas de los participantes del mercado y, por tanto, reflejarse en los precios de los activos financieros.
 
-Actualmente contamos con una exploración física inicial, la investigación documental empresarial consolidada y un diagnóstico financiero preliminar de los 28 candidatos. Ya se adquirieron localmente 20 empresas y ocho referencias de mercado, tras la confirmación del usuario de haber obtenido permiso previo. La auditoría posterior reprodujo los conteos e integridad de los originales y documentó problemas de identidad histórica, calendarios, precios, ajustes y referencias finlandesas. Se prepararon fundamentos de tratamiento; siguen pendientes las funciones de validación, las series procesadas, los rendimientos definitivos y la exploración financiera. La delimitación de la investigación y la selección de la metodología econométrica se realizarán conjuntamente después de evaluar la compatibilidad de ambas líneas.
+**Acuerdo vigente, 20 de diciembre de 2026:** modelo B3 continuo por regímenes, una regresión por empresa, con beta y sensibilidades constantes, mínimo Dst y máximo AE por intervalo de cierre a cierre UTC, rendimientos logarítmicos ajustados y SPY ajustado como único benchmark. Sin interacciones Dst–AE, términos explícitos de agravamiento/recuperación ni rezagos; umbrales pendientes. Se seleccionaron **nueve de los 28 candidatos**: PEG, IRDM, GSAT, DE, HAL, SLB, RTX, EXC y TRMB. La [decisión documentada](docs/seleccion_universo_b3.md) y el [resumen reproducible](resultados/seleccion_b3_resumen.md) detallan tramos, cobertura y exclusiones. Este acuerdo actualiza las alternativas metodológicas de los documentos anteriores; sus ventanas y umbrales físicos no definen la muestra B3.
+
+La [tabla central existente](docs/investigacion_empresas_candidatas/empresas_candidatas.csv) conserva sus 18 campos documentales y añade la selección. El [cruce empresa–episodio–mecanismo](resultados/tabla_19_empresa_episodio_b3.csv) distingue registros propios, exposición potencial y proxies. Se verificaron los 56 originales locales sin modificarlos ni publicar precios. Siguen pendientes la base sincronizada, el diagnóstico físico por intervalo y los rendimientos/modelos; los episodios documentales no delimitan la serie continua.
 
 ## Organización del repositorio
 
@@ -97,7 +99,7 @@ La investigación se desarrolla mediante dos líneas de trabajo complementarias:
 
 Ambas líneas se integrarán para evaluar qué fenómenos, empresas y periodos históricos podemos estudiar conjuntamente.
 
-La selección definitiva de las empresas, eventos, variables, hipótesis y metodologías se realizará de manera conjunta, procurando mantener un equilibrio entre fundamento físico y económico, rigor econométrico y viabilidad del proyecto.
+La selección empresarial y los acuerdos B3 vigentes se documentan en [seleccion_universo_b3.md](docs/seleccion_universo_b3.md). La etapa siguiente construirá intervalos sincronizados y diagnosticará el soporte de los regímenes, conservando el equilibrio entre fundamento físico y económico y viabilidad.
 
 Los avances y las actividades correspondientes a cada etapa se mantendrán actualizados en la bitácora y el itinerario de investigación.
 
