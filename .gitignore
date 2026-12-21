@@ -71,3 +71,6 @@ credentials*.json
 # Diagnóstico financiero: cachés locales, nunca series para redistribuir
 /datos/bursatiles/.cache/
 /datos/bursatiles/descargas_locales/
+
+# Precios, rendimientos, estadísticos y cuadernos ejecutados: permiso de compartir pendiente
+/datos/bursatiles/procesados_locales/
