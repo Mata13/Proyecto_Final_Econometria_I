@@ -1,5 +1,7 @@
 # `datos/omni_tormentas/` — Datos del viento solar y del campo magnético de la Tierra durante 19 tormentas geomagnéticas
 
+**Uso vigente (20 dic 2026):** esta carpeta conserva la selección exploratoria de 19 archivos, sus variables y comprobaciones físicas. El modelo actual es [B3](../../docs/especificacion_metodologica_final.html), con [nueve empresas](../../docs/seleccion_universo_b3.md), SPY ajustado y bisagras independientes Dst/AE sobre toda la serie continua elegible por cierre a cierre UTC. Las reglas Dst ≤ −200 nT del catálogo no son umbrales definitivos B3. El estudio de eventos, aerolíneas y ventanas descritos como motivación original en §9 son antecedentes, no el diseño financiero vigente.
+
 > **En una frase:** cada archivo de esta carpeta es una tabla, hora por hora, de lo que
 > llegaba del Sol a la Tierra (viento solar y su campo magnético) y de qué tan fuerte
 > reaccionó el campo magnético de la Tierra, en los días alrededor de una tormenta
@@ -298,7 +300,7 @@ Dst y AE no tienen ningún relleno en los 19 archivos.
 
 ---
 
-## 9. Por qué se eligieron estas variables
+## 9. Por qué se eligieron estas variables — motivación histórica
 
 El proyecto es un **estudio de eventos** de econometría: ¿los precios de acciones expuestas
 (por ejemplo, aerolíneas con rutas polares) se mueven de forma anormal después de una
@@ -324,11 +326,7 @@ Variables del formulario que **no** se eligieron y por qué (resumen):
 - **Sigmas, Bartels, IDs de naves, parámetros derivados:** detalles técnicos que no se
   necesitan para la pregunta.
 
-**Uso dentro del proyecto:** según `ficha_especificacion.md`, los eventos se toman de la
-**serie continua** (`datos/omni_tormentas_continuo/`). Esta carpeta es la **selección
-inicial** de tormentas y se usa para explorar cada tormenta (cuaderno
-`codigo/02_exploracion_tormentas.ipynb`, figuras en `resultados/tormentas/`) y para
-**comprobar consistencia** con la serie continua.
+**Uso vigente dentro del proyecto:** la [ficha B3](../../ficha_especificacion.md) utiliza Dst/AE de toda la serie continua elegible, sin seleccionar sólo eventos. Esta carpeta sigue siendo la selección inicial para explorar tormentas (cuaderno `codigo/02_exploracion_tormentas.ipynb`) y comprobar consistencia física; sus otras variables no son regresores adicionales de la especificación principal.
 
 ---
 

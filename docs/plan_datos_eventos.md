@@ -1,5 +1,7 @@
 # Plan: datos físicos para los eventos con afectaciones documentadas
 
+**Antecedente histórico del 17 de diciembre; no es el itinerario vigente.** Se conserva íntegro el plan y sus propuestas, incluidas ampliaciones físicas y selección de métodos entonces pendientes. El [HTML B3](especificacion_metodologica_final.html), la [selección definitiva](seleccion_universo_b3.md) y el [itinerario actual](itinerario.md) los actualizan: nueve empresas, SPY ajustado, Dst/AE exclusivamente, toda la serie continua elegible y bisagras por cierre a cierre UTC. Descargas ampliadas, otros índices, día 0, AR/CAR y ventanas del estudio de eventos no son requisitos de B3. Su conservación no autoriza ejecutarlos.
+
 > **Qué es esto.** Bitácora de pasos para cumplir lo que pidió Luis: tener los datos
 > físicos (incluido el índice AE) de **todos** los eventos de su investigación de
 > afectaciones, para después decidir juntos los métodos. Escrito el 17 de diciembre de

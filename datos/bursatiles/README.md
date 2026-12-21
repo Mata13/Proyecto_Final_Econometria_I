@@ -1,8 +1,18 @@
 # Información bursátil: diagnóstico y adquisición local
 
+**Jerarquía vigente:** [HTML metodológico](../../docs/especificacion_metodologica_final.html) → [ficha formal](../../ficha_especificacion.md); el [itinerario](../../docs/itinerario.md) registra implementación y la bitácora, cambios históricos. Este README documenta evidencia y procedimientos financieros. Los estados pendientes de los informes de adquisición/diagnóstico se leen a su fecha, no como decisiones B3 todavía abiertas.
+
 **Actualización 2026-12-20:** se cerró la [selección B3 de nueve empresas](../../docs/seleccion_universo_b3.md), reutilizando la auditoría y los originales locales. La [tabla central ampliada](../../docs/investigacion_empresas_candidatas/empresas_candidatas.csv) y el [resumen generado](../../resultados/seleccion_b3_resumen.md) contienen tramos, pares ajustados consecutivos con SPY y las 19 exclusiones. No hubo nuevas descargas ni cambios de originales. El diagnóstico y las propuestas de adquisición que siguen se conservan como antecedentes; SPY ajustado ya es el benchmark único acordado.
 
 **Diagnóstico: 16 de diciembre de 2026; adquisición: 17 de diciembre local / 18 de diciembre de 2026 UTC; auditoría posterior: 17 de diciembre, UTC−6.** Se adquirieron series originales locales para 20 empresas y ocho referencias. No constituyen muestra econométrica ni validación completa. La auditoría calculó variaciones únicamente diagnósticas; no hay base definitiva de rendimientos. Las investigaciones documentales originales y la línea física permanecen intactas.
+
+## Alcance B3 y límites de la siguiente etapa
+
+PEG, IRDM, GSAT, DE, HAL, SLB, RTX, EXC y TRMB conservan los recortes de la selección. Se empleará toda la serie elegible de cada una, sin panel balanceado: log-rendimientos porcentuales ajustados, SPY ajustado único y mínimo Dst/máximo AE por intervalo efectivo cierre a cierre UTC. Una ecuación MCO por empresa, parámetros constantes y dos bisagras de activación independiente, sin interacción, rezagos, agravamiento/recuperación ni controles macroeconómicos adicionales.
+
+Los **47,230 pares potenciales** y los 19 episodios únicos cubiertos usan fechas civiles/ventanas documentales; no son observaciones sincronizadas ni exposiciones independientes. Faltan calendarios, cierres efectivos UTC, horario de verano y sesiones abreviadas; medianoche del proveedor no es cierre. La tabla 16 registra 250,560 horas por índice sin faltantes, duplicados ni códigos de faltante; completitud no es calidad homogénea (Dst provisional y AE *quick look* desde 2021). Los tramos cortos RTX/EXC pueden limitar regímenes/precisión. SPY puede dejar factores sin controlar y absorber parte de una respuesta geomagnética común; se interpretarán asociaciones condicionadas a SPY, sin causalidad demostrada.
+
+Principales propuestos Dst −100 nT y AE 1,000 nT; sensibilidad Dst −50/−200 y AE 500/1,500, un umbral a la vez y sin selección por significancia. Los umbrales definitivos requieren diagnóstico sincronizado; la cobertura documental del [HTML](../../docs/especificacion_metodologica_final.html#cobertura-19) no los valida ni prueba capacidad predictiva.
 
 ## Auditoría de calidad y preparación del procesamiento
 
@@ -18,6 +28,8 @@ Hay evidencia de observaciones cercanas para **13 candidatos y 33 registros de e
 
 
 ## Preparación y ejecución de la adquisición: 17 de diciembre de 2026
+
+**Registro histórico:** las secciones siguientes conservan lo ejecutado y las propuestas a esa fecha. La selección y el benchmark B3 ya están cerrados; resolver fuentes/mercados de excluidas no es requisito para avanzar. No se reescriben resultados del diagnóstico ni de adquisición.
 
 **Resultado: 20/20 empresas y 8/8 referencias recuperadas**, con yfinance 0.2.64, periodo solicitado **1997-01-01–2026-08-01 inclusivo** (`end=2026-08-02`), diario. Se incluyeron las siete referencias iniciales y una adicional finlandesa, OMX Helsinki 25, tras comprobar que el All-Share PI sólo entrega cierres hasta 2015. Se conservan ambos índices por separado. Las descargas ocurrieron entre 2026-12-18T02:18:52 y 02:20:45 UTC, correspondientes al 17 de diciembre por la noche en UTC−6.
 

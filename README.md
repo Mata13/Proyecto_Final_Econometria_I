@@ -6,9 +6,11 @@ El proyecto busca investigar si las perturbaciones asociadas al clima espacial p
 
 Partimos de la idea de que las afectaciones tecnológicas, los costos operativos y los cambios en la percepción del riesgo pueden modificar las expectativas de los participantes del mercado y, por tanto, reflejarse en los precios de los activos financieros.
 
-**Acuerdo vigente, 20 de diciembre de 2026:** modelo B3 continuo por regímenes, una regresión por empresa, con beta y sensibilidades constantes, mínimo Dst y máximo AE por intervalo de cierre a cierre UTC, rendimientos logarítmicos ajustados y SPY ajustado como único benchmark. Sin interacciones Dst–AE, términos explícitos de agravamiento/recuperación ni rezagos; umbrales pendientes. Se seleccionaron **nueve de los 28 candidatos**: PEG, IRDM, GSAT, DE, HAL, SLB, RTX, EXC y TRMB. La [decisión documentada](docs/seleccion_universo_b3.md) y el [resumen reproducible](resultados/seleccion_b3_resumen.md) detallan tramos, cobertura y exclusiones. Este acuerdo actualiza las alternativas metodológicas de los documentos anteriores; sus ventanas y umbrales físicos no definen la muestra B3.
+**Acuerdo vigente, 20 de diciembre de 2026:** modelo B3 continuo por regímenes, una regresión por empresa, con beta y sensibilidades constantes, mínimo Dst y máximo AE por intervalo de cierre a cierre UTC, rendimientos logarítmicos porcentuales de cierres ajustados y SPY ajustado como único benchmark. Activación independiente por funciones bisagra aditivas, estimación MCO, sin interacciones Dst–AE, términos explícitos de agravamiento/recuperación, rezagos ni controles macroeconómicos adicionales. Se utiliza toda la serie elegible por empresa, sin panel balanceado. Los umbrales definitivos siguen pendientes del diagnóstico sincronizado: principales propuestos Dst −100 nT y AE 1,000 nT; sensibilidad Dst −50/−200 y AE 500/1,500, un umbral a la vez, sin seleccionar por significancia. Se seleccionaron **nueve de los 28 candidatos**: PEG, IRDM, GSAT, DE, HAL, SLB, RTX, EXC y TRMB. La [decisión documentada](docs/seleccion_universo_b3.md) y el [resumen reproducible](resultados/seleccion_b3_resumen.md) detallan tramos, cobertura y exclusiones. Este acuerdo actualiza las alternativas metodológicas de los documentos anteriores; sus ventanas y umbrales físicos no definen la muestra B3.
 
 La [tabla central existente](docs/investigacion_empresas_candidatas/empresas_candidatas.csv) conserva sus 18 campos documentales y añade la selección. El [cruce empresa–episodio–mecanismo](resultados/tabla_19_empresa_episodio_b3.csv) distingue registros propios, exposición potencial y proxies. Se verificaron los 56 originales locales sin modificarlos ni publicar precios. Siguen pendientes la base sincronizada, el diagnóstico físico por intervalo y los rendimientos/modelos; los episodios documentales no delimitan la serie continua.
+
+La [tabla 16](resultados/tabla_16_serie_continua_dst_ae.csv) acredita 250,560 horas por índice, sin horas faltantes, duplicados ni códigos de faltante. Dst es provisional y AE *quick look* desde 2021: completitud no equivale a calidad homogénea. Los **47,230 pares potenciales** se cuentan por fechas civiles, sin certificar sincronización ni independencia. El cruce identifica 19 episodios únicos cubiertos, con extremos de ventanas documentales; el [HTML](docs/especificacion_metodologica_final.html#cobertura-19) detalla la comprobación, sin presentarla como validación de umbrales o capacidad predictiva. Se requieren calendarios, cierres efectivos UTC, horario de verano y sesiones abreviadas. RTX/EXC tienen tramos cortos y posible soporte limitado; SPY no controla todos los factores y puede absorber respuesta geomagnética común. La interpretación será de asociaciones condicionadas a SPY, sin atribución causal demostrada.
 
 ## Organización del repositorio
 
@@ -23,17 +25,16 @@ El archivo `requirements.txt` contiene las dependencias de Python utilizadas en 
 
 ## Documentos principales
 
-El desarrollo y seguimiento del proyecto se organiza mediante tres documentos:
+Las funciones documentales se distribuyen así; las decisiones vigentes no se infieren de propuestas históricas:
 
-- [`docs/bitacora_investigacion.md`](docs/bitacora_investigacion.md): registro del estado actual de la investigación, los acuerdos establecidos entre ambos integrantes y los aspectos que todavía necesitamos definir.
-
-- [`docs/itinerario.md`](docs/itinerario.md): actividades que debemos realizar, distribución de responsabilidades y siguientes pasos del proyecto.
-
-- [`docs/borrador_proyecto.md`](docs/borrador_proyecto.md): desarrollo narrativo de la investigación, incluyendo su motivación, fundamentos físicos y económicos, posibles preguntas de investigación, consideraciones de identificación y alternativas metodológicas. Este documento servirá como base para la elaboración del reporte final.
-
-La bitácora y el itinerario son los principales documentos de consulta para el trabajo cotidiano. El borrador permite conservar y desarrollar los fundamentos académicos de la investigación.
-
-Las alternativas planteadas en el borrador no constituyen necesariamente decisiones definitivas. Los acuerdos vigentes se registran en la bitácora.
+| Documento | Función |
+|---|---|
+| [HTML metodológico](docs/especificacion_metodologica_final.html) | Especificación extensa B3, ecuación, unidades, hipótesis y registro de decisiones: motivación, supuesto, consecuencias, alternativa y valor/recursos para explorarla. |
+| [Ficha de especificación](ficha_especificacion.md) | Síntesis formal en el formato de la materia. |
+| [Itinerario](docs/itinerario.md) | Estado y secuencia de implementación. |
+| [Bitácora](docs/bitacora_investigacion.md) | Evolución histórica y cambios de decisiones. |
+| [Selección B3](docs/seleccion_universo_b3.md) y documentos especializados | Evidencia, procedimientos y restricciones particulares; el inventario y los resultados conservan trazabilidad. |
+| [Borrador](docs/borrador_proyecto.md), [modelos candidatos](docs/modelos_candidatos_econometria.html) y [plan físico anterior](docs/plan_datos_eventos.md) | Fundamentos y antecedentes explícitos; sus diseños alternativos no son requisitos de B3. |
 
 La [auditoría financiera](datos/bursatiles/auditoria_calidad.md) conserva los hallazgos reproducidos y las comprobaciones pendientes. Los [criterios de tratamiento financiero](docs/criterios_tratamiento_datos_financieros.md) explican los fundamentos y distinguen requisitos estructurales, propuestas operativas y decisiones por discutir.
 
@@ -53,7 +54,7 @@ Sus principales documentos son:
 
 - [`investigacion_complementaria/investigacion_documental_geomagnetica.md`](docs/investigacion_empresas_candidatas/investigacion_complementaria/investigacion_documental_geomagnetica.md): reporte y bibliografía de los 15 episodios, acompañado de tres CSV de afectaciones y observaciones, relaciones entre entidades y candidatos, y disponibilidad financiera preliminar.
 
-- [`empresas_candidatas.csv`](docs/investigacion_empresas_candidatas/empresas_candidatas.csv): inventario operativo unificado de 28 registros de identidad bursátil, con tres coincidencias consolidadas y un desdoblamiento histórico de United. Incluye identidades por verificar y advertencias de no elegibilidad; no acredita cobertura de precios ni selecciona la muestra. Sus convenciones y trazabilidad están en el README de la carpeta.
+- [`empresas_candidatas.csv`](docs/investigacion_empresas_candidatas/empresas_candidatas.csv): inventario operativo unificado de 28 registros de identidad bursátil, con tres coincidencias consolidadas y un desdoblamiento histórico de United. Conserva identidades por verificar y advertencias de no elegibilidad de los 18 campos históricos; los campos B3 añadidos documentan la selección definitiva, recortes y pares potenciales, sin acreditar sincronización. Sus convenciones y trazabilidad están en el README de la carpeta.
 
 ## Datos
 
@@ -68,11 +69,11 @@ El archivo [`datos/referencia_spaceweatherlive_top50.csv`](datos/referencia_spac
 
 Las instrucciones para documentar los datos existentes y las futuras adquisiciones se encuentran en [`datos/instrucciones_documentacion_datos.md`](datos/instrucciones_documentacion_datos.md).
 
-El uso financiero previsto es exclusivamente universitario, académico, interno y no comercial. Los originales financieros se conservarán en `datos/bursatiles/descargas_locales/`, excluida de Git. Compartirlos entre integrantes también exige permiso aplicable; la visibilidad del repositorio no concede derechos sobre datos o derivados. Conforme avance el proyecto, se incorporará la información física adicional pertinente.
+El uso financiero previsto es exclusivamente universitario, académico, interno y no comercial. Los originales financieros se conservarán en `datos/bursatiles/descargas_locales/`, excluida de Git. Compartirlos entre integrantes también exige permiso aplicable; la visibilidad del repositorio no concede derechos sobre datos o derivados. B3 utiliza las series Dst/AE existentes; otras adquisiciones son alternativas futuras, no requisitos actuales.
 
 El [diagnóstico bursátil](datos/bursatiles/README.md) documenta fuentes, cobertura, identidad, acceso y pendientes de los 28 candidatos. Sus resultados están en el [inventario de disponibilidad](datos/bursatiles/inventario_disponibilidad.csv); no se publican series de precios descargadas.
 
-La integridad de adquisición se verificó para los 28 CSV y 28 JSON. La [auditoría de calidad](datos/bursatiles/auditoria_calidad.md) distingue esa integridad de la validez financiera: un cierre no nulo puede ser cero, un precio arrastrado o pertenecer a un vehículo anterior. Ninguna de las dos referencias finlandesas cubre por sí sola toda la historia de Fortum; se conservan separadas y sin benchmark definitivo.
+La integridad de adquisición se verificó para los 28 CSV y 28 JSON. La [auditoría de calidad](datos/bursatiles/auditoria_calidad.md) distingue esa integridad de la validez financiera: un cierre no nulo puede ser cero, un precio arrastrado o pertenecer a un vehículo anterior. Ninguna de las dos referencias finlandesas cubre por sí sola toda la historia de Fortum; se conservan separadas como antecedente de una empresa excluida, sin condicionar el benchmark SPY ya acordado para B3.
 
 ## Código y resultados
 
@@ -85,13 +86,15 @@ Actualmente la carpeta [`codigo/`](codigo/) contiene los primeros análisis expl
 - `verificar_omni_eventos.py`, `resumen_eventos.py` y `construir_eventos.py`: verifican los archivos por evento y construyen la tabla maestra de episodios. Orden de ejecución: estos tres scripts y después el cuaderno 03.
 - `construir_catalogo.py`: catálogo central de episodios (`resultados/tabla_18_catalogo_episodios.csv` y `.md`): une los 21 eventos por umbral físico (Dst ≤ −200 nT) con los episodios documentados, con sus fechas, Dst y AE, afectaciones, entidades, empresas candidatas y variables físicas asociadas. Se corre después de `construir_eventos.py`.
 
-Los conceptos para cruzar episodios con precios (día 0, fechas de un episodio, ventanas, tormentas de control) están en [`docs/marco_conceptual.md`](docs/marco_conceptual.md), §8.
+El [`marco conceptual`](docs/marco_conceptual.md), §8, conserva cronología y conceptos del estudio de eventos como antecedentes. En B3 no se elige día 0 ni se estiman AR/CAR: se utilizan intervalos efectivos cierre a cierre UTC y toda la serie elegible.
 
 Las tablas y figuras generadas durante estos análisis se encuentran en [`resultados/`](resultados/).
 
+**Lectura de los notebooks físicos protegidos:** sus textos conservan referencias históricas al estudio de eventos. El cuaderno 01 todavía describe el uso exclusivo de Dst; el 02 remite a una regla anterior de la ficha y el 03 discute día 0/ventanas. Esas indicaciones no son acuerdos B3 vigentes, que utiliza Dst y AE en la serie continua; los análisis físicos se conservan sin modificar notebooks ni resultados.
+
 La línea financiera se encuentra en [`codigo/financiero/`](codigo/financiero/README.md): incluye el script importable [`verificar_disponibilidad.py`](codigo/financiero/verificar_disponibilidad.py), la correspondencia explícita de instrumentos y sus instrucciones de ejecución. El script independiente [`descargar_datos.py`](codigo/financiero/descargar_datos.py) permite seleccionar bloques, conservar originales locales, reutilizar adquisiciones compatibles y verificar archivos mediante SHA-256. El [registro de descargas](datos/bursatiles/registro_descargas.csv) distingue adquisiciones, reutilizaciones, errores y casos no adquiridos. Las [condiciones y resultados actuales](datos/bursatiles/README.md#preparación-y-ejecución-de-la-adquisición-17-de-diciembre-de-2026) documentan el respaldo de permiso confirmado, los resultados y las validaciones pendientes. Los notebooks y el módulo físico conservan sus ubicaciones.
 
-La organización y documentación detallada de estos resultados se realizará una vez concluida la etapa actual de documentación de los datos.
+La [lista de verificación](lista_de_verificacion.md) distingue evidencia física registrada, comprobaciones documentales actuales y pruebas de sincronización/estimación aún pendientes.
 
 ## Desarrollo del proyecto
 
@@ -140,8 +143,8 @@ Después, en este orden y desde la raíz del repositorio:
   - **Referencias:** búsqueda y verificación de referencias y de las fechas y horas de las afectaciones documentadas.
   - **Revisión:** de los cuadernos 01 y 02.
   - [Marco: confirmar qué partes de los cuadernos 01 y 02 y de `omni.py` escribiste tú.]
-- **ChatGPT, usado por Luis:** auditoría independiente de los datos bursátiles descargados (ver `datos/bursatiles/`). [Luis: completar si usaste IA en otra parte: investigación documental, código financiero o redacción.]
-- **Confirmamos que:** toda referencia bibliográfica citada se verificó contra la fuente real; ningún resultado numérico proviene de un modelo generativo, porque todas las cifras salen de correr el código sobre los datos; y cada integrante puede explicar cada línea del código que entrega.
+- **ChatGPT/Codex, usado por Luis:** auditoría independiente de los datos bursátiles descargados (ver `datos/bursatiles/`) y armonización documental B3 del 20 de diciembre, con comprobación local de los 19 episodios (ver bitácora). [Luis: completar si usaste IA en otra parte: investigación documental, código financiero o redacción.]
+- **Confirmación pendiente de cada integrante:** verificar las fuentes reales de su bibliografía respetando los estados parciales del registro empresarial; confirmar la procedencia de sus cifras y que puede explicar cada línea del código que entrega. La armonización documental verifica cifras locales y no certifica todas las referencias externas.
 
 ## Contribuciones
 
@@ -151,4 +154,4 @@ Después, en este orden y desde la raíz del repositorio:
 |---|---|
 | Marco [apellidos por llenar] (415119571) | Línea física: descarga de OMNIWeb (serie continua, 19 tormentas y 28 ventanas por evento), cuadernos 01 y 02, revisión y ejecución del cuaderno 03, catálogo de episodios, documentación de los datos físicos |
 | Luis [apellidos por llenar] ([número de cuenta]) | Línea empresarial y financiera: investigación documental de afectaciones (E01–E15 y EV), inventario de empresas candidatas, diagnóstico y descarga de datos bursátiles (`codigo/financiero/`), ficha de modelos candidatos |
-| Ambos | Pregunta de investigación, muestra (25 episodios), variables físicas (Dst y AE), diseño por ventanas de eventos y decisiones metodológicas |
+| Ambos | Pregunta de investigación, modelo B3 continuo por regímenes, universo de nueve empresas, variables Dst/AE, SPY ajustado y decisiones metodológicas; el diseño previo por ventanas se conserva como antecedente |

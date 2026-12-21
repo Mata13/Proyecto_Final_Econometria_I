@@ -4,7 +4,7 @@
 > física espacial y los fenómenos que estudia el proyecto. Explica qué son las
 > fulguraciones, las eyecciones de masa coronal y las tormentas geomagnéticas, qué mide el
 > índice Dst, qué variables usamos y por qué. La sección 8 define los conceptos para cruzar
-> las tormentas con la bolsa (día 0, fechas de un episodio, ventanas, controles). Al final
+> las tormentas con la bolsa: cronología reutilizable y conceptos históricos de día 0, ventanas y controles. Al final
 > hay un glosario y las referencias.
 > Los datos se describen con detalle en
 > [`datos/omni_tormentas/README.md`](../datos/omni_tormentas/README.md); el mecanismo
@@ -18,13 +18,7 @@ El Sol a veces lanza hacia la Tierra nubes de gas con carga eléctrica y campo m
 Cuando una de esas nubes choca con el campo magnético de la Tierra puede provocar una
 **tormenta geomagnética**: un debilitamiento temporal del campo magnético terrestre que
 puede afectar redes eléctricas, satélites, navegación por GPS y comunicaciones por radio
-(NOAA SWPC, s. f.-a). Lo que nos interesa para Econometría es que el momento de la
-tormenta lo decide el Sol, no los mercados. Por eso las tormentas funcionan como
-**eventos externos** con los que se puede hacer un estudio de eventos. Para que la regla
-sea objetiva, la propuesta inicial define el evento con un índice físico, el **Dst**
-(Dst ≤ −200 nT). Esa regla, la fecha de referencia (día 0) y el modelo econométrico siguen
-en discusión: los conceptos están en la sección 8 y los modelos candidatos, en
-[`modelos_candidatos_econometria.html`](modelos_candidatos_econometria.html).
+(NOAA SWPC, s. f.-a). Lo que nos interesa para Econometría es que la actividad física no la determinan los mercados, aunque esa condición no demuestra exogeneidad econométrica ni causalidad financiera. El diseño vigente es [B3](especificacion_metodologica_final.html): una regresión MCO por empresa, SPY ajustado, log-rendimientos porcentuales y bisagras del mínimo Dst/máximo AE por cierre a cierre UTC sobre toda la serie elegible. El [universo de nueve empresas](seleccion_universo_b3.md) está cerrado, sin exigir panel balanceado; los umbrales definitivos requieren diagnóstico sincronizado. La regla Dst ≤ −200 nT del catálogo y el día 0 pertenecen a la exploración física/diseño anterior, no delimitan B3. Los [modelos candidatos](modelos_candidatos_econometria.html) se conservan como antecedentes.
 
 ## 2. La cadena causal
 
@@ -248,11 +242,7 @@ Detalle, unidades y valores faltantes en
 
 ## 8. Del fenómeno a la bolsa: conceptos para cruzar tormentas con precios
 
-Esta sección define palabras que usamos al juntar la línea física con la financiera. Vienen
-del estudio de eventos (MacKinlay, 1997; Brown y Warner, 1985) y de la ficha de modelos
-candidatos del equipo ([`modelos_candidatos_econometria.html`](modelos_candidatos_econometria.html)).
-Aquí **solo se definen**: las decisiones siguen abiertas
-([`plan_datos_eventos.md`](plan_datos_eventos.md), §6 y §9).
+Esta sección conserva conceptos del estudio de eventos (MacKinlay, 1997; Brown y Warner, 1985) y de la [comparación histórica de modelos](modelos_candidatos_econometria.html). **No es una especificación vigente:** las opciones de día 0, ventanas, placebos o comparadores de §§8.2–8.4 se leen como antecedentes. B3 no requiere esas elecciones: usa toda la serie elegible, SPY ajustado y extremos Dst/AE de intervalos efectivos cierre a cierre UTC. La cronología de §8.1 y la distinción registro/episodio de §8.5 siguen aportando contexto, sin probar causalidad ni independencia. La convención vigente de horas completas/bordes se describe en el [HTML](especificacion_metodologica_final.html#datos), no se decide mediante las reglas antiguas de asignación de día 0.
 
 ### 8.1 Una tormenta tiene varias fechas
 
