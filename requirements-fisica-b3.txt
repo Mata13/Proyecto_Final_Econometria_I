@@ -1,0 +1,11 @@
+# Etapa física B3: dependencia adicional SÓLO para el calendario PROVISIONAL
+# (codigo/calendario_provisional_b3.py y el cuaderno 04 con FUENTE = "provisional").
+# Instalar después de requirements.txt:
+#     pip install -r requirements.txt -r requirements-fisica-b3.txt
+# Misma versión de exchange_calendars que datos/bursatiles/auditoria_calidad.md (R01).
+# Las otras tres son sus dependencias, en las versiones que resolvió pip el 20 dic 2026
+# junto con pandas==2.2.3 y numpy==2.4.6 (tzdata ya está en requirements.txt).
+exchange_calendars==4.13.1
+korean_lunar_calendar==0.4.0
+pyluach==2.3.0
+toolz==1.2.0

@@ -1,0 +1,11 @@
+verificacion,columna,comparados,coinciden_todos
+dos_implementaciones,horas_completas_esperadas,7187,True
+dos_implementaciones,horas_validas_dst,7187,True
+dos_implementaciones,horas_validas_ae,7187,True
+dos_implementaciones,dst_min_nt,7187,True
+dos_implementaciones,ae_max_nt,7187,True
+dos_implementaciones,dst_min_inicio_hora_utc,7187,True
+dos_implementaciones,ae_max_inicio_hora_utc,7187,True
+tabla_18_ventanas,dst_min_nt,26,True
+tabla_18_ventanas,ae_max_nt,26,True
+tabla_18_ventanas,hora_del_minimo_dst,26,True

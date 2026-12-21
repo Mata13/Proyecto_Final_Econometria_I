@@ -1,0 +1,3 @@
+indice,n_intervalos,minimo_nt,p50_nt,p90_nt,p95_nt,p99_nt,p99.9_nt,maximo_nt,intervalos_sobre_50,intervalos_igual_a_50,intervalos_sobre_100,intervalos_igual_a_100,intervalos_sobre_200,intervalos_igual_a_200,intervalos_sobre_500,intervalos_igual_a_500,intervalos_sobre_1000,intervalos_igual_a_1000,intervalos_sobre_1500,intervalos_igual_a_1500
+dst,7187,-15.0,21.0,56.0,74.0,139.0,326.8620000000401,422.0,892.0,49.0,174.0,6.0,27.0,0.0,,,,,,
+ae,7187,12.0,458.0,944.4000000000005,1090.6999999999998,1429.2800000000007,2019.8380000000207,2597.0,,,,,,,3253.0,5.0,558.0,4.0,58.0,0.0
