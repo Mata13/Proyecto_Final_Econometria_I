@@ -1,5 +1,73 @@
 # Bitácora de investigación
 
+
+## 21 de diciembre de 2026 (UTC−6) — Estimación econométrica B3
+
+Asistencia: Codex, por solicitud explícita de implementar y ejecutar la etapa.
+Se partió de `master` limpio, `dbb1b5f`, alineado con `origin/master`; no se
+hicieron commits ni push. Se leyeron HTML, ficha, verificación, selección,
+tratamiento/procesamiento financiero, diagnóstico físico definitivo,
+procedimiento/reporte conjunto, itinerario y esta bitácora. Se reutilizó la base
+sincronizada existente: nueve empresas, 47,220 filas y 7,185 intervalos únicos,
+SPY ajustado único y recortes intactos. No se balanceó, descargó ni reconstruyó
+preprocesamiento alguno; no se instalaron ni actualizaron paquetes.
+
+Antes de estimar se registró el [cierre metodológico](estimacion_b3.md) y su
+huella, configuración y selección de bloques en `cierre_previo.json` local.
+Principal MDA D100/A1000, funciones bisagra por 100 nT de exceso y rendimientos
+logarítmicos porcentuales, intercepto y parámetros constantes. La propuesta se
+confirmó por representación documental, activaciones/bloques, variación separable,
+multicolinealidad y concentración ya auditadas; sin consultar coeficientes.
+Se explicitaron las restricciones de RTX/EXC (35 activaciones Dst en 26 bloques,
+ocho aisladas, concentración de Z², tramos recientes y calidad provisional).
+Se seleccionaron previamente los tres bloques principales por Z² de cada
+bisagra/empresa, tolerancia cero: 54 selecciones y 41 intervalos de bloque
+únicos por empresa para exclusiones individuales diagnósticas.
+
+Se implementaron módulos reutilizables MCO QR, verificación SVD/GELSD,
+HAC Bartlett y diagnósticos. Principal L=5 sesiones previstas, n/(n-p),
+con pesos según distancia real en posiciones originales, sin comprimir huecos
+ni imputar; L=10/20 y HC1 complementarios. z bilaterales, IC marginales 95% y
+Wald chi² asintóticos; Holm 5% para 18 gamma principales y familia secundaria
+separada de nueve Wald. Los IC no son simultáneos. Se estimaron 72
+especificaciones (cuatro modelos y cuatro sensibilidades MDA por empresa),
+siempre con idéntica muestra. Sin interacciones, rezagos en media, recuperación
+ni controles adicionales; sin cambiar reglas tras resultados.
+
+Se generaron distribución/QQ/evolución y volatilidad anual de residuos,
+ACF de residuos/cuadrados por distancia real, Koenker–BP/BG5/ARCH5 auxiliares,
+correlaciones contemporáneas con N por pareja, leverage/studentizados/Cook/
+DFFITS/DFBETAS y exclusiones individuales de bloques conservando posiciones.
+Estas exclusiones no reemplazan el principal ni justifican eliminar filas.
+El reporte interpreta asociaciones condicionadas a SPY y la otra bisagra,
+separa magnitud, precisión, significancia y robustez, y conserva limitaciones
+y alternativas del HTML. Las pruebas residuales no acreditan exogeneidad.
+HAC no resuelve endogeneidad, omisiones, quiebres, covarianza transversal de
+todos los estimadores ni pocos episodios independientes.
+
+Los resultados financieros se conservan únicamente en
+`datos/bursatiles/procesados_locales/estimacion_b3/`: tablas principales, Holm,
+Wald, modelos/sensibilidades, residuos/influencia, trece figuras, reporte,
+notebook ejecutado y manifiestos. La plantilla `codigo/06_estimacion_b3.ipynb`
+queda sin salidas. Se actualizaron ficha, HTML, lista, itinerario y README.
+No se copian estimaciones financieras a documentación versionable.
+
+Validación: 101 pruebas aprobadas, sin omisiones (23 físicas, 38 financieras,
+19 de integración y 21 nuevas de estimación). QR/SVD y ortogonalidad;
+HAC contiguo estándar y HC1 frente a statsmodels 0.14.1; dos cálculos
+independientes con huecos (kernel denso y suma doble), pruebas adversariales,
+simetría/PSD y familias/IC contrastados. Se preservan los 350 archivos
+preexistentes de datos/resultados y se verifican 102 huellas de manifiestos
+previos; las pruebas financieras revalidan además los 56 originales.
+La segunda corrida usa salida separada y compara tablas/figuras/reporte por
+SHA-256. Logs, comparación y validación final quedan locales. Jupyter requirió
+la autorización de la herramienta para sockets locales, sin consultas externas.
+
+Pendientes humanos: revisión final de cifras/bibliografía, comprensión del
+código y anexar el permiso anunciado. No condicionan esta ejecución local
+a nuevas adquisiciones ni a cambiar la muestra. Los registros siguientes
+se conservan como historia de decisiones anteriores.
+
 **21 de diciembre de 2026 (UTC−6) — Correcciones técnicas de la auditoría del PR**
 
 Sobre `feat/b3-integrated-diagnostics`, HEAD `a9de2fa77fffedaeb6982f785f985bc50ad4ae5e`, se corrigieron dos detalles sin ampliar el alcance: el validador ya no exige HEAD `55bd84be`; conserva por separado la base histórica de la intervención, el commit de generación de productos y el commit utilizado en su validación/reproducción posterior, con compatibilidad para el manifiesto anterior. La normalización UTC rechaza instantes subsegundo antes de formatearlos, incluidas fracciones textuales menores que la resolución del parser y columnas ya parseadas; no crea coincidencias por truncamiento. Las representaciones equivalentes de segundos enteros siguen siendo admisibles.
