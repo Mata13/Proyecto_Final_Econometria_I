@@ -1,5 +1,6 @@
 """Verificaciones independientes de estimación/inferencia y entrega local B3."""
 import json
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -13,6 +14,32 @@ from statsmodels.stats.sandwich_covariance import cov_hac_simple, cov_hc1
 
 import estimacion_b3 as eb
 import diagnosticos_estimacion_b3 as db
+
+
+class InventarioEjecucion(unittest.TestCase):
+    def test_reproduccion_anterior_no_altera_inventario_principal(self):
+        from ejecutar_estimacion_b3 import escribir_tablas, inventariar_productos
+        with tempfile.TemporaryDirectory() as carpeta:
+            out = Path(carpeta)
+            tablas = {"coeficientes": pd.DataFrame({"estimacion": [.25], "se": [.1]})}
+            figura = out/"figuras/principal.png"
+            figura.parent.mkdir()
+            figura.write_bytes(b"figura de esta ejecucion")
+            reporte = out/"reporte.md"
+            reporte.write_text("Reporte de esta ejecución")
+            rutas = escribir_tablas(tablas, out)+[figura, reporte]
+            antes = inventariar_productos(out, rutas)
+            # Archivos con las mismas extensiones que antes aceptaba rglob,
+            # tanto en reproducciones previas como en la propia carpeta raíz.
+            for nombre in ["reproduccion/coeficientes.csv", "reproduccion/figuras/principal.png",
+                           "reproduccion/reproduccion/reporte.md", "ajeno.csv", "figuras/obsoleta.png"]:
+                path = out/nombre
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text("artefacto ajeno")
+            rutas_nueva = escribir_tablas(tablas, out)+[figura, reporte]
+            despues = inventariar_productos(out, rutas_nueva)
+            self.assertEqual(antes, despues)
+            self.assertEqual(set(despues), {"coeficientes.csv", "figuras/principal.png", "reporte.md"})
 
 
 class EstimacionSintetica(unittest.TestCase):

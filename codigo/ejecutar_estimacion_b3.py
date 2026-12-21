@@ -128,8 +128,23 @@ def contrastar_estandar(a):
 
 
 def escribir_tablas(tablas, out):
+    productos = []
     for nombre, tabla in tablas.items():
-        tabla.to_csv(out/f"{nombre}.csv", index=False, float_format="%.17g")
+        path = out/f"{nombre}.csv"
+        tabla.to_csv(path, index=False, float_format="%.17g")
+        productos.append(path)
+    return productos
+
+
+def inventariar_productos(out, rutas):
+    """Sólo archivos registrados por esta ejecución, nunca un barrido de carpetas."""
+    productos = {}
+    for path in sorted(rutas):
+        nombre = str(path.relative_to(out))
+        eb.exigir(nombre not in productos and path.is_file(),
+                   "Producto duplicado o ausente: "+nombre)
+        productos[nombre] = sha(path)
+    return productos
 
 
 def figuras(tablas, out):
@@ -138,6 +153,13 @@ def figuras(tablas, out):
     import matplotlib.pyplot as plt
     figdir = out/"figuras"
     figdir.mkdir(exist_ok=True)
+    productos = []
+
+    def guardar_figura(fig, nombre, dpi):
+        path = figdir/nombre
+        fig.savefig(path, dpi=dpi)
+        productos.append(path)
+
     plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False})
     principal = tablas["contrastes_fisicos_holm"]
     empresas = sorted(principal.id_candidato.unique())
@@ -150,7 +172,7 @@ def figuras(tablas, out):
         ax.set_xlabel("pp de log-rendimiento / 100 nT de exceso")
     axes[0].set_yticks(np.arange(9), empresas)
     fig.suptitle("IC marginales 95%; Holm se aplica a los valores p, no a estos intervalos")
-    fig.tight_layout(); fig.savefig(figdir/"coeficientes_principales.png", dpi=160); plt.close(fig)
+    fig.tight_layout(); guardar_figura(fig, "coeficientes_principales.png", dpi=160); plt.close(fig)
 
     for tipo, tabla in [("umbrales", tablas["sensibilidad_umbrales"]),
                         ("covarianzas", tablas["sensibilidad_inferencia"])]:
@@ -172,7 +194,7 @@ def figuras(tablas, out):
             ax.set_xlabel("pp / 100 nT de exceso")
         axes[0].set_yticks(np.arange(9), empresas); axes[-1].legend(fontsize=8)
         fig.suptitle("Sensibilidad descriptiva de "+tipo+" · IC marginales 95%")
-        fig.tight_layout(); fig.savefig(figdir/f"sensibilidad_{tipo}.png", dpi=160); plt.close(fig)
+        fig.tight_layout(); guardar_figura(fig, f"sensibilidad_{tipo}.png", dpi=160); plt.close(fig)
 
     r = tablas["residuos_influencia"]
     for cid, t in r.groupby("id_candidato"):
@@ -196,7 +218,7 @@ def figuras(tablas, out):
         axes[2, 1].set_xlabel("Leverage"); axes[2, 1].set_ylabel("Residuo studentizado externo")
         axes[2, 1].set_title("Influencia · escalas clásicas descriptivas")
         fig.suptitle(cid+" · MDA principal")
-        fig.tight_layout(); fig.savefig(figdir/f"residuos_{cid}.png", dpi=130); plt.close(fig)
+        fig.tight_layout(); guardar_figura(fig, f"residuos_{cid}.png", dpi=130); plt.close(fig)
 
     matriz = tablas["dependencia_contemporanea"].pivot(index="empresa_1", columns="empresa_2",
                                                        values="correlacion_residuos")
@@ -211,7 +233,8 @@ def figuras(tablas, out):
             ax.text(j, i, f"{matriz.iloc[i,j]:.2f}", ha="center", va="center", fontsize=8)
     ax.set_title("Correlación contemporánea residual · fechas comunes por pareja")
     fig.colorbar(im, ax=ax); fig.tight_layout()
-    fig.savefig(figdir/"dependencia_contemporanea.png", dpi=160); plt.close(fig)
+    guardar_figura(fig, "dependencia_contemporanea.png", dpi=160); plt.close(fig)
+    return productos
 
 
 def tabla_md(t, columnas):
@@ -390,7 +413,9 @@ ejecutar_estimacion_b3.py y validar_estimacion_b3.py; plantilla:
 codigo/06_estimacion_b3.ipynb. Véase docs/estimacion_b3.md para fórmulas completas.
 El cierre previo y bloques se preservan entre reproducciones. No hay commits ni push.
 """
-    (out/"reporte_estimacion_b3.md").write_text(texto)
+    path = out/"reporte_estimacion_b3.md"
+    path.write_text(texto)
+    return path
 
 
 def ejecutar(destino=LOCAL):
@@ -510,10 +535,14 @@ def ejecutar(destino=LOCAL):
         "top_influencia": rr.sort_values(["id_candidato", "cook"], ascending=[True, False]).groupby(
             "id_candidato", sort=False).head(10), "covarianzas": pd.DataFrame(covs),
         "pares_hac": pd.DataFrame(pares), "verificacion_numerica": pd.DataFrame(controles)}
-    escribir_tablas(tablas, out)
+    rutas_productos = escribir_tablas(tablas, out)
     guardar_json(out/"validacion_estandar.json", estandar)
-    figuras(tablas, out)
-    reporte(tablas, previo, out)
+    rutas_productos.extend(figuras(tablas, out))
+    rutas_productos.append(reporte(tablas, previo, out))
+    # Conservar el contrato histórico del manifiesto principal: esta selección
+    # previa se audita también como fuente y no pertenece a las reproducciones.
+    if out.resolve() == LOCAL.resolve():
+        rutas_productos.append(out/"bloques_preseleccionados.csv")
     # Verificar conservación al finalizar, sin reconstruir ningún producto anterior.
     _, _, final = verificar_previo()
     fuentes = [Path(__file__), RAIZ/"codigo/estimacion_b3.py", RAIZ/"codigo/diagnosticos_estimacion_b3.py",
@@ -521,8 +550,7 @@ def ejecutar(destino=LOCAL):
                RAIZ/"codigo/06_estimacion_b3.ipynb", RAIZ/"requirements-estimacion-b3.txt",
                RAIZ/"docs/estimacion_b3.md", BASE, LOCAL/"cierre_previo.json",
                LOCAL/"bloques_preseleccionados.csv"]
-    productos = {str(p.relative_to(out)): sha(p) for p in sorted(out.rglob("*"))
-                 if p.is_file() and p.suffix in [".csv", ".png", ".md"]}
+    productos = inventariar_productos(out, rutas_productos)
     guardar_json(out/"manifiesto_estimacion.json", {
         "esquema": 1, "fecha": "2026-12-21 UTC-06:00",
         "commit_reproduccion": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=RAIZ, text=True).strip(),
