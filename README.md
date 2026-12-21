@@ -96,3 +96,53 @@ Ambas líneas se integrarán para evaluar qué fenómenos, empresas y periodos h
 La selección definitiva de las empresas, eventos, variables, hipótesis y metodologías se realizará de manera conjunta, procurando mantener un equilibrio entre fundamento físico y económico, rigor econométrico y viabilidad del proyecto.
 
 Los avances y las actividades correspondientes a cada etapa se mantendrán actualizados en la bitácora y el itinerario de investigación.
+
+## Documentos de entrega
+
+- [`ficha_especificacion.md`](ficha_especificacion.md): pregunta, datos, modelo, estimador, errores estándar, qué se reporta, signos esperados e identificación. Marca qué está decidido y qué falta confirmar.
+- [`lista_de_verificacion.md`](lista_de_verificacion.md): lista de `Clase_15/05_Reproducibilidad` recorrida, con la evidencia de cada punto.
+
+## Cómo reproducir la parte física
+
+Requiere **Python 3.11.9**. Desde una carpeta nueva:
+
+```bash
+git clone https://github.com/Mata13/Proyecto_Final_Econometria_I.git
+cd Proyecto_Final_Econometria_I
+python -m venv .venv
+# Windows: .venv\Scripts\activate    Linux/macOS: source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Después, en este orden y desde la raíz del repositorio:
+
+1. `python codigo/verificar_omni_eventos.py`: verifica los 28 archivos de `datos/omni_eventos/` (`resultados/tabla_06`).
+2. `python codigo/resumen_eventos.py`: resumen físico por ventana (`tabla_07`).
+3. `python codigo/construir_eventos.py`: tabla maestra (`tabla_08`).
+4. `python codigo/construir_catalogo.py`: catálogo central de episodios (`tabla_18`, `.csv` y `.md`).
+5. `codigo/01_exploracion_omni.ipynb`, `codigo/02_exploracion_tormentas.ipynb` y `codigo/03_exploracion_eventos.ipynb`, cada uno con *Restart & Run All* (tablas 01–05 y 09–17, figuras 01–12).
+
+**Semillas:** `np.random.default_rng(2026)` (permutaciones) y `np.random.default_rng(2027)` (bootstrap), en el cuaderno 03. **Verificación:** Dst de OMNI contra el publicado por Kioto (cuaderno 01, tabla 2; cuaderno 03, tabla 13) y la correlación de Spearman calculada por dos vías (cuaderno 03, sección 12). La parte financiera se reproduce con `codigo/financiero/` (ver su README).
+
+## Declaración del uso de inteligencia artificial
+
+> **[Revisar y confirmar antes de entregar: cada integrante completa su parte.]**
+
+- **Claude (Anthropic), usado por Marco:**
+  - **Código:** escribió el cuaderno `03_exploracion_eventos.ipynb`; los scripts `verificar_omni_eventos.py`, `resumen_eventos.py`, `construir_eventos.py`, `construir_catalogo.py` y `figuras_marco_conceptual.py`; y en `omni.py`, las funciones y constantes para los archivos por evento (`leer_evento`, `RELLENOS_EVENTO`) la nueva función `version_ae` y la fecha de corte actualizada de `version_dst`.
+  - **Redacción:** los README de `datos/`, `docs/marco_conceptual.md`, `docs/plan_datos_eventos.md`, la ficha de especificación, la lista de verificación y esta sección.
+  - **Referencias:** búsqueda y verificación de referencias y de las fechas y horas de las afectaciones documentadas.
+  - **Revisión:** de los cuadernos 01 y 02.
+  - [Marco: confirmar qué partes de los cuadernos 01 y 02 y de `omni.py` escribiste tú.]
+- **ChatGPT, usado por Luis:** auditoría independiente de los datos bursátiles descargados (ver `datos/bursatiles/`). [Luis: completar si usaste IA en otra parte: investigación documental, código financiero o redacción.]
+- **Confirmamos que:** toda referencia bibliográfica citada se verificó contra la fuente real; ningún resultado numérico proviene de un modelo generativo, porque todas las cifras salen de correr el código sobre los datos; y cada integrante puede explicar cada línea del código que entrega.
+
+## Contribuciones
+
+> **[Revisar y confirmar antes de entregar.]**
+
+| Integrante | Qué hizo |
+|---|---|
+| Marco [apellidos por llenar] (415119571) | Línea física: descarga de OMNIWeb (serie continua, 19 tormentas y 28 ventanas por evento), cuadernos 01 y 02, revisión y ejecución del cuaderno 03, catálogo de episodios, documentación de los datos físicos |
+| Luis [apellidos por llenar] ([número de cuenta]) | Línea empresarial y financiera: investigación documental de afectaciones (E01–E15 y EV), inventario de empresas candidatas, diagnóstico y descarga de datos bursátiles (`codigo/financiero/`), ficha de modelos candidatos |
+| Ambos | Pregunta de investigación, muestra (25 episodios), variables físicas (Dst y AE), diseño por ventanas de eventos y decisiones metodológicas |
