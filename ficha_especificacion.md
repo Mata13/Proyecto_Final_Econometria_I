@@ -2,7 +2,7 @@
 
 Proyecto final de Econometría I (Facultad de Ciencias, UNAM, 2027-I). Conserva los siete apartados del formato de `Clase_15_CodigoAsistidoPorIA/01_Escribir_con_especificacion/ficha_especificacion.md`.
 
-**Actualización: 20 de diciembre de 2026 (UTC−6).** Síntesis formal del [HTML metodológico vigente](docs/especificacion_metodologica_final.html), que conserva la especificación extensa y el registro de decisiones y alternativas. Sustituye la ficha anterior de estudio de eventos. **Acordado:** B3 y universo empresarial. **Pendiente:** muestra sincronizada, umbrales definitivos e inferencia operativa. No se han construido rendimientos definitivos ni estimado regresiones.
+**Actualización: 21 de diciembre de 2026 (UTC−6).** Síntesis formal del [HTML metodológico vigente](docs/especificacion_metodologica_final.html), que conserva la especificación extensa y el registro de decisiones y alternativas. Sustituye la ficha anterior de estudio de eventos. **Acordado:** B3 y universo empresarial. **Comprobado:** base sincronizada y diagnóstico previo a estimación ([procedimiento](docs/diagnostico_conjunto_b3.md)). **Pendiente:** umbrales definitivos e inferencia operativa. No se estimaron regresiones.
 
 ## 1. Pregunta empírica
 
@@ -27,7 +27,7 @@ Se estudia la media condicional del rendimiento por empresa a lo largo de toda s
 
 El [catálogo, tabla 18](resultados/tabla_18_catalogo_episodios.csv) contiene 28 episodios/ventanas. El [cruce, tabla 19](resultados/tabla_19_empresa_episodio_b3.csv) identifica 82 vínculos cubiertos de las seleccionadas, correspondientes a **19 episodios únicos**. La revisión previa de 23 episodios se conserva como antecedente en el HTML. Sus extremos y conteos son de ventanas documentales y fechas civiles; no describen aún intensidades por intervalos bursátiles sincronizados, capacidad predictiva ni umbrales validados.
 
-### 2.3 Financieros — selección cerrada, sincronización pendiente
+### 2.3 Financieros — selección cerrada, sincronización validada
 
 Precios diarios locales de Yahoo Finance adquiridos mediante yfinance; originales excluidos de Git. Se conservan 20 empresas y ocho referencias adquiridas como insumos históricos; B3 usa **nueve empresas y SPY ajustado como único benchmark**, proxy del S&P 500. Véanse [selección y restricciones](docs/seleccion_universo_b3.md), [tabla central](docs/investigacion_empresas_candidatas/empresas_candidatas.csv) y [auditoría financiera](datos/bursatiles/auditoria_calidad.md).
 
@@ -39,9 +39,9 @@ Precios diarios locales de Yahoo Finance adquiridos mediante yfinance; originale
 | EXC | 2022-02-03 | 2022-02-04 | 2026-07-31 |
 | RTX | 2022-09-14 | 2022-09-15 | 2026-07-31 |
 
-IRDM excluye GHL; GSAT conserva el ajuste del proveedor sin duplicar su split; EXC no cruza la distribución CEG pendiente de certificación; RTX comienza en el respaldo contractual WAAS y excluye UTX/RTN y el tramo anterior. Los **47,230 pares potenciales empresa–sesión** no son observaciones sincronizadas ni exposiciones estadísticamente independientes. Los tramos cortos de RTX y EXC pueden limitar soporte de regímenes y precisión.
+IRDM excluye GHL; GSAT conserva el ajuste del proveedor sin duplicar su split; EXC no cruza la distribución CEG pendiente de certificación; RTX comienza en el respaldo contractual WAAS y excluye UTX/RTN y el tramo anterior. Los **47,230 pares potenciales empresa–sesión** históricos se reducen a **47,220 sincronizados** (7,185 intervalos únicos) por diez exclusiones financieras de junio de 2005. No son exposiciones estadísticamente independientes. Los tramos cortos de RTX y EXC pueden limitar soporte de regímenes y precisión.
 
-La muestra definitiva exige ambos precios de empresa y SPY finitos y positivos, sesiones previstas consecutivas, identidad/recortes válidos y cobertura física del intervalo. No rellenar precios ni puentear huecos. Construir horarios efectivos de cierre UTC considerando calendarios, horario de verano y sesiones abreviadas; medianoche del proveedor no es el cierre. Usar sólo horas completas elegibles y registrar cobertura en bordes, duración, horas esperadas/válidas y exclusiones; la convención operativa de horas parciales sigue por documentar.
+La muestra validada exige ambos precios de empresa y SPY finitos y positivos, sesiones previstas consecutivas, identidad/recortes válidos y cobertura física del intervalo. Se conservaron sin rellenos ni puentes los cierres UTC del contrato financiero auditado, horario de verano y abreviadas. OMNI etiqueta el inicio de cada hora: sólo entra si empieza como mínimo en el cierre anterior y termina como máximo en el actual. No hubo horas parciales, ausentes ni faltantes Dst/AE. Se conservaron duración, horas, calidad, exclusiones y trazabilidad. El [reporte físico definitivo](docs/reporte_fisico_b3_definitivo.md) y el reporte conjunto local aportan soporte de las nueve configuraciones; cerrar umbrales e inferencia sigue pendiente.
 
 ## 3. Modelo
 

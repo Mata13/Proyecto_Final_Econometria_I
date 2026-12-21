@@ -1,0 +1,4 @@
+# Entorno instalado y probado para sincronización/diagnóstico, Python 3.10.12.
+# No mezclar con el entorno del calendario físico provisional ni instalar
+# durante la ejecución local. No añade paquetes a la línea financiera.
+-r codigo/financiero/requirements-procesamiento.txt
