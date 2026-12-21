@@ -1,0 +1,3 @@
+variable,desde_ut,hasta_ut,horas_en_archivos,horas_esperadas,horas_que_faltan,horas_duplicadas,codigo_de_faltante,horas_con_codigo_de_faltante,minimo_nT,mediana_nT,maximo_nT,horas_final,horas_provisional,horas_quick_look
+Dst,1998-01-01,2026-08-01 23:00:00,250560,250560,0,0,99999,0,-422.0,-9.0,77.0,201624,48936,0
+AE,1998-01-01,2026-08-01 23:00:00,250560,250560,0,0,9999,0,3.0,100.0,2597.0,0,201624,48936

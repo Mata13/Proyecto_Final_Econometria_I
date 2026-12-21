@@ -3,7 +3,9 @@
 > Esto es una introducción corta, sin suponer la familiaridad de conceptos en 
 > física espacial y los fenómenos que estudia el proyecto. Explica qué son las
 > fulguraciones, las eyecciones de masa coronal y las tormentas geomagnéticas, qué mide el
-> índice Dst, qué variables usamos y por qué. Al final hay un glosario y las referencias.
+> índice Dst, qué variables usamos y por qué. La sección 8 define los conceptos para cruzar
+> las tormentas con la bolsa (día 0, fechas de un episodio, ventanas, controles). Al final
+> hay un glosario y las referencias.
 > Los datos se describen con detalle en
 > [`datos/omni_tormentas/README.md`](../datos/omni_tormentas/README.md); el mecanismo
 > económico, en [`borrador_proyecto.md`](borrador_proyecto.md).
@@ -19,7 +21,10 @@ puede afectar redes eléctricas, satélites, navegación por GPS y comunicacione
 (NOAA SWPC, s. f.-a). Lo que nos interesa para Econometría es que el momento de la
 tormenta lo decide el Sol, no los mercados. Por eso las tormentas funcionan como
 **eventos externos** con los que se puede hacer un estudio de eventos. Para que la regla
-sea objetiva, definimos el evento con un índice físico, el **Dst**.
+sea objetiva, la propuesta inicial define el evento con un índice físico, el **Dst**
+(Dst ≤ −200 nT). Esa regla, la fecha de referencia (día 0) y el modelo econométrico siguen
+en discusión: los conceptos están en la sección 8 y los modelos candidatos, en
+[`modelos_candidatos_econometria.html`](modelos_candidatos_econometria.html).
 
 ## 2. La cadena causal
 
@@ -233,27 +238,124 @@ Detalle, unidades y valores faltantes en
 
 | Variable | Unidad | Qué representa | Papel en el proyecto |
 |---|---|---|---|
-| **Dst** | nT | Intensidad global de la tormenta | **Define el evento** (Dst ≤ −200 nT) |
-| **AE** | nT | Actividad en la zona de auroras | Describe el efecto en latitudes altas (rutas polares) |
+| **Dst** | nT | Intensidad global de la tormenta | Regla provisional de evento (Dst ≤ −200 nT), en discusión (§8) |
+| **AE** | nT | Actividad en la zona de auroras | Segunda medida de intensidad: describe el efecto en latitudes altas (rutas polares, §6.1) |
 | **B** | nT | Magnitud del campo magnético del viento solar | Describe la nube que llega |
 | **BX, BY, BZ** | nT (GSE) | Componentes de ese campo; **BZ < 0 = sur** | Muestra la causa: Bz sur abre la "puerta" |
 | **V** | km/s | Velocidad del viento solar | Firma de la llegada de la CME |
 | **N** | protones/cm³ | Densidad del viento solar | Firma de la llegada de la CME |
 | **T** | K | Temperatura de los protones | Ayuda a reconocer la nube magnética |
 
-## 8. Glosario
+## 8. Del fenómeno a la bolsa: conceptos para cruzar tormentas con precios
+
+Esta sección define palabras que usamos al juntar la línea física con la financiera. Vienen
+del estudio de eventos (MacKinlay, 1997; Brown y Warner, 1985) y de la ficha de modelos
+candidatos del equipo ([`modelos_candidatos_econometria.html`](modelos_candidatos_econometria.html)).
+Aquí **solo se definen**: las decisiones siguen abiertas
+([`plan_datos_eventos.md`](plan_datos_eventos.md), §6 y §9).
+
+### 8.1 Una tormenta tiene varias fechas
+
+Un mismo episodio tiene varios momentos, y no siempre caen el mismo día:
+
+| Fecha | Qué es | Ejemplo: Hydro-Québec, marzo de 1989 | Dónde está en el proyecto |
+|---|---|---|---|
+| **Fenómeno** | Cuándo pasa lo físico: inicio, fase principal, máximo (mínimo de Dst) | Dst mínimo de −589 nT el 14 de marzo a las 01 UT | `dst_min_ut` en `resultados/tabla_08_eventos_maestro.csv` |
+| **Alerta** | Cuándo una agencia avisó antes de que llegara | No se ha reconstruido para ningún evento | Pendiente |
+| **Afectación** | Cuándo falló algo (apagón, satélite, vuelos desviados) | Apagón el 13 de marzo a las 07:44:17 UT | `afectacion_inicio_utc` |
+| **Divulgación** | Cuándo el público, y por tanto el mercado, pudo enterarse | 14 de marzo de 1989 | `divulgacion` |
+
+En 1989 las fechas casi coinciden. En otros casos están muy separadas. La sección 10 del
+cuaderno `codigo/03_exploracion_eventos.ipynb` (tabla 12) lo mide con los días entre el
+mínimo de Dst y la divulgación más temprana conocida:
+
+- **De un día antes a 5 días después:** EV-1989-03, EV-1994-01, EV-2003-HAL, EV-2012-01,
+  EV-2012-03, EV-2022-02, EV-2024-GAN, E13 y E14. Fue un día **antes** del mínimo en
+  EV-2012-01 y EV-2012-03, porque la afectación vino de la radiación (escala S) del mismo
+  episodio, y en E13, porque el mínimo de Dst llegó a la 01 UT del día siguiente.
+- **Semanas o meses:** E11 (44 días), E08 (71), E15 (100) y E12 (141).
+- **Años:** E03 (771 días), E10, E09, E07, E06, E04, E01 y E05 (de unos 2 000 a unos 7 400
+  días). En la mayoría solo se conoce el año, y se toma el último día de ese año para no
+  subestimar la demora.
+- **Sin fecha de divulgación:** E02, EV-2000-07, EV-2001-11-06, EV-2005-01 y EV-2023-04.
+
+La afectación puede ocurrir **antes** del mínimo de Dst, porque el daño se produce en la
+fase principal o lo causa otro fenómeno del mismo episodio (radiación, fulguración).
+
+### 8.2 El día 0: la fecha de referencia del episodio
+
+En un estudio de eventos los rendimientos se cuentan en **días de bolsa** alrededor de una
+fecha de referencia, el **día 0**: …, −2, −1, **0**, +1, +2, … (MacKinlay, 1997). Elegirla
+importa porque **el precio solo reacciona a lo que el mercado sabe**. Si el día 0 cae antes
+de que alguien supiera de la afectación, la ventana no puede medir esa noticia. Si cae años
+después, otras noticias dominan el precio.
+
+La ficha de modelos candidatos deja abiertas cuatro opciones según el mecanismo y la
+precisión de las fechas: **alerta**, **inicio**, **intensidad máxima** o **divulgación**.
+Con los datos de 8.1:
+
+- La **divulgación** solo es una opción real para los 9 eventos con divulgación de un día
+  antes a 5 días después del mínimo de Dst.
+- Para los demás, si se estudian, la referencia tendría que ser física (inicio o máximo), y
+  la afectación documentada solo sirve para justificar el mecanismo, no como noticia.
+
+**El día 0 es una sesión de bolsa, no un día UT.** Los datos OMNI están en tiempo universal y
+la hora `HR` es el promedio de `HR:00` a `HR+1:00` (NASA SPDF, s. f.): el promedio de la
+hora 1 va de 01:00 a 02:00. Una hora que termina después del cierre de la bolsa pertenece a
+la **siguiente** sesión. Cada mercado (Nueva York, Toronto, Helsinki, Hong Kong) tiene su
+propio cierre.
+
+### 8.3 Tres ventanas que no hay que confundir
+
+| Ventana | Qué es | En el proyecto |
+|---|---|---|
+| **De adquisición** | Los días de datos físicos que bajamos alrededor de cada episodio | `datos/omni_eventos/`: fechas documentadas ±3 días. **No es una ventana econométrica**; solo asegura tener los datos |
+| **De estimación** | Periodo, normalmente **antes** del evento, donde se estima el comportamiento normal de la acción (por ejemplo, el modelo de mercado) (MacKinlay, 1997) | Por decidir |
+| **Del evento (de respuesta)** | Días alrededor del día 0 donde se miden los rendimientos anormales (AR) y su suma (CAR) | Por decidir |
+
+### 8.4 «Control» tiene cuatro significados
+
+| Término | Qué es | Ejemplo en el proyecto |
+|---|---|---|
+| **Tormenta de control** (`CTRL-…`) | Una tormenta **igual de fuerte** (Dst ≤ −200 nT) en la que la investigación **no encontró** afectación documentada. Sirve para comparar en la parte física: si una tormenta igual de intensa no causó nada documentado, la intensidad sola no explica la afectación | `CTRL-2001-11-24` (Dst −221 nT) y `CTRL-2025-01-01` (Dst −212 nT) |
+| **Empresa o grupo de comparación** | Empresas menos expuestas que sirven de contraste en la parte financiera | Por definir. Una empresa menos expuesta no es necesariamente un control «no tratado» |
+| **Variable de control** | Un regresor que se agrega para quitar otra causa del rendimiento | El rendimiento del mercado en el modelo de mercado |
+| **Placebo** | Repetir el análisis en fechas **sin** evento, para ver qué sale solo por azar | Fechas elegidas al azar sin tormenta |
+
+Una tormenta de control **no** es una observación «sin tratamiento»: la tormenta sí ocurrió.
+Lo único que falta es documentación de una afectación, y la ausencia de documentación no
+prueba ausencia de exposición.
+
+### 8.5 Registro, episodio y evento por regla
+
+| Término | Qué es | Cuántos hay |
+|---|---|---|
+| **Registro documental** | Una afectación documentada de una entidad en una fecha | 46 registros de E01–E15 en `afectaciones_geomagneticas.csv`, más los de `datos/eventos/afectaciones_ev.csv` |
+| **Episodio físico** | Una tormenta o perturbación, con su ventana de datos | 28 ventanas en `datos/omni_eventos/` (26 episodios y 2 tormentas de control) |
+| **Evento por regla** | Un episodio definido solo con datos físicos, sin mirar afectaciones | 21 eventos con Dst ≤ −200 nT en la serie continua 1998–2026, uniendo tramos a menos de 14 días |
+
+Varios registros pueden ser del **mismo** episodio, así que no son choques independientes:
+no hay que contar cada empresa afectada por una tormenta como un evento distinto.
+
+## 9. Glosario
 
 | Término | Definición breve |
 |---|---|
 | **AE (índice)** | Mide qué tan intensas son las corrientes eléctricas de la zona de auroras. Se construye con observatorios de latitud alta del hemisferio norte; AE = AU − AL (Davis y Sugiura, 1966). |
+| **Afectación** | Falla o daño documentado por la tormenta: apagón, satélite fuera de servicio, vuelos desviados. No es lo mismo que la tormenta ni que su divulgación (§8.1). |
 | **Aurora** | Luz en la alta atmósfera producida por partículas que entran por las zonas polares. En tormentas fuertes se ve mucho más cerca del ecuador de lo normal (NOAA SWPC, s. f.-a). |
 | **Bz** | Componente norte-sur del campo magnético interplanetario. Negativa = apunta al sur, que es la orientación que deja entrar energía a la magnetosfera (Dungey, 1961). |
+| **CAR / AR** | Rendimiento anormal (AR): rendimiento observado menos el esperado según un modelo de referencia. CAR: suma de los AR en la ventana del evento (MacKinlay, 1997). |
 | **Ciclo solar** | Variación de la actividad del Sol (manchas, fulguraciones, CME) con un periodo de unos 11 años (NOAA SWPC, s. f.-a). |
 | **CIR** | Región de interacción corrotante: zona donde el viento solar rápido alcanza al lento y lo comprime. |
 | **CME / EMC** | Eyección de masa coronal: nube de plasma y campo magnético expulsada por el Sol; causa principal de las tormentas fuertes (NOAA SWPC, s. f.-c). |
 | **Choque interplanetario / SSC** | Onda de choque delante de una CME rápida. Su llegada comprime la magnetosfera y produce un salto repentino del campo en el suelo, el comienzo súbito o SSC (WDC de Kioto, s. f.). |
 | **Corriente de anillo** | Corriente de partículas cargadas alrededor de la Tierra. Al intensificarse en una tormenta debilita el campo en el suelo y vuelve negativo el Dst (WDC de Kioto, s. f.). |
+| **Día 0** | Fecha de referencia de un episodio en el estudio de eventos; los rendimientos se cuentan en días de bolsa a partir de ella (§8.2). |
+| **Divulgación** | Fecha en que el público, y por tanto el mercado, pudo enterarse de una afectación (§8.1). |
 | **Dst** | Índice horario de la intensidad de una tormenta geomagnética, en nT; más negativo = más fuerte (§5). |
+| **Episodio físico** | Una tormenta o perturbación con su ventana de datos; puede tener varios registros de afectación (§8.5). |
+| **Evento por regla** | Episodio definido solo con datos físicos, por ejemplo Dst ≤ −200 nT (§8.5). |
 | **Fulguración** | Destello de radiación en el Sol. Se clasifica A, B, C, M o X según su brillo en rayos X (NOAA SWPC, s. f.-b). |
 | **GIC** | Corrientes geomagnéticamente inducidas: corrientes que las variaciones rápidas del campo inducen en líneas eléctricas y ductos; pueden dañar transformadores (NOAA SWPC, s. f.-a). |
 | **GSE / GSM** | Sistemas de coordenadas centrados en la Tierra con el eje X hacia el Sol. En GSE, Z apunta al polo norte de la eclíptica; en GSM, el plano X-Z contiene el eje magnético de la Tierra. Pasar de uno a otro es una rotación alrededor de X (NASA SSCWeb, s. f.). |
@@ -265,13 +367,17 @@ Detalle, unidades y valores faltantes en
 | **nT (nanotesla)** | Unidad de campo magnético: 10⁻⁹ tesla. |
 | **OMNI** | Base de datos de NASA que junta las mediciones de varias naves en una sola serie del viento solar cerca de la Tierra (King y Papitashvili, 2005). |
 | **pfu** | Unidad de flujo de partículas (protones) usada en la escala S de NOAA. |
+| **Placebo** | Repetir el análisis en fechas sin evento para ver qué resulta solo por azar (§8.4). |
 | **Reconexión magnética** | Proceso en el que líneas de campo de sentidos opuestos se rompen y se vuelven a unir liberando energía; ocurre en el Sol y en la magnetopausa (Dungey, 1961; Zhuang et al., 2022). |
+| **Registro documental** | Una afectación documentada de una entidad en una fecha (§8.5). |
+| **Tormenta de control** | Tormenta igual de intensa (Dst ≤ −200 nT) sin afectación documentada encontrada; en el proyecto, `CTRL-2001-11-24` y `CTRL-2025-01-01` (§8.4). |
 | **Tormenta de radiación solar (SEP)** | Aumento de protones energéticos (≥ 10 MeV) cerca de la Tierra. Es otro fenómeno, medido con la escala S (NOAA SWPC, s. f.-a). |
 | **Tormenta geomagnética** | Perturbación del campo magnético de la Tierra causada por energía del viento solar; se mide con Dst o Kp (§4). |
 | **UT** | Tiempo universal (hora de Greenwich). Todos los datos del proyecto están en UT. |
+| **Ventanas (adquisición, estimación, evento)** | Periodos distintos: datos que se bajaron, periodo para estimar el comportamiento normal y días alrededor del día 0 donde se mide la respuesta (§8.3). |
 | **Viento solar** | Flujo continuo de plasma que sale del Sol: ~400 km/s el lento y 500–800 km/s el rápido (NOAA SWPC, s. f.-d). |
 
-## 9. Créditos de figuras y nota sobre derechos de autor
+## 10. Créditos de figuras y nota sobre derechos de autor
 
 | Figura | Origen | Licencia |
 |---|---|---|
@@ -287,7 +393,11 @@ los archivos a cualquiera, así que preferimos no copiar esas figuras. Muchas, a
 de terceros (por ejemplo, de Campbell, 2003). Las tesis siguen siendo buenas lecturas y
 se pueden citar en el texto.
 
-## 10. Referencias
+## 11. Referencias
+
+Brown, S. J., & Warner, J. B. (1985). Using daily stock returns: The case of event
+studies. *Journal of Financial Economics, 14*(1), 3–31.
+https://doi.org/10.1016/0304-405X(85)90042-X
 
 Campbell, W. H. (2003). *Introduction to geomagnetic fields* (2.ª ed.). Cambridge
 University Press. ISBN 978-0-521-82206-0.
@@ -322,9 +432,15 @@ Loewe, C. A., & Prölss, G. W. (1997). Classification and mean behavior of magne
 storms. *Journal of Geophysical Research, 102*(A7), 14209–14213.
 https://doi.org/10.1029/96JA04020
 
+MacKinlay, A. C. (1997). Event studies in economics and finance. *Journal of Economic
+Literature, 35*(1), 13–39.
+
 Matzka, J., Stolle, C., Yamazaki, Y., Bronkalla, O., & Morschhauser, A. (2021). The
 geomagnetic Kp index and derived indices of geomagnetic activity. *Space Weather, 19*(5),
 e2020SW002641. https://doi.org/10.1029/2020SW002641
+
+NASA Space Physics Data Facility. (s. f.). *OMNIWeb data documentation*.
+https://omniweb.gsfc.nasa.gov/html/ow_data.html
 
 NASA Space Physics Data Facility. (s. f.). *Appendix C: Description of selected
 coordinate systems used in SSC programs*. SSCWeb.

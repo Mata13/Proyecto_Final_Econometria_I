@@ -6,6 +6,15 @@
 > después de la última.
 
 Para entender qué es cada fenómeno, ver [`docs/marco_conceptual.md`](../../docs/marco_conceptual.md).
+
+**Dos aclaraciones** (definiciones en el marco conceptual, §8.3 y §8.4):
+- Los archivos `CTRL-…` son **tormentas de control**: tormentas igual de intensas
+  (Dst ≤ −200 nT) en las que la investigación **no encontró** afectación documentada. Se
+  bajaron igual que los eventos para poder compararlas en la parte física. No son un grupo
+  de control econométrico.
+- La ventana de cada archivo (±3 días) es una **ventana de adquisición**: asegura tener los
+  datos alrededor de las fechas documentadas. No es la ventana de estimación ni la del
+  evento del estudio econométrico, que siguen por decidir.
 Para el plan y las fechas, ver [`docs/plan_datos_eventos.md`](../../docs/plan_datos_eventos.md) (§8).
 
 ## 1. Fuente y adquisición
@@ -16,7 +25,7 @@ Para el plan y las fechas, ver [`docs/plan_datos_eventos.md`](../../docs/plan_da
 | Formulario | <https://omniweb.gsfc.nasa.gov/form/dx1.html> → *Create file*, *Hourly averaged* |
 | Método | Descarga manual, un archivo por evento, con las 25 casillas de §3 |
 | Fecha de descarga | 17 de diciembre de 2026 |
-| Archivos | 28 `.lst` (26 eventos + 2 controles) y `formato_omni.txt` (el `.fmt` que entrega OMNIWeb, igual para todos) |
+| Archivos | 28 `.lst` (26 eventos + 2 tormentas de control) y `formato_omni.txt` (el `.fmt` que entrega OMNIWeb, igual para todos) |
 | Procesamiento | Ninguno: los archivos son los originales de OMNIWeb. Solo se cambiaron los **nombres** (carpeta, controles y `.fmt`) |
 
 ## 2. Características

@@ -278,6 +278,10 @@ Dst y AE no tienen ningún relleno en los 19 archivos.
    actualización de OMNI, así que hay que revisar la página antes de citarlos
    (`codigo/omni.py → version_dst` etiqueta cada hora con los cortes consultados el
    13 dic 2026). Aquí, las tormentas de 2023 a 2026 no tienen Dst final.
+   **El AE tiene otras versiones:** provisional de 1990 a 2020 y *quick look* desde 2021
+   (`ow_data.html`, sección 2, consultado el 18 dic 2026; `codigo/omni.py → version_ae`).
+   Que un dato no sea definitivo no lo vuelve faltante: en 1998–2026 Dst y AE no tienen
+   ninguna hora faltante (cuaderno 03, sección 13).
 2. **BZ está en GSE, no en GSM.** Para estudiar qué tan "abierta" está la puerta de la
    magnetosfera, la física suele usar BZ en GSM (un sistema que sigue la inclinación del
    eje magnético de la Tierra). Las dos coinciden a grandes rasgos, pero no son iguales.
@@ -285,9 +289,11 @@ Dst y AE no tienen ningún relleno en los 19 archivos.
    `Bz, GSM, nT`.
 3. **Halloween 2003 tiene 70–80 horas sin plasma** (T, N, V): OMNI no tiene medición de
    ninguna nave en esas horas. Los máximos de velocidad y densidad de esa tormenta están **subestimados**.
-4. **Todo está en UT.** Para cruzarlo con la bolsa de Nueva York hay que convertir zona
-   horaria (el proyecto define el día 0 como el primer cierre de NY después del inicio de
-   la tormenta).
+4. **Todo está en UT.** Para cruzarlo con una bolsa hay que convertir a su zona horaria y
+   asignar cada hora a una sesión (la hora `HR` es el promedio de `HR:00` a `HR+1:00`).
+   La propuesta inicial era tomar como día 0 el primer cierre de Nueva York después del
+   inicio de la tormenta. Esa regla sigue **en discusión**: ver
+   [`docs/marco_conceptual.md`](../../docs/marco_conceptual.md), §8.2.
 5. **Promedios horarios.** Picos de minutos quedan suavizados dentro de la hora.
 
 ---
