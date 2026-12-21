@@ -1,5 +1,19 @@
 # Línea empresarial y financiera
 
+## Procesamiento financiero implementado (20 de diciembre de 2026)
+
+La [documentación operativa](PROCESAMIENTO_B3.md) describe validación, calendarios UTC, rendimientos y diagnóstico de las nueve empresas y SPY. El [reporte de ejecución](../../resultados/financiero/reporte_validacion_b3.md) registra **47,220 intervalos elegibles**: diez menos que los 47,230 pares previos por el cierre SPY/AMEX pendiente de certificar el 2005-06-01. Las 56 huellas originales coinciden. Se conservan selección, recortes y metodología; no se ejecuta ni modifica la línea física.
+
+```bash
+python3 -m codigo.financiero.procesar_finanzas
+python3 -m codigo.financiero.ejecutar_notebook
+python3 -m unittest discover -s codigo/financiero -p 'test_*.py' -v
+```
+
+Contrato para Claude: [`resultados/financiero/intervalos_elegibles_b3.csv`](../../resultados/financiero/intervalos_elegibles_b3.csv), con exactamente las cuatro columnas acordadas y sin precios/rendimientos. La base financiera, tablas, figuras y notebook ejecutado se guardan en **`datos/bursatiles/procesados_locales/`**, excluida de Git. La [plantilla del notebook](04_diagnostico_financiero_b3.ipynb) se versiona sin salidas. No se descargan series ni se estima B3. Dependencias propias: [requirements-procesamiento.txt](requirements-procesamiento.txt), sin alterar el entorno físico.
+
+**Las referencias a procesamiento pendiente que siguen describen el estado anterior a esta implementación.** La sincronización física, umbrales definitivos, estimación y diagnósticos de residuos siguen pendientes.
+
 **Especificación y próxima etapa:** el [HTML B3](../../docs/especificacion_metodologica_final.html) es la referencia extensa y la [ficha](../../ficha_especificacion.md) su síntesis. La implementación pendiente se organiza en el [itinerario](../../docs/itinerario.md); los comandos siguientes documentan herramientas existentes y no indican que esta intervención documental las haya ejecutado.
 
 ## Selección B3 vigente (20 de diciembre de 2026)
