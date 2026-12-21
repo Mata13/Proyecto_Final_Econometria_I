@@ -1,5 +1,11 @@
 # Bitácora de investigación
 
+**21 de diciembre de 2026 (UTC−6) — Correcciones técnicas de la auditoría del PR**
+
+Sobre `feat/b3-integrated-diagnostics`, HEAD `a9de2fa77fffedaeb6982f785f985bc50ad4ae5e`, se corrigieron dos detalles sin ampliar el alcance: el validador ya no exige HEAD `55bd84be`; conserva por separado la base histórica de la intervención, el commit de generación de productos y el commit utilizado en su validación/reproducción posterior, con compatibilidad para el manifiesto anterior. La normalización UTC rechaza instantes subsegundo antes de formatearlos, incluidas fracciones textuales menores que la resolución del parser y columnas ya parseadas; no crea coincidencias por truncamiento. Las representaciones equivalentes de segundos enteros siguen siendo admisibles.
+
+Se añadieron dos pruebas de regresión, se reejecutó el notebook conjunto y se actualizaron las huellas/manifiestos afectados. Aprobaron 23 pruebas físicas, 38 financieras y 19 de integración (80 en total). Los 51 productos existentes comparados (CSV, figuras y reporte local) conservaron exactamente sus SHA-256 y los 256 archivos protegidos permanecieron íntegros. El [procedimiento conjunto](diagnostico_conjunto_b3.md) documenta los nuevos campos de procedencia y las comprobaciones. No se estimaron modelos ni cambiaron decisiones metodológicas; no hubo commits ni push. Asistencia: Codex.
+
 **21 de diciembre de 2026 (UTC−6) — Sincronización definitiva y diagnóstico conjunto previo a B3**
 
 Se partió de `master` limpio en `55bd84be`. Se leyeron la especificación y los antecedentes financieros/físicos y se reutilizaron directamente el contrato financiero original y la base local. No se reconstruyeron calendarios, duplicó el contrato ni cambiaron dependencias. Se adaptó el cuaderno físico 04 al modo definitivo y a pandas 2.1.1, conservando el módulo de agregación y los provisionales. Las plantillas quedan sin salidas; las ejecuciones se guardan separadas.

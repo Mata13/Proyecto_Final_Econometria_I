@@ -22,7 +22,7 @@
     "datos/omni_tormentas_continuo/2024-2025.lst": "b5b2268f72d38564eaa8e6a6079f309336daf5f323a47d88412ddebe5e642657",
     "datos/omni_tormentas_continuo/2026-enero-agosto.lst": "fcd396e04b55646eaacf147ff24ff3286fd1a2c1ffd006fcc330173128c614d4",
     "datos/omni_tormentas_continuo/datos_continuo.txt": "d6c13f6d8f2e28cb96dbe300e55fe16e6b7b00ed5f6016ad7ecffa4d7e823ac0",
-    "codigo/conjunta_b3.py": "39861972f2ade2bbc5e6f35c93079f4e0461f006afb15463245381dcda3f390d",
+    "codigo/conjunta_b3.py": "348766e35bc69940633fe7e814f6d897c281d8e1f8bb96f81d4e3412b5b4bee6",
     "codigo/fisica_b3.py": "871601dbcef9641bf8c045441651fbdaceeba5ac98c4c6e3ce54a28f2cd4dbdb",
     "codigo/omni.py": "5441255a94e83451bc3bcc210521effbede69320425f38f98672ea2732a7cb91",
     "codigo/05_diagnostico_conjunto_b3.ipynb": "733ba4ab4ac5f57340242b31ff7d5444884a670614f5572eda69e447e02f8f88",

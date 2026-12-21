@@ -6,6 +6,7 @@ Todos sus productos numéricos se escriben en almacenamiento local ignorado.
 import hashlib
 import json
 import platform
+import re
 import subprocess
 from fractions import Fraction
 from importlib.metadata import version
@@ -27,6 +28,8 @@ TIEMPOS = CLAVES[2:]
 PRINCIPAL_PROPUESTA = (100, 1000)
 CONFIGURACIONES = [(d, a) for d in (50, 100, 200) for a in (500, 1000, 1500)]
 REGRESORES = ["r_spy_pct", "z_dst", "z_ae"]
+# Procedencia histórica, no una restricción sobre HEAD en reproducciones futuras.
+COMMIT_BASE_INTERVENCION = "55bd84be89adad7ef83e120bd134fbdbf2a4802a"
 
 
 def sha256(path):
@@ -39,8 +42,17 @@ def exigir(condicion, mensaje):
 
 
 def canonizar(tabla):
+    # Rechazar también fracciones textuales menores que un nanosegundo ANTES
+    # del parser, cuya precisión finita podría convertirlas en segundos enteros.
+    for col in TIEMPOS:
+        if col in tabla:
+            exigir(not any(isinstance(v, str) and
+                    re.search(r"[T ]\d{2}:\d{2}:\d{2}[.,]\d*[1-9]", v)
+                    for v in tabla[col]), f"{col}: precisión subsegundo no admitida; se exigen segundos enteros")
     salida = fb.validar_intervalos(tabla)
     for col in TIEMPOS:
+        exigir(salida[col].eq(salida[col].dt.floor("s")).all(),
+                f"{col}: precisión subsegundo no admitida; se exigen segundos enteros")
         salida[col] = salida[col].dt.strftime("%Y-%m-%dT%H:%M:%SZ")
     exigir(not salida[CLAVES].isna().any().any(), "Clave vacía")
     exigir(not salida.duplicated(CLAVES[:2]).any(), "Empresa–sesión duplicada")
@@ -431,7 +443,8 @@ def ejecutar():
     escribir_reporte_local(tablas,base,comparacion)
     exigir(huellas_antes == {str(p.relative_to(RAIZ)):sha256(p) for p in fuentes},"Fuente cambió durante ejecución")
     entorno={p:version(p) for p in ["numpy","pandas","scipy","matplotlib","nbformat","nbclient","ipykernel","exchange_calendars"]}
-    manifiesto={"esquema":1,"commit_base":subprocess.check_output(["git","rev-parse","HEAD"],cwd=RAIZ,text=True).strip(),
+    manifiesto={"esquema":2,"commit_base_intervencion":COMMIT_BASE_INTERVENCION,
+        "commit_reproduccion":subprocess.check_output(["git","rev-parse","HEAD"],cwd=RAIZ,text=True).strip(),
         "python":platform.python_version(),"versiones":entorno,"fuentes_sha256":huellas_antes,
         "originales_verificados":56,"n_empresa_intervalo":len(base),"n_intervalos_unicos":len(comun),
         "comparacion_provisional":comparacion,"cobertura":base.problema_cobertura.value_counts().to_dict(),

@@ -29,6 +29,17 @@ def capturar():
     guardar("reproducibilidad_antes.json", productos_deterministas())
 
 
+def referencias_commits(manifiesto_conjunto, commit_reproduccion):
+    """Distingue procedencia, generación y validación; acepta manifiestos v1."""
+    return {
+        "commit_base_intervencion": manifiesto_conjunto.get(
+            "commit_base_intervencion", cb.COMMIT_BASE_INTERVENCION),
+        "commit_generacion_productos": manifiesto_conjunto.get(
+            "commit_reproduccion", manifiesto_conjunto.get("commit_base")),
+        "commit_reproduccion": commit_reproduccion,
+    }
+
+
 def comprobar():
     historico = json.loads((cb.LOCAL/"integridad_previa.json").read_text())
     cambios = [p for p,h in historico.items() if cb.sha256(cb.RAIZ/p) != h]
@@ -70,13 +81,13 @@ def comprobar():
         cb.exigir(all(not c.outputs and c.execution_count is None for c in nb.cells if c.cell_type=="code"),
                   "Plantilla con salidas: "+nombre)
     # Los manifiestos también deben describir las fuentes/productos efectivos.
+    manifiesto_conjunto = json.loads((cb.LOCAL/"manifiesto_validacion.json").read_text())
     for path,base in [(cb.FIS/"manifiesto_fisico.json",cb.FIS),
                       (cb.LOCAL/"manifiesto_validacion.json",cb.LOCAL)]:
         m=json.loads(path.read_text())
         for p,h in m["fuentes_sha256"].items(): cb.exigir(cb.sha256(cb.RAIZ/p)==h,"Fuente cambió: "+p)
         for p,h in m["productos_sha256"].items(): cb.exigir(cb.sha256(base/p)==h,"Producto cambió: "+p)
     commit=subprocess.check_output(["git","rev-parse","HEAD"],cwd=cb.RAIZ,text=True).strip()
-    cb.exigir(commit.startswith("55bd84be"),"HEAD difiere de la base autorizada")
     guardar("validacion_final.json",{
         "fecha_revision":"2026-12-21 UTC-06:00","archivos_protegidos_comparados":len(historico),
         "archivos_protegidos_modificados":cambios,"huellas_protegidos":historico,
@@ -85,7 +96,7 @@ def comprobar():
         "cuadernos_ejecutados":registros,"productos_locales_ignorados":len(locales),
         "sha256_manifiesto_conjunto":cb.sha256(cb.LOCAL/"manifiesto_validacion.json"),
         "sha256_manifiesto_fisico":cb.sha256(cb.FIS/"manifiesto_fisico.json"),
-        "commit_sin_cambios":commit,
+        **referencias_commits(manifiesto_conjunto, commit),
         "codigo_validacion_sha256":{str(p.relative_to(cb.RAIZ)):cb.sha256(p) for p in
             [Path(__file__),cb.RAIZ/"codigo/test_conjunta_b3.py",cb.RAIZ/"codigo/ejecutar_diagnosticos_b3.py",
              cb.RAIZ/"requirements-conjunta-b3.txt"]},

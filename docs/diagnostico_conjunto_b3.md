@@ -45,6 +45,12 @@ Se contrasta con el manifiesto financiero y al terminar. La base conserva sus
 **47,220 filas y 7,185 intervalos únicos**, en muestra no balanceada. Se usan
 las cuatro claves: `id_candidato`, `fecha_sesion`, `cierre_anterior_utc`, `cierre_utc`.
 Se normaliza sólo la representación de marcas UTC; sus instantes se conservan.
+El contrato exige segundos enteros: se rechazan explícitamente los instantes
+con fracción de segundo, tanto en texto como en columnas ya parseadas. La
+comprobación textual precede al parser y cubre incluso fracciones menores que
+un nanosegundo; no se redondean ni truncan para obtener coincidencias. Las
+representaciones equivalentes de un segundo entero (`Z`, `+00:00`, fracción
+nula) conservan la misma clave.
 La unión exterior exige correspondencia en ambos sentidos y cardinalidad uno a uno.
 Duplicados, filas perdidas/adicionales o cierres distintos detienen la ejecución.
 
@@ -92,7 +98,7 @@ que dependen de SPY se consultan en el reporte local, sin copiarlas aquí ni a
 tablas físicas. Los manifiestos públicos contienen sólo procedencia/huellas y
 datos físicos. Los resultados provisionales, catálogos y originales se preservan.
 
-## Validación final
+## Validación original y corrección de auditoría
 
 Aprobaron **78 pruebas**: 23 físicas, 38 financieras y 17 de integración.
 Los tres cuadernos se ejecutaron dos veces completos, sin errores y con celdas
@@ -101,6 +107,27 @@ PNG y reporte local); permanecieron íntegros **256 archivos protegidos**, inclu
 originales, catálogos, resultados provisionales y productos financieros anteriores.
 Las plantillas quedan sin salidas. En la ejecución sin interfaz con `Agg`, las
 figuras se entregan como PNG independientes en sus carpetas correspondientes.
+
+**Corrección técnica posterior al commit, 21 dic 2026:** se eliminó la exigencia
+de que HEAD comenzara con `55bd84be`. Ese commit identifica la base histórica
+de la intervención y no condiciona reproducciones tras un commit o *squash and merge*.
+El manifiesto conjunto (esquema 2) distingue `commit_base_intervencion` de
+`commit_reproduccion`. La validación final conserva además
+`commit_generacion_productos`, para distinguir el commit que produjo los
+archivos del usado para validarlos posteriormente. Los manifiestos del esquema 1
+siguen admitidos: su antiguo `commit_base` se interpreta como commit de generación;
+la referencia histórica de la intervención se conserva por separado. Las huellas
+de código y fuentes describen el contenido efectivo, incluidos cambios sin commit.
+
+La corrección se comprobó desde `a9de2fa77fffedaeb6982f785f985bc50ad4ae5e`,
+posterior a la base histórica. Se reejecutó el notebook conjunto, se actualizaron
+los manifiestos afectados y aprobaron **80 pruebas**: 23 físicas, 38 financieras
+y 19 de integración. Las dos pruebas nuevas cubren instantes subsegundo sin
+coincidencias artificiales y referencias Git posteriores/compatibilidad histórica.
+Los **51 productos** existentes (CSV, PNG y reporte local) conservan exactamente
+sus SHA-256; no cambian los resultados numéricos ni las decisiones metodológicas.
+Los originales y antecedentes protegidos siguen íntegros. Los notebooks físico
+y financiero mantienen sus ejecuciones previas; esta corrección no las repitió.
 
 Las pruebas nuevas rechazan uniones sólo por fecha, cierres distintos, duplicados,
 filas ausentes/adicionales, husos inválidos y columnas financieras dentro de la API

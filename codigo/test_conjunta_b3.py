@@ -31,6 +31,30 @@ class UnionAdversarial(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"sin correspondencia"):
             cb.integrar(self.c,self.f,p)
 
+    def test_subsegundos_no_se_truncan_ni_crean_coincidencias(self):
+        for columna in cb.TIEMPOS:
+            for fraccion in (".5", ".000000001", ".000000000001"):
+                for fuente in range(3):
+                    with self.subTest(columna=columna, fraccion=fraccion, fuente=fuente):
+                        tablas = [self.c.copy(), self.f.copy(), self.p.copy()]
+                        t = tablas[fuente]
+                        t.loc[0,columna] = t.loc[0,columna].replace("Z",fraccion+"Z")
+                        with self.assertRaisesRegex(ValueError,"subsegundo"):
+                            cb.integrar(*tablas)
+            # También cubre entradas ya parseadas con resolución nanosegundo.
+            t = self.p.copy()
+            t[columna] = pd.to_datetime(t[columna],utc=True)
+            t.loc[0,columna] += pd.Timedelta(1,unit="ns")
+            with self.subTest(columna=columna, tipo="datetime64"):
+                with self.assertRaisesRegex(ValueError,"subsegundo"):
+                    cb.integrar(self.c,self.f,t)
+        # Representaciones equivalentes de segundos enteros siguen coincidiendo.
+        t = self.p.copy()
+        for columna in cb.TIEMPOS:
+            t[columna] = t[columna].str.replace("Z",".000+00:00",regex=False)
+        pd.testing.assert_frame_equal(cb.integrar(self.c,self.f,t),
+                                      cb.integrar(self.c,self.f,self.p))
+
     def test_fila_fisica_o_financiera_perdida(self):
         for f,p in [(self.f.iloc[:1],self.p),(self.f,self.p.iloc[:1])]:
             with self.assertRaises(ValueError): cb.integrar(self.c,f,p)
@@ -98,6 +122,23 @@ class GeometriaIndependiente(unittest.TestCase):
         with self.assertRaises(ValueError): cb.diagnosticar_diseno(self.w.assign(r_empresa_pct=0))
         w=self.w.copy(); w.loc[0,"r_spy_pct"]=np.nan
         with self.assertRaises(ValueError): cb.diagnosticar_diseno(w)
+
+
+class ProcedenciaReproduccion(unittest.TestCase):
+    def test_head_posterior_y_manifiesto_historico(self):
+        from validar_entrega_b3 import referencias_commits
+        posterior = "a"*40
+        generacion = "b"*40
+        base = cb.COMMIT_BASE_INTERVENCION
+        nuevo = referencias_commits({"commit_base_intervencion":base,
+                                    "commit_reproduccion":generacion},posterior)
+        self.assertEqual(nuevo,{"commit_base_intervencion":base,
+                               "commit_generacion_productos":generacion,
+                               "commit_reproduccion":posterior})
+        viejo = referencias_commits({"commit_base":generacion},posterior)
+        self.assertEqual(viejo["commit_base_intervencion"],base)
+        self.assertEqual(viejo["commit_generacion_productos"],generacion)
+        self.assertEqual(viejo["commit_reproduccion"],posterior)
 
 
 @unittest.skipUnless((cb.LOCAL/"base_econometrica_b3.csv").exists(),"Requiere ejecución local autorizada")
