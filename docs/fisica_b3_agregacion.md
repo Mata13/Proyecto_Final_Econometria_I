@@ -1,8 +1,10 @@
 # Agregación física B3: contrato, convenciones y reproducción
 
 **Etapa:** física B3 (diagnóstico de umbrales). **Fecha:** 20–21 de diciembre de 2026 (UTC−6).
-**Estado:** módulo y pruebas listos. Los diagnósticos se corrieron sobre intervalos
-**PROVISIONALES**; falta correrlos sobre los intervalos definitivos de la línea financiera.
+**Estado actualizado, 21 dic 2026:** módulo validado y diagnóstico definitivo ejecutado
+sobre el contrato financiero original (47,220 filas, 7,185 intervalos únicos).
+Véanse el [reporte definitivo](reporte_fisico_b3_definitivo.md) y el
+[procedimiento conjunto](diagnostico_conjunto_b3.md). Los provisionales se conservan como antecedentes.
 Nada de este documento fija umbrales definitivos.
 
 ## 1. Archivos de esta etapa
@@ -15,7 +17,7 @@ Nada de este documento fija umbrales definitivos.
 | `codigo/04_diagnostico_fisico_b3.ipynb` | Diagnóstico de umbrales y regímenes; separado de los cuadernos 01–03. |
 | `requirements-fisica-b3.txt` | `exchange_calendars==4.13.1` y sus dependencias (sólo para el calendario provisional). |
 | `resultados/fisica_b3/provisional/` | Intervalos provisionales, tablas `tabla_b3p_*` y figuras `fig_b3p_*`. |
-| `resultados/fisica_b3/definitivo/` | Todavía no existe. Ahí escribirá el cuaderno con `FUENTE = "definitivo"` (tablas `tabla_b3d_*`). |
+| `resultados/fisica_b3/definitivo/` | Productos definitivos ejecutados con `FUENTE = "definitivo"` (tablas `tabla_b3d_*`), agregado y manifiesto físico. |
 | `docs/reporte_fisico_b3_provisional.md` | Reporte breve de resultados provisionales, limitaciones y propuestas. |
 
 ## 2. Contrato de entrada
@@ -113,10 +115,14 @@ Después, abrir `codigo/04_diagnostico_fisico_b3.ipynb` y ejecutar *Restart & Ru
 aleatoriedad en el cuaderno; las pruebas usan la semilla declarada `SEMILLA_PRUEBAS = 20261220`
 para generar intervalos sintéticos.
 
-**Con los intervalos definitivos:** guardar la tabla de la línea financiera con el contrato de
-§2 en `resultados/fisica_b3/definitivo/` (nombre: [por llenar]; ajustar
-`ARCHIVO_INTERVALOS["definitivo"]` en la primera celda de código), cambiar `FUENTE = "definitivo"`
-y correr *Restart & Run All*. Los productos provisionales no se sobrescriben.
+**Modo definitivo vigente:** `FUENTE = "definitivo"` es el predeterminado. Se lee
+directamente `resultados/financiero/intervalos_elegibles_b3.csv`, sin copiarlo ni
+regenerar el calendario. Ejecutar `python3 codigo/ejecutar_diagnosticos_b3.py fisico`.
+Se verifica el SHA-256 contra el manifiesto financiero y al terminar. Se conserva
+el contrato exacto de cuatro columnas. Los cinco huecos tras las exclusiones
+de junio de 2005 se documentan y cortan bloques. No se sobrescriben provisionales.
+El comando de instalación anterior corresponde al entorno provisional histórico;
+la reproducción definitiva reutiliza el entorno financiero instalado sin cambios.
 
 ## 6. Verificación independiente
 
@@ -137,3 +143,5 @@ y correr *Restart & Run All*. Los productos provisionales no se sobrescriben.
 
 Módulo, pruebas, calendario provisional, cuaderno y este documento los escribió Claude
 (Anthropic) a petición del equipo. Las cifras salen del código.
+
+**Actualización de ejecución:** las dos implementaciones coinciden en los 7,185 intervalos definitivos y el contraste con las 26 ventanas conserva todos los extremos y horas Dst. La plantilla usa una selección explícita de columnas en `groupby.apply` compatible con pandas 2.1.1; la plantilla queda sin salidas y la ejecución física se guarda aparte. Adaptación y validación conjunta asistidas por Codex.

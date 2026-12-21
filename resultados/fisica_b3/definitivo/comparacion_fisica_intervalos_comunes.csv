@@ -1,0 +1,11 @@
+variable,intervalos_comunes,diferencias
+duracion_h,7185,0
+horas_completas_esperadas,7185,0
+horas_validas_dst,7185,0
+horas_validas_ae,7185,0
+x_dst_nt,7185,0
+x_ae_nt,7185,0
+dst_min_inicio_hora_utc,7185,0
+ae_max_inicio_hora_utc,7185,0
+version_dst_en_extremo,7185,0
+version_ae_en_extremo,7185,0

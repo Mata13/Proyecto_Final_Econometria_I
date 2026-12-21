@@ -8,9 +8,27 @@ Partimos de la idea de que las afectaciones tecnológicas, los costos operativos
 
 **Acuerdo vigente, 20 de diciembre de 2026:** modelo B3 continuo por regímenes, una regresión por empresa, con beta y sensibilidades constantes, mínimo Dst y máximo AE por intervalo de cierre a cierre UTC, rendimientos logarítmicos porcentuales de cierres ajustados y SPY ajustado como único benchmark. Activación independiente por funciones bisagra aditivas, estimación MCO, sin interacciones Dst–AE, términos explícitos de agravamiento/recuperación, rezagos ni controles macroeconómicos adicionales. Se utiliza toda la serie elegible por empresa, sin panel balanceado. Los umbrales definitivos siguen pendientes del diagnóstico sincronizado: principales propuestos Dst −100 nT y AE 1,000 nT; sensibilidad Dst −50/−200 y AE 500/1,500, un umbral a la vez, sin seleccionar por significancia. Se seleccionaron **nueve de los 28 candidatos**: PEG, IRDM, GSAT, DE, HAL, SLB, RTX, EXC y TRMB. La [decisión documentada](docs/seleccion_universo_b3.md) y el [resumen reproducible](resultados/seleccion_b3_resumen.md) detallan tramos, cobertura y exclusiones. Este acuerdo actualiza las alternativas metodológicas de los documentos anteriores; sus ventanas y umbrales físicos no definen la muestra B3.
 
-La [tabla central existente](docs/investigacion_empresas_candidatas/empresas_candidatas.csv) conserva sus 18 campos documentales y añade la selección. El [cruce empresa–episodio–mecanismo](resultados/tabla_19_empresa_episodio_b3.csv) distingue registros propios, exposición potencial y proxies. Se verificaron los 56 originales locales sin modificarlos ni publicar precios. Siguen pendientes la base sincronizada, el diagnóstico físico por intervalo y los rendimientos/modelos; los episodios documentales no delimitan la serie continua.
+La [tabla central existente](docs/investigacion_empresas_candidatas/empresas_candidatas.csv) conserva sus 18 campos documentales y añade la selección. El [cruce empresa–episodio–mecanismo](resultados/tabla_19_empresa_episodio_b3.csv) distingue registros propios, exposición potencial y proxies. Se verificaron los 56 originales locales sin modificarlos ni publicar precios. La base sincronizada y los diagnósticos previos a estimación están completados, según el [procedimiento conjunto](docs/diagnostico_conjunto_b3.md). Los umbrales, la inferencia y los modelos siguen pendientes; los episodios documentales no delimitan la serie continua.
 
-La [tabla 16](resultados/tabla_16_serie_continua_dst_ae.csv) acredita 250,560 horas por índice, sin horas faltantes, duplicados ni códigos de faltante. Dst es provisional y AE *quick look* desde 2021: completitud no equivale a calidad homogénea. Los **47,230 pares potenciales** se cuentan por fechas civiles, sin certificar sincronización ni independencia. El cruce identifica 19 episodios únicos cubiertos, con extremos de ventanas documentales; el [HTML](docs/especificacion_metodologica_final.html#cobertura-19) detalla la comprobación, sin presentarla como validación de umbrales o capacidad predictiva. Se requieren calendarios, cierres efectivos UTC, horario de verano y sesiones abreviadas. RTX/EXC tienen tramos cortos y posible soporte limitado; SPY no controla todos los factores y puede absorber respuesta geomagnética común. La interpretación será de asociaciones condicionadas a SPY, sin atribución causal demostrada.
+La [tabla 16](resultados/tabla_16_serie_continua_dst_ae.csv) acredita 250,560 horas por índice, sin horas faltantes, duplicados ni códigos de faltante. Dst es provisional y AE *quick look* desde 2021: completitud no equivale a calidad homogénea. Los **47,230 pares potenciales** históricos dan **47,220 intervalos sincronizados** tras las diez exclusiones financieras documentadas de junio de 2005; son 7,185 intervalos temporales únicos, sin implicar independencia. El cruce identifica 19 episodios únicos cubiertos, con extremos de ventanas documentales; el [HTML](docs/especificacion_metodologica_final.html#cobertura-19) detalla la comprobación, sin presentarla como validación de umbrales o capacidad predictiva. Los cierres UTC, horario de verano, abreviadas y cobertura horaria completa se revalidaron sobre el contrato financiero vigente. RTX/EXC tienen tramos cortos y posible soporte limitado; SPY no controla todos los factores y puede absorber respuesta geomagnética común. La interpretación será de asociaciones condicionadas a SPY, sin atribución causal demostrada.
+
+
+## Sincronización definitiva y diagnóstico conjunto · 21 dic 2026
+
+Se reutilizaron el contrato y la base financiera local de `master` `55bd84be`, sin
+descargas ni cambios de dependencias. La agregación física definitiva conserva
+47,220 filas y cobertura completa Dst/AE; coincide por dos implementaciones.
+Los provisionales y originales permanecen íntegros. No se estimó ningún modelo.
+
+- [Reporte físico definitivo](docs/reporte_fisico_b3_definitivo.md): regímenes, bloques, concentración, duración, episodios y diferencias del provisional.
+- [Procedimiento, productos y límites](docs/diagnostico_conjunto_b3.md): reproducción y decisiones pendientes.
+- [Notebook conjunto sin salidas](codigo/05_diagnostico_conjunto_b3.ipynb): integración y geometría del diseño con SPY.
+- Base conjunta, reporte consolidado numérico, figuras y cuadernos financieros ejecutados: `datos/bursatiles/procesados_locales/conjunta_b3/`, excluida de Git.
+
+D100/A1000 sigue siendo propuesta. Las nueve combinaciones diagnostican soporte;
+las sensibilidades econométricas posteriores modifican un umbral a la vez.
+Rango, estabilidad numérica, soporte e inferencia se distinguen explícitamente.
+HAC, tratamiento de huecos y multiplicidad requieren revisión conjunta.
 
 ## Organización del repositorio
 
@@ -94,7 +112,7 @@ Las tablas y figuras generadas durante estos análisis se encuentran en [`result
 
 La línea financiera se encuentra en [`codigo/financiero/`](codigo/financiero/README.md): incluye el script importable [`verificar_disponibilidad.py`](codigo/financiero/verificar_disponibilidad.py), la correspondencia explícita de instrumentos y sus instrucciones de ejecución. El script independiente [`descargar_datos.py`](codigo/financiero/descargar_datos.py) permite seleccionar bloques, conservar originales locales, reutilizar adquisiciones compatibles y verificar archivos mediante SHA-256. El [registro de descargas](datos/bursatiles/registro_descargas.csv) distingue adquisiciones, reutilizaciones, errores y casos no adquiridos. Las [condiciones y resultados actuales](datos/bursatiles/README.md#preparación-y-ejecución-de-la-adquisición-17-de-diciembre-de-2026) documentan el respaldo de permiso confirmado, los resultados y las validaciones pendientes. Los notebooks y el módulo físico conservan sus ubicaciones.
 
-La [lista de verificación](lista_de_verificacion.md) distingue evidencia física registrada, comprobaciones documentales actuales y pruebas de sincronización/estimación aún pendientes.
+La [lista de verificación](lista_de_verificacion.md) distingue evidencia física registrada, comprobaciones documentales actuales y pruebas de sincronización realizadas y comprobaciones de estimación aún pendientes.
 
 ## Desarrollo del proyecto
 
@@ -102,7 +120,7 @@ La investigación se desarrolla mediante dos líneas de trabajo complementarias:
 
 Ambas líneas se integrarán para evaluar qué fenómenos, empresas y periodos históricos podemos estudiar conjuntamente.
 
-La selección empresarial y los acuerdos B3 vigentes se documentan en [seleccion_universo_b3.md](docs/seleccion_universo_b3.md). La etapa siguiente construirá intervalos sincronizados y diagnosticará el soporte de los regímenes, conservando el equilibrio entre fundamento físico y económico y viabilidad.
+La selección empresarial y los acuerdos B3 vigentes se documentan en [seleccion_universo_b3.md](docs/seleccion_universo_b3.md). La sincronización y el diagnóstico de soporte ya están ejecutados; el siguiente paso es revisar conjuntamente umbrales e inferencia antes de autorizar la estimación.
 
 Los avances y las actividades correspondientes a cada etapa se mantendrán actualizados en la bitácora y el itinerario de investigación.
 
