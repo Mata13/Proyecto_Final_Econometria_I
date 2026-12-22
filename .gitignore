@@ -74,3 +74,7 @@ credentials*.json
 
 # Precios, rendimientos, estadísticos y cuadernos ejecutados: permiso de compartir pendiente
 /datos/bursatiles/procesados_locales/
+
+# Entrega preparada localmente: incluye derivados financieros y auditoría completa.
+# Incorporar sólo en el repositorio privado autorizado, tras comprobar visibilidad.
+/resultados/entrega_final_local/

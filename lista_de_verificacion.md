@@ -86,3 +86,19 @@ Esta revisión reutiliza los cuadernos y productos físicos/conjuntos/financiero
 La revisión final humana, bibliográfica y del permiso permanece pendiente. Las
 marcas anteriores acreditan comprobaciones técnicas, sin demostrar exogeneidad,
 causalidad ni suficiencia de episodios físicos independientes.
+
+
+## Preparación de evidencia para entrega · 21 dic 2026
+
+- [x] Base y rama verificadas contra GitHub; origen público y colecciones financieras completas ignoradas.
+- [x] [Índice técnico](docs/evidencia_reporte_final.md), inventario local, tablas/figuras principales y complementarios con procedencia generados por código.
+- [x] Copia nueva sin procesados financieros locales iniciales: reconstrucción definitiva y 102 pruebas; 96/97 productos idénticos por SHA, diferencia documental explicada.
+- [x] Verificación alternativa HAC sobre muestras reales, reconstrucción desde originales, Holm y calendario; máximos/tolerancias en el informe local de auditoría.
+- [x] Una fuente documental histórica discrepante explicada y recuperada desde Git; manifiestos anteriores preservados.
+- [x] Requisitos exactos B3 separados de los entornos históricos y candidato local de entrega preparados.
+- [ ] Historial íntegro sin derivados previos: reproducir provisionales con su versión certificada. Se reutilizaron referencias provisionales versionadas para comparación; no se marca esta exigencia como cumplida.
+- [ ] Instalación/ejecución en máquina limpia; la prueba actual comparte máquina y paquetes instalados.
+- [ ] Incorporación privada autorizada, coordinación de acceso/recepción, reporte académico y README final.
+- [ ] Confirmaciones personales de IA, contribuciones y bibliografía por cada integrante; permanecen pendientes.
+
+Los logs, notebooks ejecutados, huellas y límites están en `resultados/entrega_final_local/`. No se realizaron commits ni push.
