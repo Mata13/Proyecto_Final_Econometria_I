@@ -1,5 +1,7 @@
 # Productos preparados para la entrega
 
+> **Cierre académico:** [fe de erratas](../docs/fe_erratas_CTRL-2001-11-24.md), [mapa y figuras](../docs/preparacion_reporte_final.md) y [validación técnica](../docs/cierre_academico.md). El catálogo y los productos originales se conservan; las nuevas figuras están en `resultados/reporte_final/figuras/`. La colección financiera sigue ignorada y local.
+
 El índice técnico está en [docs/evidencia_reporte_final.md](../docs/evidencia_reporte_final.md)
 y las instrucciones en [docs/reproducibilidad_entrega_final.md](../docs/reproducibilidad_entrega_final.md).
 

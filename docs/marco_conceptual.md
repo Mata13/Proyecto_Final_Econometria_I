@@ -1,5 +1,7 @@
 # Marco conceptual: del Sol a la Tierra (y a la bolsa)
 
+> **Fe de erratas de cierre:** [CTRL-2001-11-24](fe_erratas_CTRL-2001-11-24.md) cuenta con evidencia CMP/S02 de 89.9 A y disparo de filtros en Chester. El prefijo y las categorías de los productos antiguos se conservan como historia; no deben citarse como ausencia de afectación. La muestra y estimación B3 no cambian.
+
 > Esto es una introducción corta, sin suponer la familiaridad de conceptos en 
 > física espacial y los fenómenos que estudia el proyecto. Explica qué son las
 > fulguraciones, las eyecciones de masa coronal y las tormentas geomagnéticas, qué mide el
@@ -307,14 +309,15 @@ propio cierre.
 
 | Término | Qué es | Ejemplo en el proyecto |
 |---|---|---|
-| **Tormenta de control** (`CTRL-…`) | Una tormenta **igual de fuerte** (Dst ≤ −200 nT) en la que la investigación **no encontró** afectación documentada. Sirve para comparar en la parte física: si una tormenta igual de intensa no causó nada documentado, la intensidad sola no explica la afectación | `CTRL-2001-11-24` (Dst −221 nT) y `CTRL-2025-01-01` (Dst −212 nT) |
+| **Tormenta de control** (`CTRL-…`), etiqueta histórica | Clasificación exploratoria inicial por Dst ≤ −200 nT y ausencia de afectación encontrada entonces. No acredita ausencia de daño. Para `CTRL-2001-11-24` hay afectación operativa CMP/S02; ver [fe de erratas](fe_erratas_CTRL-2001-11-24.md). | Se conserva el ID `CTRL-2001-11-24` (Dst −221 nT) por trazabilidad; `CTRL-2025-01-01` (Dst −212 nT) conserva su clasificación histórica. |
 | **Empresa o grupo de comparación** | Empresas menos expuestas que sirven de contraste en la parte financiera | Por definir. Una empresa menos expuesta no es necesariamente un control «no tratado» |
 | **Variable de control** | Un regresor que se agrega para quitar otra causa del rendimiento | El rendimiento del mercado en el modelo de mercado |
 | **Placebo** | Repetir el análisis en fechas **sin** evento, para ver qué sale solo por azar | Fechas elegidas al azar sin tormenta |
 
 Una tormenta de control **no** es una observación «sin tratamiento»: la tormenta sí ocurrió.
-Lo único que falta es documentación de una afectación, y la ausencia de documentación no
-prueba ausencia de exposición.
+La ausencia de documentación no prueba ausencia de exposición. En el caso de
+`CTRL-2001-11-24`, además, la afectación sí está documentada en S02; la
+clasificación inicial queda rectificada para interpretación, sin reescribir el catálogo.
 
 ### 8.5 Registro, episodio y evento por regla
 
@@ -360,7 +363,7 @@ no hay que contar cada empresa afectada por una tormenta como un evento distinto
 | **Placebo** | Repetir el análisis en fechas sin evento para ver qué resulta solo por azar (§8.4). |
 | **Reconexión magnética** | Proceso en el que líneas de campo de sentidos opuestos se rompen y se vuelven a unir liberando energía; ocurre en el Sol y en la magnetopausa (Dungey, 1961; Zhuang et al., 2022). |
 | **Registro documental** | Una afectación documentada de una entidad en una fecha (§8.5). |
-| **Tormenta de control** | Tormenta igual de intensa (Dst ≤ −200 nT) sin afectación documentada encontrada; en el proyecto, `CTRL-2001-11-24` y `CTRL-2025-01-01` (§8.4). |
+| **Tormenta de control** | Etiqueta histórica de la exploración (§8.4). `CTRL-2001-11-24` tiene afectación operativa documentada por CMP/S02; véase la [fe de erratas](fe_erratas_CTRL-2001-11-24.md). El prefijo conservado no significa ausencia de afectación. |
 | **Tormenta de radiación solar (SEP)** | Aumento de protones energéticos (≥ 10 MeV) cerca de la Tierra. Es otro fenómeno, medido con la escala S (NOAA SWPC, s. f.-a). |
 | **Tormenta geomagnética** | Perturbación del campo magnético de la Tierra causada por energía del viento solar; se mide con Dst o Kp (§4). |
 | **UT** | Tiempo universal (hora de Greenwich). Todos los datos del proyecto están en UT. |

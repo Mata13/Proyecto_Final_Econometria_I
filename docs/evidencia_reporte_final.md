@@ -1,5 +1,7 @@
 # Índice técnico para el reporte final B3
 
+> **Actualización de cierre académico:** [fe de erratas de CTRL-2001-11-24](fe_erratas_CTRL-2001-11-24.md), [figuras editoriales y mapa de rutas](preparacion_reporte_final.md) y [revisión técnica del candidato](cierre_academico.md). La clasificación de control para ese episodio es histórica y no acredita ausencia de afectación. Las rutas L siguientes conservan su procedencia local; el mapa nuevo define sus destinos privados. No se modifica B3.
+
 Preparación del 21 de diciembre de 2026, UTC−6, sobre `feat/final-delivery`.
 Base: `9afa08bf5613fff223ff6b7fddd7492b49dbf630`, coincidente con `master`
 local y remoto después de integrar la estimación. No se modifica la especificación,

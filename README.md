@@ -1,5 +1,7 @@
 # Proyecto final de Econometría I
 
+> **Rectificación documental de cierre:** [CTRL-2001-11-24](docs/fe_erratas_CTRL-2001-11-24.md) tiene afectación operativa documentada en S02; su etiqueta histórica de control no acredita ausencia de afectación. B3 permanece congelado. [Preparación editorial y rutas](docs/preparacion_reporte_final.md).
+
 ## Clima espacial y mercados financieros
 
 El proyecto busca investigar si las perturbaciones asociadas al clima espacial pueden tener consecuencias financieras sobre empresas cuyas operaciones, infraestructura o tecnologías sean susceptibles a estos fenómenos.

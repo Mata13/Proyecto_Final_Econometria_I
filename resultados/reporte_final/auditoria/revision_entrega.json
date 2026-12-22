@@ -1,0 +1,65 @@
+{
+  "archivos_escaneados": 1460,
+  "credenciales_alta_confianza": [],
+  "alcance_secretos": "Archivos actuales y candidato; patrones de alta confianza, sin garantía exhaustiva ni auditoría de todo el historial Git; no se escanean cachés de proveedor excluidas de la entrega.",
+  "caches_en_candidato_historico": [
+    "datos/bursatiles/descargas_locales/.cache_yfinance/cookies.db",
+    "datos/bursatiles/descargas_locales/.cache_yfinance/tkr-tz.db"
+  ],
+  "caches_en_lista_transferible": [],
+  "archivos_transferibles_privados": 716,
+  "financieros_ignorados_seguidos": [],
+  "cache_local_proveedor": "datos/bursatiles/.cache y datos/bursatiles/descargas_locales/.cache_yfinance; ignoradas. La segunda se copió históricamente al candidato: excluida ahora del plan de transferencia sin borrar el antecedente.",
+  "paquete_archivos_verificados": 718,
+  "discrepancias_paquete": [],
+  "enlaces_fisicos_con_origen": [],
+  "enlaces_relativos_rotos": [],
+  "mapa_rutas_filas": 632,
+  "insumos_clasificados": 200,
+  "imagenes": [
+    {
+      "ruta": "resultados/reporte_final/figuras/DAG_mecanismo_causal.svg",
+      "dimension": "0 0 350 292",
+      "sha256": "6a633eb4ffbbdbc43a2b73466a69e448a26a88495d7991039df5cba85878d414"
+    },
+    {
+      "ruta": "resultados/reporte_final/figuras/EV-2022-02.png",
+      "dimension": [
+        1650,
+        870
+      ],
+      "sha256": "a0755f0b79d38e5d156ca09b1af48c70559f35d6c362a4671dd286fe68b40698"
+    },
+    {
+      "ruta": "resultados/reporte_final/figuras/fig_b3d_05_dispersion_regimenes_principal.png",
+      "dimension": [
+        972,
+        749
+      ],
+      "sha256": "8daa93bec99e2dac90e5f8f26aa562adecd36f450b580628ff656ae3ef27585d"
+    },
+    {
+      "ruta": "resultados/reporte_final/figuras/fig_mc_01_tormenta_mayo_2024.png",
+      "dimension": [
+        1500,
+        1200
+      ],
+      "sha256": "537637201da2012ec50fce11a1977dbb7e34067dec990cded4254c275a0b5bb8"
+    },
+    {
+      "ruta": "docs/assets/figures/fases_tormenta_dst_pennati2026.jpg",
+      "dimension": [
+        1539,
+        991
+      ],
+      "sha256": "cfb8d9b9e687aeaab8ffcd80acf0d97f66a875a17feb91a441e2645989dbf2a8"
+    },
+    {
+      "ruta": "docs/assets/figures/DAG_mecanismo_causal.svg",
+      "dimension": "0 0 350 292",
+      "sha256": "f498200d4fed0ce47df9fa2f9a55e2a5b8aec34b87f1187f1522ab5c51aa489e"
+    }
+  ],
+  "render_github_remoto_probado": false,
+  "reporte_academico_creado": false
+}
