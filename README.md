@@ -6,14 +6,60 @@ El proyecto busca investigar si las perturbaciones asociadas al clima espacial p
 
 Partimos de la idea de que las afectaciones tecnológicas, los costos operativos y los cambios en la percepción del riesgo pueden modificar las expectativas de los participantes del mercado y, por tanto, reflejarse en los precios de los activos financieros.
 
-**Acuerdo vigente, 20 de diciembre de 2026:** modelo B3 continuo por regímenes, una regresión por empresa, con beta y sensibilidades constantes, mínimo Dst y máximo AE por intervalo de cierre a cierre UTC, rendimientos logarítmicos porcentuales de cierres ajustados y SPY ajustado como único benchmark. Activación independiente por funciones bisagra aditivas, estimación MCO, sin interacciones Dst–AE, términos explícitos de agravamiento/recuperación, rezagos ni controles macroeconómicos adicionales. Se utiliza toda la serie elegible por empresa, sin panel balanceado. Los umbrales definitivos siguen pendientes del diagnóstico sincronizado: principales propuestos Dst −100 nT y AE 1,000 nT; sensibilidad Dst −50/−200 y AE 500/1,500, un umbral a la vez, sin seleccionar por significancia. Se seleccionaron **nueve de los 28 candidatos**: PEG, IRDM, GSAT, DE, HAL, SLB, RTX, EXC y TRMB. La [decisión documentada](docs/seleccion_universo_b3.md) y el [resumen reproducible](resultados/seleccion_b3_resumen.md) detallan tramos, cobertura y exclusiones. Este acuerdo actualiza las alternativas metodológicas de los documentos anteriores; sus ventanas y umbrales físicos no definen la muestra B3.
+**Acuerdo vigente, cierre del 21 de diciembre de 2026:** modelo B3 continuo por regímenes, una regresión por empresa, con beta y sensibilidades constantes, mínimo Dst y máximo AE por intervalo de cierre a cierre UTC, rendimientos logarítmicos porcentuales de cierres ajustados y SPY ajustado como único benchmark. Activación independiente por funciones bisagra aditivas, estimación MCO, sin interacciones Dst–AE, términos explícitos de agravamiento/recuperación, rezagos ni controles macroeconómicos adicionales. Se utiliza toda la serie elegible por empresa, sin panel balanceado. Los umbrales definitivos son c_D=100 y c_A=1000 en intensidad positiva; cuatro sensibilidades de un umbral a la vez, sin seleccionar por significancia. MCO con HAC Bartlett de cinco sesiones originales, corrección n/(n-p), inferencia asintótica y dos familias Holm predefinidas. Se seleccionaron **nueve de los 28 candidatos**: PEG, IRDM, GSAT, DE, HAL, SLB, RTX, EXC y TRMB. La [decisión documentada](docs/seleccion_universo_b3.md) y el [resumen reproducible](resultados/seleccion_b3_resumen.md) detallan tramos, cobertura y exclusiones. Este acuerdo actualiza las alternativas metodológicas de los documentos anteriores; sus ventanas y umbrales físicos no definen la muestra B3.
 
-La [tabla central existente](docs/investigacion_empresas_candidatas/empresas_candidatas.csv) conserva sus 18 campos documentales y añade la selección. El [cruce empresa–episodio–mecanismo](resultados/tabla_19_empresa_episodio_b3.csv) distingue registros propios, exposición potencial y proxies. Se verificaron los 56 originales locales sin modificarlos ni publicar precios. La base sincronizada y los diagnósticos previos a estimación están completados, según el [procedimiento conjunto](docs/diagnostico_conjunto_b3.md). Los umbrales, la inferencia y los modelos siguen pendientes; los episodios documentales no delimitan la serie continua.
+La [tabla central existente](docs/investigacion_empresas_candidatas/empresas_candidatas.csv) conserva sus 18 campos documentales y añade la selección. El [cruce empresa–episodio–mecanismo](resultados/tabla_19_empresa_episodio_b3.csv) distingue registros propios, exposición potencial y proxies. Se verificaron los 56 originales locales sin modificarlos ni publicar precios. La base sincronizada y los diagnósticos previos a estimación están completados, según el [procedimiento conjunto](docs/diagnostico_conjunto_b3.md). La etapa de estimación e inferencia se describe en el [procedimiento B3](docs/estimacion_b3.md); los episodios documentales no delimitan la serie continua.
 
 La [tabla 16](resultados/tabla_16_serie_continua_dst_ae.csv) acredita 250,560 horas por índice, sin horas faltantes, duplicados ni códigos de faltante. Dst es provisional y AE *quick look* desde 2021: completitud no equivale a calidad homogénea. Los **47,230 pares potenciales** históricos dan **47,220 intervalos sincronizados** tras las diez exclusiones financieras documentadas de junio de 2005; son 7,185 intervalos temporales únicos, sin implicar independencia. El cruce identifica 19 episodios únicos cubiertos, con extremos de ventanas documentales; el [HTML](docs/especificacion_metodologica_final.html#cobertura-19) detalla la comprobación, sin presentarla como validación de umbrales o capacidad predictiva. Los cierres UTC, horario de verano, abreviadas y cobertura horaria completa se revalidaron sobre el contrato financiero vigente. RTX/EXC tienen tramos cortos y posible soporte limitado; SPY no controla todos los factores y puede absorber respuesta geomagnética común. La interpretación será de asociaciones condicionadas a SPY, sin atribución causal demostrada.
 
 
-## Sincronización definitiva y diagnóstico conjunto · 21 dic 2026
+## Estimación B3 · 21 dic 2026
+
+Se reutiliza la base sincronizada: nueve firmas, 47,220 filas, sin balancear.
+Se estiman 72 especificaciones (M0/MD/MA/MDA y cuatro sensibilidades MDA por
+empresa). Principal D100/A1000 con HAC5; sensibilidades HAC10/20 y HC1.
+Se ponderan pares según posiciones originales de sesiones, sin comprimir huecos.
+Holm al 5%: 18 contrastes físicos principales y nueve Wald en familia secundaria.
+Los IC 95% son marginales. Las inferencias son asintóticas.
+
+- [Decisiones, fórmulas, motivación y limitaciones](docs/estimacion_b3.md).
+- [Plantilla reproducible sin salidas](codigo/06_estimacion_b3.ipynb).
+- Módulos: `codigo/estimacion_b3.py`, `codigo/diagnosticos_estimacion_b3.py`,
+  `codigo/ejecutar_estimacion_b3.py` y `codigo/validar_estimacion_b3.py`.
+- Productos de auditoría, resultados y reporte: **`datos/bursatiles/procesados_locales/estimacion_b3/`**,
+  íntegramente excluida de Git. Incluye `reporte_estimacion_b3.md`,
+  `coeficientes_principales.csv`, `contrastes_fisicos_holm.csv`,
+  `wald_conjunto_holm.csv`, `comparacion_modelos.csv`, sensibilidades,
+  residuos/influencia, `exclusiones_bloques.csv`, trece figuras,
+  `06_estimacion_b3_ejecutado.ipynb`, `manifiesto_estimacion.json`,
+  `cierre_previo.json`, pruebas y `validacion_final.json`.
+
+Reproducción con originales y cierre/selección locales ya disponibles, sin red
+ni reconstruir finanzas/física (entorno instalado en
+`requirements-estimacion-b3.txt`; no se instala durante la corrida):
+
+```bash
+OPENBLAS_NUM_THREADS=1 MPLBACKEND=Agg MPLCONFIGDIR=/tmp/mpl-b3 python3 codigo/validar_estimacion_b3.py notebook
+OPENBLAS_NUM_THREADS=1 python3 codigo/validar_estimacion_b3.py pruebas
+OPENBLAS_NUM_THREADS=1 MPLBACKEND=Agg MPLCONFIGDIR=/tmp/mpl-b3 python3 codigo/validar_estimacion_b3.py reproducir
+python3 codigo/validar_estimacion_b3.py validar
+```
+
+Jupyter requiere sockets locales. En otra copia con insumos sincronizados auditados,
+`python3 codigo/validar_estimacion_b3.py preparar` crea el cierre y la selección
+antes de estimar; el comando de notebook también lo hace si faltan. Un cierre
+existente se verifica y nunca se reemplaza. El cierre y los 54 bloques preseleccionados
+se guardaron antes de estimar y se preservan; no se vuelven a seleccionar por
+resultados. La segunda corrida usa salida separada. QR/SVD, ortogonalidad,
+HAC estándar contiguo y dos referencias sintéticas con huecos verifican los
+cálculos; se comprueba simetría/PSD e integridad de los 350 archivos previos.
+Las cifras financieras permanecen en el reporte local. Ausencia de significancia
+no demuestra ausencia de efecto; significancia no prueba causalidad. RTX/EXC
+requieren especial reserva por concentración y pocos bloques físicos. HAC no
+resuelve endogeneidad, omisiones, quiebres ni dependencia transversal de todos
+los estimadores. No se hicieron descargas, commits ni push.
+
+## Antecedente: sincronización definitiva y diagnóstico conjunto · 21 dic 2026
 
 Se reutilizaron el contrato y la base financiera local de `master` `55bd84be`, sin
 descargas ni cambios de dependencias. La agregación física definitiva conserva
@@ -25,7 +71,7 @@ Los provisionales y originales permanecen íntegros. No se estimó ningún model
 - [Notebook conjunto sin salidas](codigo/05_diagnostico_conjunto_b3.ipynb): integración y geometría del diseño con SPY.
 - Base conjunta, reporte consolidado numérico, figuras y cuadernos financieros ejecutados: `datos/bursatiles/procesados_locales/conjunta_b3/`, excluida de Git.
 
-D100/A1000 sigue siendo propuesta. Las nueve combinaciones diagnostican soporte;
+En aquel diagnóstico D100/A1000 seguía siendo propuesta; el cierre de estimación posterior la confirma. Las nueve combinaciones diagnostican soporte;
 las sensibilidades econométricas posteriores modifican un umbral a la vez.
 Rango, estabilidad numérica, soporte e inferencia se distinguen explícitamente.
 HAC, tratamiento de huecos y multiplicidad requieren revisión conjunta.
@@ -112,7 +158,7 @@ Las tablas y figuras generadas durante estos análisis se encuentran en [`result
 
 La línea financiera se encuentra en [`codigo/financiero/`](codigo/financiero/README.md): incluye el script importable [`verificar_disponibilidad.py`](codigo/financiero/verificar_disponibilidad.py), la correspondencia explícita de instrumentos y sus instrucciones de ejecución. El script independiente [`descargar_datos.py`](codigo/financiero/descargar_datos.py) permite seleccionar bloques, conservar originales locales, reutilizar adquisiciones compatibles y verificar archivos mediante SHA-256. El [registro de descargas](datos/bursatiles/registro_descargas.csv) distingue adquisiciones, reutilizaciones, errores y casos no adquiridos. Las [condiciones y resultados actuales](datos/bursatiles/README.md#preparación-y-ejecución-de-la-adquisición-17-de-diciembre-de-2026) documentan el respaldo de permiso confirmado, los resultados y las validaciones pendientes. Los notebooks y el módulo físico conservan sus ubicaciones.
 
-La [lista de verificación](lista_de_verificacion.md) distingue evidencia física registrada, comprobaciones documentales actuales y pruebas de sincronización realizadas y comprobaciones de estimación aún pendientes.
+La [lista de verificación](lista_de_verificacion.md) distingue evidencia física registrada, comprobaciones documentales actuales y pruebas de sincronización y estimación ejecutadas, junto con las confirmaciones humanas pendientes.
 
 ## Desarrollo del proyecto
 
@@ -161,7 +207,7 @@ Después, en este orden y desde la raíz del repositorio:
   - **Referencias:** búsqueda y verificación de referencias y de las fechas y horas de las afectaciones documentadas.
   - **Revisión:** de los cuadernos 01 y 02.
   - [Marco: confirmar qué partes de los cuadernos 01 y 02 y de `omni.py` escribiste tú.]
-- **ChatGPT/Codex, usado por Luis:** auditoría independiente de los datos bursátiles descargados (ver `datos/bursatiles/`) y armonización documental B3 del 20 de diciembre, con comprobación local de los 19 episodios (ver bitácora). [Luis: completar si usaste IA en otra parte: investigación documental, código financiero o redacción.]
+- **ChatGPT/Codex, usado por Luis:** auditoría independiente de los datos bursátiles descargados (ver `datos/bursatiles/`), armonización documental del 20 de diciembre y asistencia en la implementación/ejecución B3 del 21 de diciembre, con módulos, pruebas, cuaderno y reporte local (ver bitácora). [Luis: completar si usaste IA en otra parte: investigación documental, código financiero o redacción.]
 - **Confirmación pendiente de cada integrante:** verificar las fuentes reales de su bibliografía respetando los estados parciales del registro empresarial; confirmar la procedencia de sus cifras y que puede explicar cada línea del código que entrega. La armonización documental verifica cifras locales y no certifica todas las referencias externas.
 
 ## Contribuciones

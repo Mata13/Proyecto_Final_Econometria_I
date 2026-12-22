@@ -1,0 +1,3 @@
+# Entorno instalado; no instalar durante la reproducción local.
+-r requirements-conjunta-b3.txt
+statsmodels==0.14.1
