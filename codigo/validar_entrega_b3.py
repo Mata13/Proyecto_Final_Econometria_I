@@ -99,7 +99,7 @@ def comprobar():
         **referencias_commits(manifiesto_conjunto, commit),
         "codigo_validacion_sha256":{str(p.relative_to(cb.RAIZ)):cb.sha256(p) for p in
             [Path(__file__),cb.RAIZ/"codigo/test_conjunta_b3.py",cb.RAIZ/"codigo/ejecutar_diagnosticos_b3.py",
-             cb.RAIZ/"requirements-conjunta-b3.txt"]},
+             cb.RAIZ/"entornos/requirements-conjunta-b3.txt"]},
         "modelos_estimados":[],"commits_creados":False,"push":False})
     print(f"Integridad: {len(historico)} archivos; reproducción: {len(antes)} productos; "
           f"pruebas: {sum(x['pruebas'] for x in pruebas.values())}; tres cuadernos sin errores.")

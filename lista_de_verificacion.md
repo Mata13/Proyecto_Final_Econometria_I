@@ -6,7 +6,7 @@ Adaptación de `Clase_15_CodigoAsistidoPorIA/05_Reproducibilidad/lista_de_verifi
 - `[ ]` = pendiente; incluye comprobaciones posteriores a sincronización/estimación, aún no ejecutadas.
 - **No aplica a B3** = requisito de otro diseño, sin presentarlo como prueba realizada.
 
-El cierre actual coteja documentos, productos congelados y huellas; no ejecuta el notebook ni reconstruye preprocesamientos. Las marcas de ejecución de los apartados siguientes se refieren a comprobantes históricos, no a nuevas estimaciones. Véase el [registro vigente](docs/cierre_entrega_estudiantes.md). El cierre de umbrales, inferencia y bloques se registró antes de estimar; resultados y verificaciones en `datos/bursatiles/procesados_locales/estimacion_b3/`.
+El 22 de diciembre se repitió el flujo definitivo completo en otra computadora, con el entorno instalado desde cero; véase la [guía](docs/reproducibilidad_entrega_final.md#prueba-en-otra-computadora). Las demás marcas de ejecución se refieren a los comprobantes de cada etapa. El cierre de umbrales, inferencia y bloques se registró antes de estimar; resultados y verificaciones en `datos/bursatiles/procesados_locales/estimacion_b3/`.
 
 ## 1. El cuaderno corre
 
@@ -14,17 +14,18 @@ El cierre actual coteja documentos, productos congelados y huellas; no ejecuta e
 - [x] La corrida física completa registrada acredita que ninguna celda dependió de variables borradas en aquella versión.
 - [x] Rutas físicas relativas documentadas: cuadernos con `RAIZ`, scripts con `Path(__file__)` (comprobación previa incorporada de master).
 - [x] Insumos físicos en `datos/`; adquisición financiera y registro disponibles en esta rama. El [manifiesto de selección](resultados/seleccion_b3_validacion.json) registra 28 adquisiciones/56 originales verificados; los precios locales no se versionan. Esto no acredita reproducción financiera desde una copia pública limpia.
-- [ ] Reproducción completa en un entorno limpio con originales financieros autorizados. Anexar el documento de permiso anunciado, conservando la confirmación previa.
+- [x] Reproducción completa, desde los originales financieros autorizados, en un entorno instalado desde cero y en otra computadora: 102 pruebas aprobadas y productos coincidentes. [Alcance](docs/reproducibilidad_entrega_final.md#prueba-en-otra-computadora).
+- [ ] Anexar el documento de permiso anunciado, conservando la confirmación previa.
 - [x] Base sincronizada ejecutada y validada, junto con cuadernos físico definitivo y conjunto; resultados/procedencia en [procedimiento](docs/diagnostico_conjunto_b3.md). Las plantillas quedan sin salidas y los derivados financieros, locales.
 - [x] Estimación y ejecución: 72 especificaciones, plantilla `codigo/06_estimacion_b3.ipynb` sin salidas y ejecución local; fórmulas y reproducción en [procedimiento](docs/estimacion_b3.md).
 
 ## 2. El ambiente está declarado
 
-- [x] `requirements.txt` registra versiones exactas, incluida `yfinance==0.2.64`; no se modificó en esta intervención.
+- [x] `requirements.txt` registra las 74 versiones exactas del entorno definitivo (Python 3.10.12), incluida `yfinance==0.2.64`. Los entornos históricos y su correspondencia están en [entornos/](entornos/README.md).
 - [x] Python 3.11.9 es el entorno físico histórico documentado en la [guía](docs/reproducibilidad_entrega_final.md). La selección B3 registra Python 3.10.12, pandas 2.1.1 y NumPy 1.26.0 en su manifiesto: son ejecuciones distintas, no un único entorno ya certificado.
 - [x] Semillas físicas históricas: `default_rng(2026)` para permutaciones y `default_rng(2027)` para bootstrap del cuaderno 03. B3 no adopta el placebo ni su semilla del diseño anterior.
-- [x] Entorno efectivo de sincronización registrado en manifiestos y `requirements-conjunta-b3.txt`: Python 3.10.12, pandas 2.1.1 y NumPy 1.26.0, sin cambios de dependencias. El calendario no se reconstruye; se usa el contrato financiero certificado.
-- [x] Entorno efectivo de estimación: Python 3.10.12 y versiones instaladas en manifiesto; statsmodels 0.14.1, `requirements-estimacion-b3.txt`. Sin instalar ni actualizar paquetes.
+- [x] Entorno efectivo de sincronización registrado en manifiestos y `entornos/requirements-conjunta-b3.txt`: Python 3.10.12, pandas 2.1.1 y NumPy 1.26.0, sin cambios de dependencias. El calendario no se reconstruye; se usa el contrato financiero certificado.
+- [x] Entorno efectivo de estimación: Python 3.10.12 y versiones instaladas en manifiesto; statsmodels 0.14.1, `entornos/requirements-estimacion-b3.txt`.
 
 ## 3. Los datos son los que se cree
 
@@ -99,12 +100,12 @@ causalidad ni suficiencia de episodios físicos independientes.
 - [x] Una fuente documental histórica discrepante explicada y recuperada desde Git; manifiestos anteriores preservados.
 - [x] Requisitos exactos B3 separados de los entornos históricos y candidato local de entrega preparados.
 - [ ] Historial íntegro sin derivados previos: reproducir provisionales con su versión certificada. Se reutilizaron referencias provisionales versionadas para comparación; no se marca esta exigencia como cumplida.
-- [ ] Instalación/ejecución en máquina limpia; la prueba actual comparte máquina y paquetes instalados.
+- [x] Instalación desde cero y ejecución del flujo definitivo completo en otra computadora (Linux, Python 3.10.12). [Alcance](docs/reproducibilidad_entrega_final.md#prueba-en-otra-computadora).
 - [x] Reporte académico y README estudiantiles integrados; revisión de cifras y rutas documentada en el cierre vigente.
 - [x] Figuras editoriales del PR #6 seleccionadas; productos y manifiestos históricos conservados.
-- [x] Visibilidad consultada nuevamente con acceso autenticado: **pública**. Transferencia financiera no ejecutada; los 716 archivos permitidos se mantienen como lista histórica para futura revisión.
+- [x] Transferencia al repositorio privado completada; [registro](resultados/reporte_final/auditoria/transferencia_privada_20261222/LEER_TRANSFERENCIA.md).
 - [x] Preparación de reproducción adaptada para un clon privado con procesados congelados y verificada con archivos sintéticos; no se ejecutó el análisis.
-- [ ] Incorporación al repositorio confirmado privado y comprobación de enlaces financieros desde ese clon.
+- [x] Los 56 originales de precios y los 150 productos procesados están en el repositorio privado (`d3b52b3`); huellas y enlaces comprobados desde un clon nuevo.
 - [ ] Coordinación de acceso/recepción con el profesor y anexo documental del permiso ya declarado.
 - [ ] Ratificaciones personales restantes, descritas en el apartado 7; conservar las confirmaciones ya aportadas.
 

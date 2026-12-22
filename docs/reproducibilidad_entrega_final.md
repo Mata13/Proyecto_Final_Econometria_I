@@ -1,16 +1,61 @@
-# Reproducción externa y preparación privada
+# Guía de reproducción
 
-> **Estado al 22 de diciembre de 2026:** reporte y README estudiantiles integrados para revisión. El repositorio continúa público: no se incorporaron originales ni evidencia financiera a sus destinos definitivos. Véase el [cierre vigente](cierre_entrega_estudiantes.md). Las secciones siguientes conservan la ejecución histórica; no acreditan una nueva corrida.
+Esta guía amplía las instrucciones del [README](../README.md#reproducción-y-verificación). La primera parte describe el procedimiento vigente y lo que se ha comprobado; la segunda conserva el registro de la reconstrucción del 21 de diciembre de 2026.
 
-## Uso desde el futuro clon privado
+## Procedimiento vigente
 
-Después de incorporar y revisar los materiales del plan del PR #6 en el destino confirmado privado, usar el entorno y comandos del [README](../README.md#reproducción-y-verificación). La revisión clonada debe contener este cierre, los originales autorizados y los productos congelados usados como referencia. El ejecutor ahora clona el commit actual, separado de las ramas; no exige que los cambios estén en `master`.
+1. **Clonar** la rama principal con `git clone -c core.longpaths=true`. El archivo `.gitattributes` evita que Git cambie los finales de línea y, con ellos, las huellas SHA-256.
+2. **Instalar** Python 3.10.12 y [requirements.txt](../requirements.txt) en un entorno nuevo, y registrar el kernel `python3` dentro de ese entorno. `.venv-b3/bin/python -m jupyter kernelspec list` permite comprobar que el kernel apunta al entorno. Los [entornos históricos](../entornos/README.md) no se necesitan.
+3. **Comprobar los originales**: 28 CSV y 28 JSON en `datos/bursatiles/descargas_locales/`. Sin ellos el ejecutor se detiene al preparar la copia.
+4. **Ejecutar** `codigo/reproducir_entrega_final.py probar` con una carpeta de destino y una de salida que no existan.
 
-En la copia nueva retira `datos/bursatiles/procesados_locales/` heredado del clon privado y retira su seguimiento sólo del índice de la copia, registra sus huellas y copia exclusivamente los 28 pares CSV/JSON del listado transferible del PR #6, verificando sus SHA-256. Omite cachés, cookies y archivos de sesión. Esta limpieza se limita a la copia de prueba; el repositorio fuente y sus resultados congelados se conservan. Tanto el destino como la salida deben ser nuevos; `continuar` sólo se usa para una ejecución incompleta con el estado exigido por el script. El ajuste se verificó con datos sintéticos, sin ejecutar cuadernos ni estimaciones.
+El ejecutor clona el commit actual en la carpeta de destino, retira de esa copia los productos financieros procesados, copia los 56 originales verificando sus huellas y reconstruye todas las etapas. El repositorio de origen y sus resultados no se modifican. Los cambios que no estén en un commit no se incluyen en la prueba.
 
-La instalación requiere Git, Python 3.10, acceso al índice de paquetes o paquetes locales y sockets Jupyter permitidos. El kernel `python3` dentro de `.venv-b3` debe apuntar al intérprete de ese entorno. No se ha probado una instalación limpia ni una nueva corrida integral desde un clon privado. La referencia provisional y el entorno histórico mantienen las limitaciones documentadas abajo. No ejecutar los comandos históricos `todo` o `empaquetar` para cerrar esta entrega: pueden reemplazar colecciones y manifiestos previos.
+Requisitos del sistema: Git, `/tmp` o una carpeta equivalente, enlaces simbólicos y sockets locales para Jupyter. Se recomienda Linux, macOS o WSL. En Windows nativo no se ha probado.
 
-## Registro histórico preservado
+**Cómo leer el resultado.** `comparacion_productos.json` indica, para cada producto, si la huella es idéntica y, si no lo es, la diferencia numérica máxima. Los campos globales de igualdad exigen huellas idénticas, así que pueden ser falsos en otro procesador aunque todas las cifras coincidan dentro de la tolerancia (relativa 1e-10, absoluta 1e-12). En ese caso debe revisarse la diferencia por archivo.
+
+No deben usarse los comandos `todo` y `empaquetar` de `codigo/preparar_evidencia_final.py`: pertenecen a la preparación histórica y pueden reemplazar colecciones ya congeladas.
+
+## Prueba en otra computadora
+
+Realizada el 22 de diciembre de 2026 con asistencia de Claude, en un equipo Linux distinto del de desarrollo, sobre una copia nueva del commit `d3b52b3` con la reorganización de requisitos ya aplicada.
+
+**Datos.** Los 438 archivos listados en el [registro de incorporación](../resultados/reporte_final/auditoria/transferencia_privada_20261222/SHA256SUMS) coinciden con su huella, incluidos los 56 originales de precios.
+
+**Instalación.** Python 3.10.12, entorno vacío e instalación desde el índice público con el `requirements.txt` de la raíz. Terminó sin errores y `pip check` no encontró conflictos.
+
+**Ejecución.** Se usó el comando `probar` del procedimiento vigente, sin modificar parámetros, umbrales, muestras ni estimadores. Tardó 393 segundos.
+
+| Etapa | Resultado |
+|---|---|
+| Eventos, cuadernos exploratorios 01 a 03 y catálogo | Ejecutados |
+| Selección de empresas | Ejecutada; inventario idéntico |
+| Calendario provisional de la etapa exploratoria | No regenerado: exige `exchange_calendars` 4.13.1 |
+| Procesamiento financiero desde los originales y su cuaderno | Ejecutados |
+| Agregación física (cuaderno 04) y diagnóstico conjunto (cuaderno 05) | Ejecutados |
+| Estimación (cuaderno 06), segunda corrida y validación final | Ejecutadas; las dos corridas coinciden en 37 de 37 productos |
+
+**Pruebas:** 102 aprobadas de 102 (23 físicas, 38 financieras, 19 de integración y 22 de estimación), sin omisiones.
+
+**Comparación con los 97 productos entregados**
+
+| Productos | Comparados | Resultado |
+|---|---:|---|
+| Tablas CSV | 67 | 36 con SHA-256 idéntico y 31 dentro de la tolerancia. Diferencia absoluta máxima: 5.8e-11, en una suma de cuadrados |
+| Figuras PNG | 28 | Ningún píxel distinto; cambian los bytes del archivo |
+| Contraste con la implementación estándar (JSON) | 1 | Diferencia máxima 1.7e-15 |
+| Reporte técnico de estimación | 1 | Cambia sólo el conteo de archivos previos revisados |
+
+Los campos `tablas_definitivas_identicas` y `flujo_definitivo_reproducido` de `ejecucion.json` quedaron en falso porque exigen huellas idénticas en todas las tablas. Los campos `misma_maquina` e `instalacion_entorno_limpio` son textos fijos del programa y no describen esta prueba.
+
+Las figuras de la exploración inicial se volvieron a dibujar, pero no forman parte de la comparación.
+
+**Lo que no se ha comprobado:** la ejecución en Windows nativo y el entorno histórico de la exploración física (Python 3.11.9).
+
+## Registro histórico de la reconstrucción del 21 de diciembre
+
+El texto siguiente describe la preparación anterior al cierre y se conserva por trazabilidad. Los estados que menciona (repositorio público, materiales pendientes de incorporar, instalación no probada) corresponden a esa fecha. Los requisitos se citan con su ubicación actual; la [tabla de correspondencia](../entornos/README.md#correspondencia-con-los-manifiestos) indica la anterior.
 
 > **Adición de cierre académico:** consultar [fe de erratas de CTRL-2001-11-24](fe_erratas_CTRL-2001-11-24.md), [preparación editorial](preparacion_reporte_final.md) y [pasos de incorporación privada](cierre_academico.md). Se conservan este procedimiento y sus comprobantes históricos; no se reejecuta B3. El PR #5 ya está integrado, pero el paquete financiero sigue local y pendiente de incorporación privada. La revisión detectó dos bases `.cache_yfinance` en el candidato histórico: se excluyen del nuevo plan; no ejecutar `empaquetar` ni copiar el paquete completo sin filtrar esas cachés.
 
@@ -54,15 +99,13 @@ commit, push ni cambios de visibilidad.
 
 | Etapa | Entorno documentado | Archivo exacto |
 |---|---|---|
-| Finanzas, física definitiva, conjunta, estimación y verificaciones B3 | Python 3.10.12; NumPy 1.26.0, pandas 2.1.1, SciPy 1.11.4, Matplotlib 3.8.3, exchange_calendars 4.5.3, statsmodels 0.14.1 | `entornos/requirements-entrega-b3.txt`, cierre transitivo del entorno instalado |
-| Exploración física histórica | Python 3.11.9 y versiones originales | `requirements.txt` del árbol original; en el candidato se conserva como `entornos/requirements-fisico-historico.txt` |
-| Calendario físico provisional | Entorno físico anterior más exchange_calendars 4.13.1 | `requirements-fisica-b3.txt` junto con los requisitos físicos históricos |
+| Finanzas, física definitiva, conjunta, estimación y verificaciones B3 | Python 3.10.12; NumPy 1.26.0, pandas 2.1.1, SciPy 1.11.4, Matplotlib 3.8.3, exchange_calendars 4.5.3, statsmodels 0.14.1 | `requirements.txt`, cierre transitivo del entorno instalado |
+| Exploración física histórica | Python 3.11.9 y versiones originales | `entornos/requirements-fisico-historico.txt` |
+| Calendario físico provisional | Entorno físico anterior más exchange_calendars 4.13.1 | `entornos/requirements-fisica-b3.txt` junto con los requisitos físicos históricos |
 
 Los archivos anteriores de requisitos financieros/conjuntos/estimación se
-preservan sin cambios. No se unifican con el entorno físico histórico. El
-`requirements.txt` del **candidato privado** contiene las versiones exactas del
-cierre B3; el `requirements.txt` del **árbol actual** conserva su contenido
-original. `auditoria/entorno_ejecutado.json` identifica el Python real y las
+preservan con sus versiones exactas. No se unifican con el entorno físico
+histórico. `auditoria/entorno_ejecutado.json` identifica el Python real y las
 dependencias transitivas de la prueba. No es un entorno instalado desde cero.
 El cierre incluye yfinance 0.2.64 porque las pruebas sintéticas de adquisición
 consultan sus metadatos de versión, aun con la consulta financiera simulada.
@@ -74,8 +117,8 @@ Preparación futura en una máquina con los paquetes ya autorizados/disponibles
 
 ```bash
 python3.10 -m venv .venv-b3
-.venv-b3/bin/python -m pip install -r entornos/requirements-entrega-b3.txt
-.venv-b3/bin/python -m ipykernel install --prefix .venv-b3 --name b3-entrega
+.venv-b3/bin/python -m pip install -r requirements.txt
+.venv-b3/bin/python -m ipykernel install --prefix .venv-b3 --name python3
 ```
 
 Los ejecutores actuales solicitan el kernel `python3`. Antes de ejecutar,

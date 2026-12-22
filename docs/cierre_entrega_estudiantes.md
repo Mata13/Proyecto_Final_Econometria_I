@@ -1,5 +1,7 @@
 # Integración estudiantil y cierre de entrega
 
+> **Estado posterior:** este documento es un registro histórico. El repositorio ya es privado, los requisitos se reorganizaron ([correspondencia](../entornos/README.md)) y la [guía de reproducción](reproducibilidad_entrega_final.md) describe el estado vigente.
+
 22 de diciembre de 2026 (UTC−6), rama `feat/final-report`, base `f85cb59239c7476039632d964a14530771d5f971`.
 
 Se integró `README_final.md` como [README de la raíz](../README.md), conservando el archivo recibido. El [reporte estudiantil](reporte_final.md) ya estaba en su destino solicitado y se revisó allí. Se conservaron su estructura, estilo narrativo, contenido conceptual, metodología e interpretación. No se ejecutaron cuadernos, descargas, nuevos análisis ni estimaciones. No se hicieron commits, push ni cambios en el índice Git.

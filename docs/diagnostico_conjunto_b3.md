@@ -9,7 +9,7 @@ Umbrales, HAC y multiplicidad siguen pendientes de decisión conjunta.
 
 Se reutiliza Python 3.10.12 y el entorno financiero instalado: NumPy 1.26.0,
 pandas 2.1.1, SciPy 1.11.4 y Matplotlib 3.8.3. Véase
-[requirements-conjunta-b3.txt](../requirements-conjunta-b3.txt). No se instaló,
+[requirements-conjunta-b3.txt](../entornos/requirements-conjunta-b3.txt). No se instaló,
 actualizó ni descargó ningún paquete o dato. El modo físico definitivo no
 construye calendarios: recibe directamente el contrato original, por lo que
 no requiere exchange_calendars 4.13.1 del modo provisional. El entorno conserva

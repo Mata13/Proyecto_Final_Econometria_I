@@ -1,6 +1,6 @@
 # Itinerario de trabajo
 
-> **Estado al 22 de diciembre de 2026:** reporte y README integrados para revisión, confirmaciones de Marco y Luis registradas con su alcance en la [lista](../lista_de_verificacion.md). El [cierre vigente](cierre_entrega_estudiantes.md) sustituye los pendientes de redacción de las etapas históricas siguientes. Transferencia financiera pendiente por origen público.
+> **Estado al 22 de diciembre de 2026:** el [reporte](reporte_final.md), el [README](../README.md) y la [guía de reproducción](reproducibilidad_entrega_final.md) están integrados. El repositorio ya es privado. Las etapas siguientes se conservan como registro histórico.
 
 **Actualización: 21 de diciembre de 2026 (UTC−6).** B3 y nueve empresas conservados; sincronización, diagnósticos conjuntos y etapa de estimación B3 completados, con productos locales. La [selección documentada](seleccion_universo_b3.md) actualiza los planes anteriores: las reconstrucciones de instrumentos excluidos y referencias internacionales no son requisitos para avanzar.
 

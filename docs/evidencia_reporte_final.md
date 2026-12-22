@@ -1,35 +1,19 @@
-# Índice técnico para el reporte final B3
+# Índice técnico de evidencia
 
-> **Estado al 22 de diciembre de 2026:** [reporte estudiantil](reporte_final.md) y README integrados para revisión. Las cifras se cotejaron con los CSV y comprobantes congelados; la [corrección de redondeo y el alcance](cierre_entrega_estudiantes.md) quedan registrados. Las rutas L siguen siendo locales y los destinos privados siguen pendientes. Los estados «reporte pendiente» y la consulta pública del texto siguiente son antecedentes históricos.
+Este índice relaciona cada resultado del [reporte](reporte_final.md) con el archivo del que proviene y el programa que lo genera. «B3» es el identificador interno del modelo por regímenes.
 
-> **Actualización de cierre académico:** [fe de erratas de CTRL-2001-11-24](fe_erratas_CTRL-2001-11-24.md), [figuras editoriales y mapa de rutas](preparacion_reporte_final.md) y [revisión técnica del candidato](cierre_academico.md). La clasificación de control para ese episodio es histórica y no acredita ausencia de afectación. Las rutas L siguientes conservan su procedencia local; el mapa nuevo define sus destinos privados. No se modifica B3.
+El control CTRL-2001-11-24 del catálogo tiene una [fe de erratas](fe_erratas_CTRL-2001-11-24.md): su clasificación histórica no acredita ausencia de afectación.
 
-Preparación del 21 de diciembre de 2026, UTC−6, sobre `feat/final-delivery`.
-Base: `9afa08bf5613fff223ff6b7fddd7492b49dbf630`, coincidente con `master`
-local y remoto después de integrar la estimación. No se modifica la especificación,
-la muestra ni los productos anteriores. Este documento sirve para localizar y
-auditar evidencia; el reporte académico sigue pendiente.
-
-Se consultaron la [guía oficial](https://github.com/benjov/Econometria-I-2026/blob/main/Proyecto_Final/README.md),
-la [rúbrica](https://github.com/benjov/Econometria-I-2026/blob/main/Proyecto_Final/RUBRICA.md)
-y el [README de la plantilla](https://github.com/benjov/Econometria-I-2026/blob/main/Proyecto_Final/plantilla/README.md).
-Sus identificadores y la consulta de visibilidad están registrados en
-`resultados/entrega_final_local/auditoria/consulta_github.json`.
-GitHub confirma visibilidad **pública**; por eso la colección completa permanece
-local, ignorada por Git. Las rutas locales de este índice no estarán disponibles
-en un clon público. La incorporación posterior debe hacerse en el repositorio
-privado autorizado, sin publicar esos archivos en el origen público.
-
-## Entradas para redactar y comprobar afirmaciones
+## Origen de cada afirmación
 
 Todas las rutas siguientes son relativas a la raíz. Abreviaturas:
 
 - `E = datos/bursatiles/procesados_locales/estimacion_b3/`.
 - `C = datos/bursatiles/procesados_locales/conjunta_b3/`.
 - `F = resultados/fisica_b3/definitivo/`.
-- `L = resultados/entrega_final_local/`.
+- `L = resultados/reporte_final/`.
 
-El [inventario local completo](../resultados/entrega_final_local/inventario_evidencia.csv)
+El [inventario completo](../resultados/reporte_final/inventario_evidencia.csv)
 registra nombre, significado, unidades, ruta exacta, generador, configuración,
 procedencia, condición de reproducción, SHA-256 y columnas de cada producto.
 `L/afirmaciones_cuantitativas.json` deriva sus cifras de CSV ejecutados: tamaño
@@ -54,7 +38,7 @@ Cada bloque del JSON identifica sus fuentes. No usar cifras de conversaciones.
 ## Colección principal
 
 Generada por `codigo/preparar_evidencia_final.py tablas`, leyendo exclusivamente
-salidas existentes. [Vista de todas las tablas](../resultados/entrega_final_local/principal/tablas_principales.md)
+salidas existentes. [Vista de todas las tablas](../resultados/reporte_final/principal/tablas_principales.md)
 y `L/principal/procedencia_tablas.json` conservan fuentes y operaciones de
 presentación. Los CSV mantienen 17 cifras significativas; la vista Markdown
 redondea para lectura.
@@ -129,22 +113,11 @@ los archivos anteriores; `documentacion_base/` conserva los documentos antes de
 añadir las notas de esta intervención. No se modifican las declaraciones
 personales de IA, contribuciones o verificación bibliográfica.
 
-## Pendientes para la entrega
+## Alcance de la consulta bibliográfica
 
-- Incorporar originales/metadatos y resultados sólo después de verificar un
-  repositorio privado autorizado. El candidato local está en
-  `L/paquete_privado/`; `L/manifiesto_paquete_privado.json` enumera sus archivos.
-- Resolver la reproducción histórica estricta de provisionales en su entorno
-  certificado, sin sustituir versiones. La prueba definitiva usa esos productos
-  versionados únicamente como referencias de comparación, por lo que no cumple
-  todavía una ejecución integral sin ningún derivado previo.
-- Instalar y probar los entornos aislados en una máquina limpia; la prueba actual
-  usa otra carpeta en la misma máquina y los paquetes ya disponibles.
-- Redactar el reporte y actualizar después el README de entrega; revisar con el
-  equipo unidades, incertidumbre, soporte y límites de interpretación.
-- Cada integrante completa sus declaraciones, contribuciones y verificaciones
-  bibliográficas. Conservar las confirmaciones y anexos de permiso existentes.
-- La rúbrica consultada pide una liga pública y fija el 20 de diciembre de 2026;
-  la instrucción de esta entrega requiere un repositorio privado. Coordinar con
-  el profesor acceso y recepción; esta preparación no envía mensajes ni presume
-  aceptación de una fecha o modalidad distinta.
+Todas las referencias del apartado 14 del reporte llevaban en su borrador la etiqueta «[texto]»: se consultó el texto del documento, no sólo su resumen. Nueve son artículos descargados en PDF; el de Borovsky y Shprits (2017) se leyó en la copia de acceso abierto de GFZ. La etiqueta se retiró del reporte y su alcance queda registrado aquí. El [registro de la investigación empresarial](investigacion_empresas_candidatas/investigacion_inicial/reference-verification.md) conserva por separado sus propios estados de verificación.
+
+## Limitaciones de reproducción vigentes
+
+- El calendario de la etapa exploratoria exige `exchange_calendars` 4.13.1 y no se regeneró. La prueba definitiva usa sus productos sólo como referencia de comparación.
+- La reconstrucción completa desde los precios originales se hizo en dos computadoras. No se ha probado en Windows nativo. Véase la [guía](reproducibilidad_entrega_final.md#prueba-en-otra-computadora).

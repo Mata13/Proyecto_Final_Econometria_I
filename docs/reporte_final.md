@@ -4,9 +4,7 @@
 
 Marcos Mata Rodriguez (415119571) · Luis Gerardo Canales Ocampo (310072410)
 
-21 de diciembre de 2026
-
-> Integración para revisión final: [comprobaciones y pendientes de entrega](cierre_entrega_estudiantes.md), 22 de diciembre de 2026. Las rutas financieras definitivas quedan pendientes de transferencia porque el repositorio continúa público.
+22 de diciembre de 2026
 
 ## Resumen
 
@@ -28,7 +26,6 @@ Nuestra intención inicial era acercarnos a este mecanismo mediante un estudio d
 
 La especificación final es una primera aproximación reducida a esta relación. Su objetivo no consiste en reconstruir todo el mecanismo de la Figura 1, ni en estimar el costo económico de una tormenta. Consiste en examinar si encontramos evidencia de una asociación contemporánea en la media condicional de los rendimientos, dadas una representación de la intensidad física, una aproximación a los regímenes de posible interacción y un control general de mercado. A lo largo del reporte explicamos qué decisiones permitieron hacer viable esa pregunta y qué aspectos quedaron fuera de su alcance.
 
-
 ## 2. Marco conceptual físico
 
 ### 2.1 Qué es el clima espacial
@@ -44,7 +41,6 @@ Las tormentas más intensas se originan en las eyecciones de masa coronal, grand
 Que una de estas estructuras llegue a la Tierra no basta para producir una tormenta severa. Importa sobre todo la orientación del campo magnético que transporta. Si apunta hacia el sur de forma sostenida, es opuesto al campo terrestre en el lado diurno de la magnetosfera y la transferencia de energía se vuelve eficiente (NOAA SWPC, s. f.-b). Esa energía intensifica dos sistemas de corrientes que serán centrales para nosotros. Uno es la corriente de anillo, que circula alrededor de la Tierra en el espacio cercano. El otro son los electrochorros aurorales, corrientes intensas que fluyen en la alta atmósfera de las regiones polares. Ambos perturban el campo magnético que se mide en el suelo, pero lo hacen en lugares y con ritmos distintos.
 
 La evolución típica de una tormenta se reconoce en el campo magnético de baja latitud. Primero puede observarse un aumento repentino, causado por la compresión de la magnetosfera. Sigue la fase principal, en la que el campo disminuye de forma marcada mientras crece la corriente de anillo, y después una recuperación gradual (World Data Center for Geomagnetism, Kyoto, s. f.-b).
-
 
 La tormenta de mayo de 2024, conocida como Gannon, permite ver la secuencia en nuestros datos. Con la llegada de la perturbación el campo interplanetario giró hacia el sur, la velocidad del viento solar aumentó de forma abrupta y el Dst cayó hasta −406 nT a las 02 h UT del 11 de mayo. La recuperación tomó varios días (Figura 2).
 
@@ -72,7 +68,7 @@ De ahí proviene su complementariedad. El Dst resume la magnitud global de la to
 
 Nuestros datos muestran esa diferencia. En los 7,185 intervalos entre cierres bursátiles consecutivos que usa el proyecto, la correlación de Pearson entre la intensidad de Dst y la de AE es de 0.70. Es una asociación clara, pero lejos de la redundancia. Con las referencias de −100 nT para Dst y 1000 nT para AE, 130 intervalos presentan ambos índices activos, 44 sólo Dst y 428 sólo AE (Figura 3). Si hubiéramos conservado un único índice, habríamos perdido una parte de la actividad que el otro sí registra.
 
-![Regímenes D100/A1000](../resultados/reporte_final/figuras/fig_b3d_05_dispersion_regimenes_principal.png)
+![Regímenes de activación con umbrales de 100 nT para Dst y 1000 nT para AE](../resultados/reporte_final/figuras/fig_b3d_05_dispersion_regimenes_principal.png)
 
 *Figura 3. Intensidad de Dst y de AE en cada intervalo entre cierres consecutivos. Las líneas señalan −100 nT de Dst y 1000 nT de AE; los colores distinguen los intervalos en que se activa uno, otro, ambos o ninguno. Elaboración propia con datos de OMNI 2 (NASA/GSFC) e índices del World Data Center for Geomagnetism, Kyoto.*
 
@@ -104,7 +100,7 @@ Suecia ofrece dos casos más recientes. El 30 de octubre de 2003, durante las ll
 
 La evidencia también incluye tormentas fuertes sin daño. En mayo de 2024 el operador neozelandés Transpower desconectó circuitos de manera preventiva y los restituyó sin que se afectara el suministro (Transpower, 2024). En octubre de ese año, PJM, que coordina la red de una amplia región del este estadounidense, emitió un aviso, lo elevó a una acción operativa e informó que no hubo impactos significativos (PJM Interconnection, 2024). Exelon (EXC) participa en ese sistema porque sus filiales de transmisión son miembros de PJM (Exelon Corporation, 2025). Esto documenta una exposición por pertenencia a la red, no un daño de la empresa.
 
-Los registros de Central Maine Power, reproducidos por un tercero en un expediente regulatorio, muestran con claridad por qué medir una corriente no equivale a observar una falla. En mayo de 1998 y abril de 2000 se registraron disparos de equipos con máximos de 74.3 y 81.7 amperes. En noviembre de 2004 y mayo de 2005 las corrientes fueron mayores, de 88.0 y 83.1 amperes, sin impacto conocido (Foundation for Resilient Societies, 2013). El 24 de noviembre de 2001, la misma fuente registra 89.9 A y disparo de los filtros del compensador estático de Chester. El episodio había sido clasificado como control sin afectación en la exploración inicial. La [fe de erratas](fe_erratas_CTRL-2001-11-24.md) rectifica su interpretación sin alterar el catálogo histórico ni los resultados B3: la etiqueta no determina la muestra continua. Algo parecido ocurre con el gasoducto finlandés de Mäntsälä: el 20 de noviembre de 2003 y el 8 de noviembre de 2004 se contaron, respectivamente, 667 y 833 lecturas de diez segundos superiores a 5 amperes (Viljanen et al., 2010). Son mediciones de una corriente, no de averías.
+Los registros de Central Maine Power, reproducidos por un tercero en un expediente regulatorio, muestran con claridad por qué medir una corriente no equivale a observar una falla. En mayo de 1998 y abril de 2000 se registraron disparos de equipos con máximos de 74.3 y 81.7 amperes. En noviembre de 2004 y mayo de 2005 las corrientes fueron mayores, de 88.0 y 83.1 amperes, sin impacto conocido (Foundation for Resilient Societies, 2013). El 24 de noviembre de 2001, la misma fuente registra 89.9 A y disparo de los filtros del compensador estático de Chester. El episodio había sido clasificado como control sin afectación en la exploración inicial. La [fe de erratas](fe_erratas_CTRL-2001-11-24.md) rectifica su interpretación sin alterar el catálogo histórico ni los resultados del modelo: la etiqueta no determina la muestra continua. Algo parecido ocurre con el gasoducto finlandés de Mäntsälä: el 20 de noviembre de 2003 y el 8 de noviembre de 2004 se contaron, respectivamente, 667 y 833 lecturas de diez segundos superiores a 5 amperes (Viljanen et al., 2010). Son mediciones de una corriente, no de averías.
 
 ### 3.3 Satélites de órbita baja
 
@@ -154,7 +150,7 @@ El marco conceptual y la evidencia anterior permitieron distinguir el fenómeno 
 
 Inicialmente contemplamos un estudio de eventos mediante rendimientos anormales y acumulados. Era atractivo para investigar respuestas alrededor de fechas concretas, pero requería reglas de definición de eventos, ventanas de estimación y de evaluación, y un tratamiento de episodios simultáneos o de duración heterogénea. Las fechas de afectación, conocimiento público y máximo físico no siempre coinciden. También consideramos modelos que incorporaran las variables físicas de manera continua en todos los días, y alternativas con interacciones y dinámica de recuperación. Un modelo lineal global sin regímenes habría supuesto la misma sensibilidad ante cambios pequeños en condiciones tranquilas y ante perturbaciones intensas, aun cuando el mecanismo conceptual sugería que la exposición operativa sólo resultaba plausible a partir de ciertas intensidades.
 
-Elegimos la variante B3: un modelo lineal en parámetros, continuo por regímenes, con dos funciones bisagra independientes y una ecuación por empresa. La especificación conserva información de toda su historia elegible, pero hace nula la contribución física de cada índice cuando no supera su umbral. No estima una respuesta para cada tormenta particular. Este diseño permite estudiar una pendiente media global en el régimen de exposición potencial sin tener que definir ventanas econométricas independientes por episodio.
+Elegimos un modelo de regresión continua por regímenes de activación geomagnética, al que en adelante llamamos modelo por regímenes: lineal en parámetros, con dos funciones bisagra independientes y una ecuación por empresa. La especificación conserva información de toda su historia elegible, pero hace nula la contribución física de cada índice cuando no supera su umbral. No estima una respuesta para cada tormenta particular. Este diseño permite estudiar una pendiente media global en el régimen de exposición potencial sin tener que definir ventanas econométricas independientes por episodio.
 
 La elección fue también una decisión de viabilidad. Con las restricciones de tiempo preferimos desarrollar y diagnosticar una especificación que pudiéramos entender, implementar, verificar y discutir adecuadamente, antes que combinar modelos dinámicos, controles numerosos o medidas locales para las que no contábamos con información suficientemente homogénea. La [ficha de especificación](../ficha_especificacion.md) y la [especificación metodológica extensa](especificacion_metodologica_final.html) registran el diseño cerrado antes de la estimación y las alternativas consideradas.
 
@@ -216,11 +212,11 @@ La primera transformación invierte el signo del mínimo Dst para expresar la in
 
 La verificación física documentó 250,560 observaciones horarias por índice, entre el 1 de enero de 1998 a las 00 UTC y el 1 de agosto de 2026 a las 23 UTC, sin horas ausentes, duplicados ni códigos de faltante. Distinguimos completitud de calidad: Dst es definitivo hasta 2020 y provisional desde 2021; AE es provisional hasta 2020 y *quick look* desde 2021. Las versiones recientes pueden revisarse.
 
-El contrato financiero tenía 47,230 pares potenciales. Excluimos diez enlaces correspondientes a las cinco historias largas que terminaban el 1 y el 2 de junio de 2005, por no haber podido certificar la hora efectiva de cierre de SPY/AMEX. Conservar los precios originales y excluir únicamente los enlaces afectados evita imputar una ventana física de duración incierta. La unión definitiva sobre las cuatro claves (empresa, fecha de sesión y ambos cierres UTC) fue uno a uno, sin pérdidas adicionales. Obtuvimos 47,220 filas y 7,185 intervalos únicos; en ellos no existían horas físicas faltantes o parciales. Esta sincronización establece coherencia temporal, pero no identifica el momento exacto en que el mercado recibió información, ni descarta anticipación o simultaneidad intradiaria.
+La tabla financiera de intervalos tenía 47,230 pares potenciales. Excluimos diez enlaces correspondientes a las cinco historias largas que terminaban el 1 y el 2 de junio de 2005, por no haber podido certificar la hora efectiva de cierre de SPY/AMEX. Conservar los precios originales y excluir únicamente los enlaces afectados evita imputar una ventana física de duración incierta. La unión definitiva sobre las cuatro claves (empresa, fecha de sesión y ambos cierres UTC) fue uno a uno, sin pérdidas adicionales. Obtuvimos 47,220 filas y 7,185 intervalos únicos; en ellos no existían horas físicas faltantes o parciales. Esta sincronización establece coherencia temporal, pero no identifica el momento exacto en que el mercado recibió información, ni descarta anticipación o simultaneidad intradiaria.
 
-La trazabilidad completa está en el [procesamiento financiero](../codigo/financiero/PROCESAMIENTO_B3.md), el [contrato de intervalos](../resultados/financiero/intervalos_elegibles_b3.csv), la [documentación física definitiva](reporte_fisico_b3_definitivo.md) y el [diagnóstico conjunto](diagnostico_conjunto_b3.md).
+La trazabilidad completa está en el [procesamiento financiero](../codigo/financiero/PROCESAMIENTO_B3.md), la [tabla de intervalos elegibles](../resultados/financiero/intervalos_elegibles_b3.csv), la [documentación física definitiva](reporte_fisico_b3_definitivo.md) y el [diagnóstico conjunto](diagnostico_conjunto_b3.md).
 
-## 6. Especificación del modelo B3
+## 6. Especificación del modelo por regímenes
 
 ### 6.1 Regímenes de activación
 
@@ -253,7 +249,7 @@ En todos los regímenes, la beta de mercado y las gammas son constantes a lo lar
 
 Para cada empresa contrastamos de manera bilateral $H_{0,D}:\gamma_{D,i}=0$ y $H_{0,A}:\gamma_{A,i}=0$ frente a sus alternativas distintas de cero. Complementariamente, contrastamos $H_{0,DA}:\gamma_{D,i}=\gamma_{A,i}=0$ mediante un Wald conjunto. No presuponemos signos: mitigación, anticipación, exposición indirecta o demanda de soluciones pueden producir respuestas diferentes.
 
-B3 es una especificación de media condicional si la parte sistemática aproxima adecuadamente dicha media y se cumple una condición de esperanza condicional nula del error. No tenemos un diseño que establezca esta condición de forma causal. En particular, la exogeneidad física de la actividad solar frente a una empresa no garantiza que la ecuación financiera esté correctamente especificada, que no existan factores omitidos o que la beta sea estable. Sin esa interpretación probabilística, mínimos cuadrados conserva su significado descriptivo de proyección lineal que minimiza la suma de errores cuadrados sobre la muestra observada. Esta distinción fundamenta el alcance de nuestras conclusiones.
+El modelo es una especificación de media condicional si la parte sistemática aproxima adecuadamente dicha media y se cumple una condición de esperanza condicional nula del error. No tenemos un diseño que establezca esta condición de forma causal. En particular, la exogeneidad física de la actividad solar frente a una empresa no garantiza que la ecuación financiera esté correctamente especificada, que no existan factores omitidos o que la beta sea estable. Sin esa interpretación probabilística, mínimos cuadrados conserva su significado descriptivo de proyección lineal que minimiza la suma de errores cuadrados sobre la muestra observada. Esta distinción fundamenta el alcance de nuestras conclusiones.
 
 Como comparaciones anidadas usamos las mismas filas de cada empresa: M0 (constante y SPY), MD (M0 y bisagra Dst), MA (M0 y bisagra AE) y MDA (ambas bisagras, modelo principal). Las comparaciones no se utilizan para seleccionar retrospectivamente una especificación que produzca mayor ajuste o significancia.
 
@@ -267,7 +263,7 @@ En los 19 episodios únicos cubiertos por la selección, las ventanas documental
 
 Se estudiaron las nueve combinaciones del producto de tres umbrales Dst y tres AE. Se examinó cuántas observaciones activaban cada índice, qué variación existía dentro de los regímenes y cuántos bloques contiguos aportaban dicha información. Contar días aislados como si fueran episodios independientes habría exagerado el soporte: una perturbación puede activar varias sesiones consecutivas.
 
-La configuración definitiva, congelada antes de estimar, fue D100/A1000. Las cuatro sensibilidades cambian un corte a la vez: D50/A1000, D200/A1000, D100/A500 y D100/A1500. No se eligieron por el valor de las gammas, sus signos, sus valores p o el ajuste.
+La configuración definitiva, congelada antes de estimar, fijó umbrales de 100 nT para la intensidad Dst y de 1000 nT para AE. Las cuatro sensibilidades cambian un corte a la vez: 50 o 200 nT para Dst, con AE en 1000 nT, y 500 o 1500 nT para AE, con Dst en 100 nT. No se eligieron por el valor de las gammas, sus signos, sus valores p o el ajuste.
 
 | Régimen principal | Intervalos únicos | Porcentaje |
 |---|---:|---:|
@@ -293,7 +289,7 @@ Los 81 diseños (nueve empresas por nueve configuraciones) tienen rango completo
 
 ### 7.3 Concentración y diferencias de cobertura
 
-RTX y EXC presentan tramos cortos y un soporte particularmente concentrado: tienen 35 intervalos Dst activos distribuidos en 26 bloques, de los cuales 27 intervalos activan ambos índices y ocho sólo Dst. Los tres bloques más importantes concentran aproximadamente 72% de la suma de cuadrados de la bisagra Dst y alrededor de 53% y 50% de la de AE, respectivamente. Sus máximos de leverage previo rondan 0.39. Con D200 quedan sólo seis bloques Dst. Además, todas sus mediciones físicas corresponden a versiones provisionales o preliminares.
+RTX y EXC presentan tramos cortos y un soporte particularmente concentrado: tienen 35 intervalos Dst activos distribuidos en 26 bloques, de los cuales 27 intervalos activan ambos índices y ocho sólo Dst. Los tres bloques más importantes concentran aproximadamente 72% de la suma de cuadrados de la bisagra Dst y alrededor de 53% y 50% de la de AE, respectivamente. Sus máximos de leverage previo rondan 0.39. Con un umbral Dst de 200 nT quedan sólo seis bloques. Además, todas sus mediciones físicas corresponden a versiones provisionales o preliminares.
 
 ![Bloques activos por empresa](../resultados/reporte_final/principal/figuras/fig_b3d_04_bloques_por_empresa.png)
 
@@ -335,7 +331,7 @@ $$
 
 donde $n$ es el número de observaciones elegibles y $p$ el número de parámetros. Las distancias se calculan sobre las posiciones originales de las sesiones esperadas: una exclusión no hace artificialmente adyacentes dos sesiones. El peso decrece linealmente con la distancia, y los pares a distancias superiores al ancho de banda tienen peso cero. La covarianza no modifica los coeficientes MCO; modifica la estimación de su incertidumbre.
 
-Fijamos $L=5$ sesiones para la especificación principal, como una aproximación parsimoniosa a dependencia de corto plazo; no fue elegido por optimización de significancia. Contrastamos HC1 (sin términos cruzados de rezago), HAC10 y HAC20. La inferencia es asintótica: se usan contrastes z bilaterales, intervalos normales marginales al 95% y un Wald conjunto de dos restricciones con referencia chi-cuadrada de dos grados de libertad. No se atribuye a estos contrastes exactitud en muestra finita.
+Fijamos $L=5$ sesiones para la especificación principal (HAC5), como una aproximación parsimoniosa a dependencia de corto plazo; no fue elegido por optimización de significancia. Contrastamos HC1 (sin términos cruzados de rezago) y anchos de banda de 10 y 20 sesiones (HAC10 y HAC20). La inferencia es asintótica: se usan contrastes z bilaterales, intervalos normales marginales al 95% y un Wald conjunto de dos restricciones con referencia chi-cuadrada de dos grados de libertad. No se atribuye a estos contrastes exactitud en muestra finita.
 
 HAC no corrige endogeneidad, omisión de variables, cambios en la relación con SPY ni falta de soporte físico. Tampoco construye la matriz de covarianza conjunta de los estimadores entre empresas. Su validez requiere condiciones de dependencia y momentos suficientemente regulares para la aproximación asintótica. Las historias con pocos bloques activos merecen un tratamiento prudente.
 
@@ -361,7 +357,7 @@ En total se estimaron 72 especificaciones: ocho por empresa, correspondientes a 
 | SLB | −0.2790 | [−0.5840, 0.0259] | 0.0086 | [−0.0447, 0.0620] |
 | TRMB | 0.0085 | [−0.6156, 0.6327] | 0.0897 | [−0.0408, 0.2201] |
 
-*Tabla 3. MDA D100/A1000, HAC5. Coeficientes e intervalos en puntos porcentuales de log-rendimiento por 100 nT adicionales de exceso sobre el umbral. Cifras redondeadas. La [tabla completa](../resultados/reporte_final/principal/tabla_03_coeficientes_ic.csv) incluye constante, beta, errores estándar e intervalos; los [valores p originales y ajustados](../resultados/reporte_final/principal/tabla_04_p_nominal_holm.csv) constituyen la evidencia inferencial.*
+*Tabla 3. Modelo principal (MDA) con umbrales de 100 nT para Dst y 1000 nT para AE, covarianza HAC5. Coeficientes e intervalos en puntos porcentuales de log-rendimiento por 100 nT adicionales de exceso sobre el umbral. Cifras redondeadas. La [tabla completa](../resultados/reporte_final/principal/tabla_03_coeficientes_ic.csv) incluye constante, beta, errores estándar e intervalos; los [valores p originales y ajustados](../resultados/reporte_final/principal/tabla_04_p_nominal_holm.csv) constituyen la evidencia inferencial.*
 
 ![Coeficientes físicos por empresa](../resultados/reporte_final/principal/figuras/coeficientes_principales.png)
 
@@ -405,19 +401,19 @@ El ajuste global, además, está dominado por observaciones en que ambas bisagra
 
 El propósito de modificar un umbral a la vez era examinar hasta qué punto la inferencia depende de la definición operativa de exposición potencial. Al cambiar el umbral no sólo cambia la escala del exceso: cambian las observaciones que aportan variación a la pendiente. Las gammas no necesariamente representan el mismo segmento de la distribución física.
 
-| Configuración EXC | Gamma Dst | Gamma AE | p nominal Wald |
+| Umbrales Dst / AE (nT) | Gamma Dst | Gamma AE | p nominal Wald |
 |---|---:|---:|---:|
-| D100/A1000 | 0.5202 | −0.0420 | 0.00155 |
-| D50/A1000 | 0.0567 | −0.0042 | 0.94560 |
-| D200/A1000 | 0.8306 | −0.0193 | < 0.00001 |
-| D100/A500 | 0.4794 | −0.0202 | 0.00088 |
-| D100/A1500 | 0.3788 | −0.0224 | 0.00375 |
+| 100 / 1000 (principal) | 0.5202 | −0.0420 | 0.00155 |
+| 50 / 1000 | 0.0567 | −0.0042 | 0.94560 |
+| 200 / 1000 | 0.8306 | −0.0193 | < 0.00001 |
+| 100 / 500 | 0.4794 | −0.0202 | 0.00088 |
+| 100 / 1500 | 0.3788 | −0.0224 | 0.00375 |
 
 *Tabla 5. Sensibilidad de EXC a los umbrales, misma muestra y HAC5. Contrastes complementarios nominales, no una nueva familia confirmatoria. Fuentes: [tabla de sensibilidad EXC](../resultados/reporte_final/principal/tabla_07_sensibilidad_EXC.csv) y [Wald complementarios](../resultados/reporte_final/complementarios/estimacion/wald_complementarios.csv).*
 
 ![Sensibilidad de los parámetros a los umbrales](../resultados/reporte_final/principal/figuras/sensibilidad_umbrales.png)
 
-*Figura 8. Sensibilidad de las estimaciones físicas a cambios de un umbral a la vez. Elaboración del proyecto.*
+*Figura 8. Sensibilidad de las estimaciones físicas a cambios de un umbral a la vez. En la leyenda, D y A seguidas de un número indican el umbral en nT de Dst y de AE. Elaboración del proyecto.*
 
 El caso de EXC es revelador. Al reducir el umbral Dst de 100 a 50 nT, la pendiente estimada baja de 0.5202 a 0.0567 puntos porcentuales por 100 nT y el p nominal del Wald pasa de 0.00155 a 0.94560. Si lo elevamos hasta 200 nT, la pendiente aumenta, pero se concentra en aún menos bloques. La sensibilidad es evidencia de que la conclusión no es robusta a la definición operativa del régimen. No sustituimos el umbral principal por uno que produzca mayor significancia ni tratamos los resultados nominales complementarios como hallazgos confirmatorios. En el conjunto, siete de las 18 gammas cambian de signo en alguna de las alternativas.
 
@@ -455,11 +451,11 @@ La correlación contemporánea de los residuos sobre fechas comunes varía entre
 
 Separamos la verificación del cálculo de la validez de los supuestos estadísticos. Comprobamos la agregación física por dos implementaciones, la reconstrucción de rendimientos desde precios originales, las cardinalidades de las uniones, los recortes y las huellas de adquisición. Contrastamos la solución MCO QR con SVD y una implementación estándar, la suma de residuos y su ortogonalidad respecto al diseño. Para HAC se verificaron las covarianzas con implementación estándar en casos contiguos y referencias alternativas basadas en las distancias reales de sesiones, incluidos ejemplos sintéticos con huecos. También se contrastó Holm y se verificaron simetría y positividad semidefinida dentro de tolerancias numéricas.
 
-En la intervención de cierre se reconstruyó el flujo B3 definitivo en otra carpeta, desde originales financieros, sin derivados financieros locales iniciales. Se aprobaron **102 pruebas**, y 96 de 97 productos comparados conservaron idéntica huella SHA-256; el único cambio correspondió a una frase documental del reporte técnico, no a una diferencia numérica. Los máximos de la verificación alternativa fueron $9.99\times10^{-15}$ al contrastar QR/SVD y $1.55\times10^{-15}$ en la covarianza HAC independiente sobre muestras reales. Estas comprobaciones sustentan la confianza en la implementación, pero no validan causalidad ni la pertinencia económica de los umbrales.
+El flujo definitivo completo se reconstruyó en una carpeta nueva, desde los originales financieros y sin productos financieros previos. Se aprobaron **102 pruebas**, y 96 de 97 productos comparados conservaron idéntica huella SHA-256; el único cambio correspondió a una frase documental del reporte técnico, no a una diferencia numérica. Los máximos de la verificación alternativa fueron $9.99\times10^{-15}$ al contrastar QR/SVD y $1.55\times10^{-15}$ en la covarianza HAC independiente sobre muestras reales. Estas comprobaciones sustentan la confianza en la implementación, pero no validan causalidad ni la pertinencia económica de los umbrales.
 
-La prueba de reconstrucción se realizó en la misma máquina y reutilizó los paquetes instalados. No acredita una instalación limpia en otro equipo. El flujo histórico provisional, que exigía la versión 4.13.1 de exchange_calendars, no se reprodujo íntegramente en ese entorno: se conservaron sus productos versionados como referencia del diagnóstico, sin emplearlos como datos de estimación. Se documentó una huella documental histórica desactualizada, conservando el manifiesto de origen. No ocultamos estas restricciones ni confundimos repetibilidad numérica con validación independiente de los supuestos.
+Esa reconstrucción se realizó en la misma computadora y reutilizó los paquetes instalados. La repetimos después en otra computadora, con Linux y Python 3.10.12, instalando las dependencias desde cero y partiendo de los mismos originales. Se aprobaron de nuevo las 102 pruebas. Las 67 tablas comparadas coincidieron: 36 con huella idéntica y 31 dentro de tolerancias numéricas (relativa $10^{-10}$ y absoluta $10^{-12}$), por diferencias de redondeo entre procesadores. Las 28 figuras fueron idénticas píxel por píxel. El calendario provisional de la etapa exploratoria, que exige la versión 4.13.1 de exchange_calendars, no se regeneró en ninguna de las dos pruebas: sus productos, conservados en el repositorio, sirven sólo como referencia del diagnóstico y no como datos de la estimación. El registro de la selección empresarial conserva la huella de una versión anterior de su documento de criterios; la diferencia está documentada y la selección es la misma. La repetibilidad numérica no equivale a una validación independiente de los supuestos.
 
-El [índice técnico de evidencia](evidencia_reporte_final.md), la [guía de reproducción](reproducibilidad_entrega_final.md), el [cierre académico](cierre_academico.md) y la [lista de verificación](../lista_de_verificacion.md) detallan los comandos, dependencias, productos y comprobantes. La colección de evidencia y los resultados se organizan en [la carpeta de entrega](../resultados/reporte_final/). La reproducción depende de los originales financieros autorizados y del entorno B3 descrito en [los requisitos exactos](../entornos/requirements-entrega-b3.txt).
+La [guía de reproducción](reproducibilidad_entrega_final.md) detalla los comandos y el [índice técnico de evidencia](evidencia_reporte_final.md) relaciona cada resultado con su origen. Las tablas y figuras se organizan en [la carpeta de resultados](../resultados/reporte_final/). La reproducción depende de los originales financieros autorizados y de las [versiones exactas de los paquetes](../requirements.txt).
 
 ## 12. Limitaciones y extensiones
 
@@ -485,91 +481,84 @@ Comenzamos con la hipótesis de que perturbaciones geomagnéticas pueden alcanza
 
 La pregunta que finalmente abordamos fue más estrecha: si, con los datos disponibles y una representación continua por regímenes de intensidad, existe evidencia de asociación contemporánea en media condicional una vez considerado el rendimiento general del mercado. Encontramos que la construcción y estimación del modelo eran algebraicamente viables y que las dos variables físicas aportaban variación separable, aunque el soporte activo era desigual y concentrado.
 
-Los 18 contrastes físicos individuales de la especificación principal no rechazaron al nivel familiar del 5%. El contraste conjunto secundario de EXC produjo una señal estadísticamente significativa (p Holm 0.0139), pero fue sensible a la elección del umbral Dst. El incremento en ajuste global fue pequeño. En consecuencia, no contamos con respaldo suficiente para afirmar una asociación contemporánea robusta bajo B3 en las empresas seleccionadas. Tampoco establecemos que la actividad geomagnética carezca de efectos financieros: los intervalos, la información limitada de algunos tramos, las posibilidades de anticipación, dinámica y efectos sobre volatilidad, y las omisiones de la representación física y financiera impiden esa interpretación.
+Los 18 contrastes físicos individuales de la especificación principal no rechazaron al nivel familiar del 5%. El contraste conjunto secundario de EXC produjo una señal estadísticamente significativa (p Holm 0.0139), pero fue sensible a la elección del umbral Dst. El incremento en ajuste global fue pequeño. En consecuencia, no contamos con respaldo suficiente para afirmar una asociación contemporánea robusta bajo el modelo por regímenes en las empresas seleccionadas. Tampoco establecemos que la actividad geomagnética carezca de efectos financieros: los intervalos, la información limitada de algunos tramos, las posibilidades de anticipación, dinámica y efectos sobre volatilidad, y las omisiones de la representación física y financiera impiden esa interpretación.
 
 Consideramos que el valor del trabajo consiste tanto en el resultado empírico como en haber construido, diagnosticado y verificado una primera especificación desde un mecanismo conceptual y fuentes heterogéneas. La experiencia permitió identificar concretamente qué debemos mejorar para profundizar en la pregunta. Una conclusión negativa o incierta bajo una especificación bien delimitada constituye información para orientar el siguiente proceso de modelado, no una razón para ajustar retrospectivamente las decisiones hasta obtener una asociación significativa.
 
-
 ## 14. Referencias
 
+Borovsky, J. E., y Shprits, Y. Y. (2017). Is the Dst index sufficient to define all geospace storms? *Journal of Geophysical Research: Space Physics, 122*(11), 11543–11547. https://doi.org/10.1002/2017JA024679 [Copia de acceso abierto](https://gfzpublic.gfz.de/rest/items/item_2824936_6/component/file_2875910/content)
 
+Boteler, D. H. (2019). A 21st century view of the March 1989 magnetic storm. *Space Weather, 17*(10), 1427–1441. https://doi.org/10.1029/2019SW002278
 
-Las referencias físicas y documentales que siguen fueron revisadas por el equipo. La versión final del borrador documental registra la consulta de los nueve artículos descargados en PDF y la lectura de los documentos citados. La revisión técnica y las fuentes de datos se detallan también en los documentos de investigación del repositorio.
+Deere & Company. (2024). *Form 10-K, fiscal year ended October 27, 2024*. SEC EDGAR. https://www.sec.gov/Archives/edgar/data/315189/000155837024016169/de-20241027x10k.htm
 
+Dimmock, A. P., Lanabere, V., Johlander, A., Rosenqvist, L., Yordanova, E., Buchert, S., Molenkamp, S., y Setréus, J. (2024). Investigating the trip of a transformer in Sweden during the 24 April 2023 storm. *Space Weather, 22*(11), e2024SW003948. https://doi.org/10.1029/2024SW003948
 
+Exelon Corporation. (2025). *Form 10-K, fiscal year ended December 31, 2024*. SEC EDGAR. https://www.sec.gov/Archives/edgar/data/27879/000110935725000043/exc-20241231.htm
 
-Borovsky, J. E., y Shprits, Y. Y. (2017). Is the Dst index sufficient to define all geospace storms? *Journal of Geophysical Research: Space Physics, 122*(11), 11543–11547. https://doi.org/10.1002/2017JA024679 — [texto, copia de GFZ](https://gfzpublic.gfz.de/rest/items/item_2824936_6/component/file_2875910/content) **[texto]**
+Fang, T.-W., Kubaryk, A., Goldstein, D., Li, Z., Fuller-Rowell, T., Millward, G., Singer, H. J., Steenburgh, R., Westerman, S., y Babcock, E. (2022). Space weather environment during the SpaceX Starlink satellite loss in February 2022. *Space Weather, 20*(11), e2022SW003193. https://doi.org/10.1029/2022SW003193 [Registro en NOAA](https://repository.library.noaa.gov/view/noaa/53091)
 
-Boteler, D. H. (2019). A 21st century view of the March 1989 magnetic storm. *Space Weather, 17*(10), 1427–1441. https://doi.org/10.1029/2019SW002278 **[texto]**
+Federal Aviation Administration. (2004). *WAAS performance analysis report, Report #7* (octubre–diciembre de 2003). William J. Hughes Technical Center. https://www.nstb.tc.faa.gov/reports/waaspan7.pdf
 
-Deere & Company. (2024). *Form 10-K, fiscal year ended October 27, 2024*. SEC EDGAR. https://www.sec.gov/Archives/edgar/data/315189/000155837024016169/de-20241027x10k.htm **[texto]**
+Federal Aviation Administration. (2024). *DR 170: Iono activity October 10–11, 2024*. https://www.nstb.tc.faa.gov/Discrepancy%20Reports%20PDF/DR%20170%20Iono%20Activity%20October%2010-11%202024.pdf
 
-Dimmock, A. P., Lanabere, V., Johlander, A., Rosenqvist, L., Yordanova, E., Buchert, S., Molenkamp, S., y Setréus, J. (2024). Investigating the trip of a transformer in Sweden during the 24 April 2023 storm. *Space Weather, 22*(11), e2024SW003948. https://doi.org/10.1029/2024SW003948 **[texto]**
+Foundation for Resilient Societies. (2013). *Comments of the Foundation for Resilient Societies* (FERC, Docket RM12-22-000). https://www.resilientsocieties.org/uploads/5/4/0/0/54008795/20130502-5065_28365332_.pdf
 
-Exelon Corporation. (2025). *Form 10-K, fiscal year ended December 31, 2024*. SEC EDGAR. https://www.sec.gov/Archives/edgar/data/27879/000110935725000043/exc-20241231.htm **[texto]**
+Fuller, S. L., y Zimmerman, S. (2024, 15 de mayo). Geomagnetic storm scrambles tractor navigation systems. *Agriculture Dive*. https://www.agriculturedive.com/news/geomagnetic-storm-scrambles-tractor-navigation-systems/716175/
 
-Fang, T.-W., Kubaryk, A., Goldstein, D., Li, Z., Fuller-Rowell, T., Millward, G., Singer, H. J., Steenburgh, R., Westerman, S., y Babcock, E. (2022). Space weather environment during the SpaceX Starlink satellite loss in February 2022. *Space Weather, 20*(11), e2022SW003193. https://doi.org/10.1029/2022SW003193 — [ficha en NOAA](https://repository.library.noaa.gov/view/noaa/53091) **[texto]**
+Globalstar, Inc. (2026). *Form 10-K, fiscal year ended December 31, 2025*. SEC EDGAR. https://www.sec.gov/Archives/edgar/data/1366868/000136686826000012/gsat-20251231.htm
 
-Federal Aviation Administration. (2004). *WAAS performance analysis report, Report #7* (octubre–diciembre de 2003). William J. Hughes Technical Center. https://www.nstb.tc.faa.gov/reports/waaspan7.pdf **[texto]**
+Gonzalez, W. D., Joselyn, J. A., Kamide, Y., Kroehl, H. W., Rostoker, G., Tsurutani, B. T., y Vasyliunas, V. M. (1994). What is a geomagnetic storm? *Journal of Geophysical Research: Space Physics, 99*(A4), 5771–5792. https://doi.org/10.1029/93JA02867
 
-Federal Aviation Administration. (2024). *DR 170: Iono activity October 10–11, 2024*. https://www.nstb.tc.faa.gov/Discrepancy%20Reports%20PDF/DR%20170%20Iono%20Activity%20October%2010-11%202024.pdf **[texto]**
+Halliburton. (s. f.). *Operator eliminated NPT and maintained well plan trajectory*. https://www.halliburton.com/en/resources/operator-eliminated-npt-maintained-well-plan-trajectory
 
-Foundation for Resilient Societies. (2013). *Comments of the Foundation for Resilient Societies* (FERC, Docket RM12-22-000). https://www.resilientsocieties.org/uploads/5/4/0/0/54008795/20130502-5065_28365332_.pdf **[texto]**
+Hydro-Québec. (s. f.). *In March 1989, Québec experienced a blackout caused by a solar storm*. https://hydroquebec.com/learning/notions-de-base/tempete-mars-1989.html
 
-Fuller, S. L., y Zimmerman, S. (2024, 15 de mayo). Geomagnetic storm scrambles tractor navigation systems. *Agriculture Dive*. https://www.agriculturedive.com/news/geomagnetic-storm-scrambles-tractor-navigation-systems/716175/ **[texto]**
+Iridium Communications Inc. (2026). *Form 10-K, fiscal year ended December 31, 2025*. SEC EDGAR. https://www.sec.gov/Archives/edgar/data/1418819/000141881926000009/irdm-20251231.htm
 
-Globalstar, Inc. (2026). *Form 10-K, fiscal year ended December 31, 2025*. SEC EDGAR. https://www.sec.gov/Archives/edgar/data/1366868/000136686826000012/gsat-20251231.htm **[texto]**
+King, J. H., y Papitashvili, N. E. (2005). Solar wind spatial scales in and comparisons of hourly Wind and ACE plasma and magnetic field data. *Journal of Geophysical Research: Space Physics, 110*(A2), A02104. https://doi.org/10.1029/2004JA010649
 
-Gonzalez, W. D., Joselyn, J. A., Kamide, Y., Kroehl, H. W., Rostoker, G., Tsurutani, B. T., y Vasyliunas, V. M. (1994). What is a geomagnetic storm? *Journal of Geophysical Research: Space Physics, 99*(A4), 5771–5792. https://doi.org/10.1029/93JA02867 **[texto]**
+Lam, H.-L., Boteler, D. H., Burlton, B., y Evans, J. (2012). Anik-E1 and E2 satellite failures of January 1994 revisited. *Space Weather, 10*(10), S10003. https://doi.org/10.1029/2012SW000811
 
-Halliburton. (s. f.). *Operator eliminated NPT and maintained well plan trajectory*. https://www.halliburton.com/en/resources/operator-eliminated-npt-maintained-well-plan-trajectory **[texto]**
+Loewe, C. A., y Prölss, G. W. (1997). Classification and mean behavior of magnetic storms. *Journal of Geophysical Research: Space Physics, 102*(A7), 14209–14213. https://doi.org/10.1029/96JA04020
 
-Hydro-Québec. (s. f.). *In March 1989, Québec experienced a blackout caused by a solar storm*. https://hydroquebec.com/learning/notions-de-base/tempete-mars-1989.html **[texto]**
+Love, J., y Rigler, E. (2015). *March 17, 2015 magnetic disturbance*. U.S. Geological Survey. https://www.usgs.gov/programs/geomagnetism/science/march-17-2015-magnetic-disturbance
 
-Iridium Communications Inc. (2026). *Form 10-K, fiscal year ended December 31, 2025*. SEC EDGAR. https://www.sec.gov/Archives/edgar/data/1418819/000141881926000009/irdm-20251231.htm **[texto]**
+NASA Space Physics Data Facility. (s. f.). *OMNIWeb data documentation*. https://omniweb.gsfc.nasa.gov/html/ow_data.html
 
-King, J. H., y Papitashvili, N. E. (2005). Solar wind spatial scales in and comparisons of hourly Wind and ACE plasma and magnetic field data. *Journal of Geophysical Research: Space Physics, 110*(A2), A02104. https://doi.org/10.1029/2004JA010649 **[texto]**
+NOAA National Environmental Satellite, Data, and Information Service. (2025, 19 de febrero). *Safeguarding satellites: How NOAA monitors space weather to prevent disruptions*. https://www.nesdis.noaa.gov/news/safeguarding-satellites-how-noaa-monitors-space-weather-prevent-disruptions
 
-Lam, H.-L., Boteler, D. H., Burlton, B., y Evans, J. (2012). Anik-E1 and E2 satellite failures of January 1994 revisited. *Space Weather, 10*(10), S10003. https://doi.org/10.1029/2012SW000811 **[texto]**
+NOAA Space Weather Prediction Center. (s. f.-a). *Coronal mass ejections*. https://www.spaceweather.gov/phenomena/coronal-mass-ejections
 
-Loewe, C. A., y Prölss, G. W. (1997). Classification and mean behavior of magnetic storms. *Journal of Geophysical Research: Space Physics, 102*(A7), 14209–14213. https://doi.org/10.1029/96JA04020 **[texto]**
+NOAA Space Weather Prediction Center. (s. f.-b). *Geomagnetic storms*. https://www.spaceweather.gov/phenomena/geomagnetic-storms
 
-Love, J., y Rigler, E. (2015). *March 17, 2015 magnetic disturbance*. U.S. Geological Survey. https://www.usgs.gov/programs/geomagnetism/science/march-17-2015-magnetic-disturbance **[texto]**
+NOAA Space Weather Prediction Center. (s. f.-c). *NOAA space weather scales*. https://www.spaceweather.gov/noaa-scales-explanation
 
-NASA Space Physics Data Facility. (s. f.). *OMNIWeb data documentation*. https://omniweb.gsfc.nasa.gov/html/ow_data.html **[texto]**
+NOAA Space Weather Prediction Center. (s. f.-d). *Electric power transmission*. https://www.spaceweather.gov/impacts/electric-power-transmission
 
-NOAA National Environmental Satellite, Data, and Information Service. (2025, 19 de febrero). *Safeguarding satellites: How NOAA monitors space weather to prevent disruptions*. https://www.nesdis.noaa.gov/news/safeguarding-satellites-how-noaa-monitors-space-weather-prevent-disruptions **[texto]**
+PJM Interconnection. (2024, 10 de octubre). *PJM issues geomagnetic disturbance warning* (actualizado el 11 de octubre). PJM Inside Lines. https://insidelines.pjm.com/pjm-issues-geomagnetic-disturbance-warning/
 
-NOAA Space Weather Prediction Center. (s. f.-a). *Coronal mass ejections*. https://www.spaceweather.gov/phenomena/coronal-mass-ejections **[texto]**
+Public Service Enterprise Group. (2003). *Form 10-K, fiscal year ended December 31, 2002*. SEC EDGAR. https://www.sec.gov/Archives/edgar/data/1158659/000120677403000082/d1200010k.htm
 
-NOAA Space Weather Prediction Center. (s. f.-b). *Geomagnetic storms*. https://www.spaceweather.gov/phenomena/geomagnetic-storms **[texto]**
+Pulkkinen, A., Lindahl, S., Viljanen, A., y Pirjola, R. (2005). Geomagnetic storm of 29–31 October 2003: Geomagnetically induced currents and their relation to problems in the Swedish high-voltage power transmission system. *Space Weather, 3*(8). https://doi.org/10.1029/2004SW000123
 
-NOAA Space Weather Prediction Center. (s. f.-c). *NOAA space weather scales*. https://www.spaceweather.gov/noaa-scales-explanation **[texto]**
+Raytheon Intelligence & Space. (2022, 14 de septiembre). *FAA awards Raytheon Intelligence & Space contract to modernize WAAS*. https://raytheon.mediaroom.com/2022-09-14-FAA-awards-Raytheon-Intelligence-Space-contract-to-modernize-WAAS
 
-NOAA Space Weather Prediction Center. (s. f.-d). *Electric power transmission*. https://www.spaceweather.gov/impacts/electric-power-transmission **[texto]**
+Reay, S. J., Allen, W., Baillie, O., Bowe, J., Clarke, E., Lesur, V., y Macmillan, S. (2005). Space weather effects on drilling accuracy in the North Sea. *Annales Geophysicae, 23*(9), 3081–3088. https://angeo.copernicus.org/articles/23/3081/2005/
 
-PJM Interconnection. (2024, 10 de octubre). *PJM issues geomagnetic disturbance warning* (actualizado el 11 de octubre). PJM Inside Lines. https://insidelines.pjm.com/pjm-issues-geomagnetic-disturbance-warning/ **[texto]**
+SLB. (2026). *Form 10-K, fiscal year ended December 31, 2025*. SEC EDGAR. https://www.sec.gov/Archives/edgar/data/87347/000119312526021017/slb-20251231.htm
 
-Public Service Enterprise Group. (2003). *Form 10-K, fiscal year ended December 31, 2002*. SEC EDGAR. https://www.sec.gov/Archives/edgar/data/1158659/000120677403000082/d1200010k.htm **[texto]**
+Transpower. (2024, 13 de mayo). *Transpower restores electricity transmission circuits after solar storm subsides*. https://www.transpower.co.nz/news/transpower-restores-electricity-transmission-circuits-after-solar-storm-subsides
 
-Pulkkinen, A., Lindahl, S., Viljanen, A., y Pirjola, R. (2005). Geomagnetic storm of 29–31 October 2003: Geomagnetically induced currents and their relation to problems in the Swedish high-voltage power transmission system. *Space Weather, 3*(8). https://doi.org/10.1029/2004SW000123 **[texto]**
+Trimble Navigation Limited. (1998). *Form 10-K, fiscal year 1997*. SEC EDGAR. https://www.sec.gov/Archives/edgar/data/864749/0000864749-98-000004.txt
 
-Raytheon Intelligence & Space. (2022, 14 de septiembre). *FAA awards Raytheon Intelligence & Space contract to modernize WAAS*. https://raytheon.mediaroom.com/2022-09-14-FAA-awards-Raytheon-Intelligence-Space-contract-to-modernize-WAAS **[texto]**
+U.S. House of Representatives. (2003, 30 de octubre). *What is space weather and who should forecast it?* (Hearing, Serial No. 108-31; testimonio de H. P. Krakowski, United Airlines). GovInfo. https://www.govinfo.gov/content/pkg/CHRG-108hhrg90161/html/CHRG-108hhrg90161.htm
 
-Reay, S. J., Allen, W., Baillie, O., Bowe, J., Clarke, E., Lesur, V., y Macmillan, S. (2005). Space weather effects on drilling accuracy in the North Sea. *Annales Geophysicae, 23*(9), 3081–3088. https://angeo.copernicus.org/articles/23/3081/2005/ **[texto]**
+U.S. Nuclear Regulatory Commission. (2012, 18 de diciembre). Long-term cooling and unattended water makeup of spent fuel pools. *Federal Register, 77*(243), 74788–74798. https://www.govinfo.gov/content/pkg/FR-2012-12-18/html/2012-30452.htm
 
-SLB. (2026). *Form 10-K, fiscal year ended December 31, 2025*. SEC EDGAR. https://www.sec.gov/Archives/edgar/data/87347/000119312526021017/slb-20251231.htm **[texto]**
+Viljanen, A., Koistinen, A., Pajunpää, K., Pirjola, R., Posio, P., y Pulkkinen, A. (2010). Recordings of geomagnetically induced currents in the Finnish natural gas pipeline: Summary of an 11-year period. *Geophysica, 46*(1–2), 59–67. https://www.geophysica.fi/pdf/geophysica_2010_46_1-2_059_viljanen.pdf
 
-Transpower. (2024, 13 de mayo). *Transpower restores electricity transmission circuits after solar storm subsides*. https://www.transpower.co.nz/news/transpower-restores-electricity-transmission-circuits-after-solar-storm-subsides **[texto]**
+World Data Center for Geomagnetism, Kyoto. (s. f.-a). *AE index: Description*. https://wdc.kugi.kyoto-u.ac.jp/aedir/ae2/onAEindex.html
 
-Trimble Navigation Limited. (1998). *Form 10-K, fiscal year 1997*. SEC EDGAR. https://www.sec.gov/Archives/edgar/data/864749/0000864749-98-000004.txt **[texto]**
-
-U.S. House of Representatives. (2003, 30 de octubre). *What is space weather and who should forecast it?* (Hearing, Serial No. 108-31; testimonio de H. P. Krakowski, United Airlines). GovInfo. https://www.govinfo.gov/content/pkg/CHRG-108hhrg90161/html/CHRG-108hhrg90161.htm **[texto]**
-
-U.S. Nuclear Regulatory Commission. (2012, 18 de diciembre). Long-term cooling and unattended water makeup of spent fuel pools. *Federal Register, 77*(243), 74788–74798. https://www.govinfo.gov/content/pkg/FR-2012-12-18/html/2012-30452.htm **[texto]**
-
-Viljanen, A., Koistinen, A., Pajunpää, K., Pirjola, R., Posio, P., y Pulkkinen, A. (2010). Recordings of geomagnetically induced currents in the Finnish natural gas pipeline: Summary of an 11-year period. *Geophysica, 46*(1–2), 59–67. https://www.geophysica.fi/pdf/geophysica_2010_46_1-2_059_viljanen.pdf **[texto]**
-
-World Data Center for Geomagnetism, Kyoto. (s. f.-a). *AE index: Description*. https://wdc.kugi.kyoto-u.ac.jp/aedir/ae2/onAEindex.html **[texto]**
-
-World Data Center for Geomagnetism, Kyoto. (s. f.-b). *Dst index: Description*. https://wdc.kugi.kyoto-u.ac.jp/dstdir/dst2/onDstindex.html **[texto]**
+World Data Center for Geomagnetism, Kyoto. (s. f.-b). *Dst index: Description*. https://wdc.kugi.kyoto-u.ac.jp/dstdir/dst2/onDstindex.html

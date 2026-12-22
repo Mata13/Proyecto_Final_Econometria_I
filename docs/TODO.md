@@ -21,7 +21,7 @@ Lista de pendientes que aún no se han incorporado al itinerario del proyecto. E
 
 ## Reproducibilidad
 
-- [ ] Revisar y simplificar `requirements.txt`, conservando únicamente las dependencias necesarias y asegurando su compatibilidad con Windows y Linux.
+- [x] Ordenar los requisitos: `requirements.txt` corresponde al entorno definitivo y los históricos están en `entornos/`. Instalación comprobada en Linux; en Windows nativo no se ha probado.
 - [x] Documentar Python 3.11.9 para la parte física en README y el entorno distinto de selección en el manifiesto/lista de verificación. Pendiente comprobar entorno efectivo de la futura etapa B3.
 - [x] README principal conserva instalación y orden de reproducción física; la reproducción integral financiera desde copia limpia sigue pendiente.
 - [ ] Verificar las condiciones de redistribución de los datos financieros antes de incorporarlos al repositorio público.

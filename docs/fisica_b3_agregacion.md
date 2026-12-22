@@ -15,7 +15,7 @@ Nada de este documento fija umbrales definitivos.
 | `codigo/test_fisica_b3.py` | 23 pruebas `unittest` con casos sintéticos. |
 | `codigo/calendario_provisional_b3.py` | Intervalos PROVISIONALES XNYS por empresa. |
 | `codigo/04_diagnostico_fisico_b3.ipynb` | Diagnóstico de umbrales y regímenes; separado de los cuadernos 01–03. |
-| `requirements-fisica-b3.txt` | `exchange_calendars==4.13.1` y sus dependencias (sólo para el calendario provisional). |
+| `entornos/requirements-fisica-b3.txt` | `exchange_calendars==4.13.1` y sus dependencias (sólo para el calendario provisional). |
 | `resultados/fisica_b3/provisional/` | Intervalos provisionales, tablas `tabla_b3p_*` y figuras `fig_b3p_*`. |
 | `resultados/fisica_b3/definitivo/` | Productos definitivos ejecutados con `FUENTE = "definitivo"` (tablas `tabla_b3d_*`), agregado y manifiesto físico. |
 | `docs/reporte_fisico_b3_provisional.md` | Reporte breve de resultados provisionales, limitaciones y propuestas. |
@@ -106,7 +106,7 @@ bloque no es una tormenta física.
 Desde la raíz del repositorio, en el `.venv`:
 
 ```bash
-pip install -r requirements.txt -r requirements-fisica-b3.txt
+pip install -r entornos/requirements-fisico-historico.txt -r entornos/requirements-fisica-b3.txt
 python -m unittest discover -s codigo -p "test_fisica_b3.py" -v
 python codigo/calendario_provisional_b3.py
 ```
