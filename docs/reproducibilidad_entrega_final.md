@@ -1,5 +1,17 @@
 # Reproducción externa y preparación privada
 
+> **Estado al 22 de diciembre de 2026:** reporte y README estudiantiles integrados para revisión. El repositorio continúa público: no se incorporaron originales ni evidencia financiera a sus destinos definitivos. Véase el [cierre vigente](cierre_entrega_estudiantes.md). Las secciones siguientes conservan la ejecución histórica; no acreditan una nueva corrida.
+
+## Uso desde el futuro clon privado
+
+Después de incorporar y revisar los materiales del plan del PR #6 en el destino confirmado privado, usar el entorno y comandos del [README](../README.md#reproducción-y-verificación). La revisión clonada debe contener este cierre, los originales autorizados y los productos congelados usados como referencia. El ejecutor ahora clona el commit actual, separado de las ramas; no exige que los cambios estén en `master`.
+
+En la copia nueva retira `datos/bursatiles/procesados_locales/` heredado del clon privado y retira su seguimiento sólo del índice de la copia, registra sus huellas y copia exclusivamente los 28 pares CSV/JSON del listado transferible del PR #6, verificando sus SHA-256. Omite cachés, cookies y archivos de sesión. Esta limpieza se limita a la copia de prueba; el repositorio fuente y sus resultados congelados se conservan. Tanto el destino como la salida deben ser nuevos; `continuar` sólo se usa para una ejecución incompleta con el estado exigido por el script. El ajuste se verificó con datos sintéticos, sin ejecutar cuadernos ni estimaciones.
+
+La instalación requiere Git, Python 3.10, acceso al índice de paquetes o paquetes locales y sockets Jupyter permitidos. El kernel `python3` dentro de `.venv-b3` debe apuntar al intérprete de ese entorno. No se ha probado una instalación limpia ni una nueva corrida integral desde un clon privado. La referencia provisional y el entorno histórico mantienen las limitaciones documentadas abajo. No ejecutar los comandos históricos `todo` o `empaquetar` para cerrar esta entrega: pueden reemplazar colecciones y manifiestos previos.
+
+## Registro histórico preservado
+
 > **Adición de cierre académico:** consultar [fe de erratas de CTRL-2001-11-24](fe_erratas_CTRL-2001-11-24.md), [preparación editorial](preparacion_reporte_final.md) y [pasos de incorporación privada](cierre_academico.md). Se conservan este procedimiento y sus comprobantes históricos; no se reejecuta B3. El PR #5 ya está integrado, pero el paquete financiero sigue local y pendiente de incorporación privada. La revisión detectó dos bases `.cache_yfinance` en el candidato histórico: se excluyen del nuevo plan; no ejecutar `empaquetar` ni copiar el paquete completo sin filtrar esas cachés.
 
 Este procedimiento complementa el README histórico, sin sustituirlo por un

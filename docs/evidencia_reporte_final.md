@@ -1,5 +1,7 @@
 # Índice técnico para el reporte final B3
 
+> **Estado al 22 de diciembre de 2026:** [reporte estudiantil](reporte_final.md) y README integrados para revisión. Las cifras se cotejaron con los CSV y comprobantes congelados; la [corrección de redondeo y el alcance](cierre_entrega_estudiantes.md) quedan registrados. Las rutas L siguen siendo locales y los destinos privados siguen pendientes. Los estados «reporte pendiente» y la consulta pública del texto siguiente son antecedentes históricos.
+
 > **Actualización de cierre académico:** [fe de erratas de CTRL-2001-11-24](fe_erratas_CTRL-2001-11-24.md), [figuras editoriales y mapa de rutas](preparacion_reporte_final.md) y [revisión técnica del candidato](cierre_academico.md). La clasificación de control para ese episodio es histórica y no acredita ausencia de afectación. Las rutas L siguientes conservan su procedencia local; el mapa nuevo define sus destinos privados. No se modifica B3.
 
 Preparación del 21 de diciembre de 2026, UTC−6, sobre `feat/final-delivery`.

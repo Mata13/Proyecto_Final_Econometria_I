@@ -1,0 +1,93 @@
+documento,enlace,destino,estado
+README.md,docs/cierre_entrega_estudiantes.md,docs/cierre_entrega_estudiantes.md,disponible local
+README.md,resultados/reporte_final/figuras/DAG_mecanismo_causal.svg,resultados/reporte_final/figuras/DAG_mecanismo_causal.svg,disponible local
+README.md,docs/reporte_final.md,docs/reporte_final.md,disponible local
+README.md,resultados/reporte_final/principal/figuras/coeficientes_principales.png,resultados/reporte_final/principal/figuras/coeficientes_principales.png,pendiente de transferencia privada; origen y hash comprobados
+README.md,resultados/reporte_final/,resultados/reporte_final,disponible local
+README.md,docs/evidencia_reporte_final.md,docs/evidencia_reporte_final.md,disponible local
+README.md,ficha_especificacion.md,ficha_especificacion.md,disponible local
+README.md,docs/fe_erratas_CTRL-2001-11-24.md,docs/fe_erratas_CTRL-2001-11-24.md,disponible local
+README.md,entornos/requirements-entrega-b3.txt,entornos/requirements-entrega-b3.txt,disponible local
+README.md,docs/reproducibilidad_entrega_final.md,docs/reproducibilidad_entrega_final.md,disponible local
+README.md,ficha_especificacion.md,ficha_especificacion.md,disponible local
+README.md,lista_de_verificacion.md,lista_de_verificacion.md,disponible local
+README.md,codigo/financiero/PROCESAMIENTO_B3.md,codigo/financiero/PROCESAMIENTO_B3.md,disponible local
+README.md,docs/fisica_b3_agregacion.md,docs/fisica_b3_agregacion.md,disponible local
+README.md,docs/diagnostico_conjunto_b3.md,docs/diagnostico_conjunto_b3.md,disponible local
+README.md,docs/estimacion_b3.md,docs/estimacion_b3.md,disponible local
+README.md,docs/reproducibilidad_entrega_final.md,docs/reproducibilidad_entrega_final.md,disponible local
+README.md,docs/cierre_academico.md,docs/cierre_academico.md,disponible local
+README.md,resultados/reporte_final/,resultados/reporte_final,disponible local
+docs/reporte_final.md,cierre_entrega_estudiantes.md,docs/cierre_entrega_estudiantes.md,disponible local
+docs/reporte_final.md,../resultados/reporte_final/figuras/DAG_mecanismo_causal.svg,resultados/reporte_final/figuras/DAG_mecanismo_causal.svg,disponible local
+docs/reporte_final.md,../resultados/reporte_final/figuras/fig_mc_01_tormenta_mayo_2024.png,resultados/reporte_final/figuras/fig_mc_01_tormenta_mayo_2024.png,disponible local
+docs/reporte_final.md,../resultados/reporte_final/figuras/fig_b3d_05_dispersion_regimenes_principal.png,resultados/reporte_final/figuras/fig_b3d_05_dispersion_regimenes_principal.png,disponible local
+docs/reporte_final.md,fe_erratas_CTRL-2001-11-24.md,docs/fe_erratas_CTRL-2001-11-24.md,disponible local
+docs/reporte_final.md,../resultados/reporte_final/figuras/EV-2022-02.png,resultados/reporte_final/figuras/EV-2022-02.png,disponible local
+docs/reporte_final.md,../ficha_especificacion.md,ficha_especificacion.md,disponible local
+docs/reporte_final.md,especificacion_metodologica_final.html,docs/especificacion_metodologica_final.html,disponible local
+docs/reporte_final.md,../resultados/reporte_final/principal/tabla_01_muestra_empresa.csv,resultados/reporte_final/principal/tabla_01_muestra_empresa.csv,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,seleccion_universo_b3.md,docs/seleccion_universo_b3.md,disponible local
+docs/reporte_final.md,investigacion_empresas_candidatas/empresas_candidatas.csv,docs/investigacion_empresas_candidatas/empresas_candidatas.csv,disponible local
+docs/reporte_final.md,seleccion_universo_b3.md,docs/seleccion_universo_b3.md,disponible local
+docs/reporte_final.md,../resultados/tabla_19_empresa_episodio_b3.csv,resultados/tabla_19_empresa_episodio_b3.csv,disponible local
+docs/reporte_final.md,../codigo/financiero/PROCESAMIENTO_B3.md,codigo/financiero/PROCESAMIENTO_B3.md,disponible local
+docs/reporte_final.md,../resultados/financiero/intervalos_elegibles_b3.csv,resultados/financiero/intervalos_elegibles_b3.csv,disponible local
+docs/reporte_final.md,reporte_fisico_b3_definitivo.md,docs/reporte_fisico_b3_definitivo.md,disponible local
+docs/reporte_final.md,diagnostico_conjunto_b3.md,docs/diagnostico_conjunto_b3.md,disponible local
+docs/reporte_final.md,../resultados/reporte_final/principal/tabla_02_soporte_umbrales.csv,resultados/reporte_final/principal/tabla_02_soporte_umbrales.csv,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,../resultados/reporte_final/principal/figuras/fig_b3d_03_regimenes_nueve_combinaciones.png,resultados/reporte_final/principal/figuras/fig_b3d_03_regimenes_nueve_combinaciones.png,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,../resultados/reporte_final/principal/figuras/fig_b3d_04_bloques_por_empresa.png,resultados/reporte_final/principal/figuras/fig_b3d_04_bloques_por_empresa.png,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,diagnostico_conjunto_b3.md,docs/diagnostico_conjunto_b3.md,disponible local
+docs/reporte_final.md,reporte_fisico_b3_definitivo.md,docs/reporte_fisico_b3_definitivo.md,disponible local
+docs/reporte_final.md,estimacion_b3.md,docs/estimacion_b3.md,disponible local
+docs/reporte_final.md,../resultados/reporte_final/principal/tabla_03_coeficientes_ic.csv,resultados/reporte_final/principal/tabla_03_coeficientes_ic.csv,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,../resultados/reporte_final/principal/tabla_04_p_nominal_holm.csv,resultados/reporte_final/principal/tabla_04_p_nominal_holm.csv,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,../resultados/reporte_final/principal/figuras/coeficientes_principales.png,resultados/reporte_final/principal/figuras/coeficientes_principales.png,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,../resultados/reporte_final/principal/tabla_05_wald_conjunto.csv,resultados/reporte_final/principal/tabla_05_wald_conjunto.csv,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,../resultados/reporte_final/principal/tabla_06_ajuste_incremental.csv,resultados/reporte_final/principal/tabla_06_ajuste_incremental.csv,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,../resultados/reporte_final/principal/tabla_07_sensibilidad_EXC.csv,resultados/reporte_final/principal/tabla_07_sensibilidad_EXC.csv,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,../resultados/reporte_final/complementarios/estimacion/wald_complementarios.csv,resultados/reporte_final/complementarios/estimacion/wald_complementarios.csv,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,../resultados/reporte_final/principal/figuras/sensibilidad_umbrales.png,resultados/reporte_final/principal/figuras/sensibilidad_umbrales.png,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,../resultados/reporte_final/principal/figuras/sensibilidad_covarianzas.png,resultados/reporte_final/principal/figuras/sensibilidad_covarianzas.png,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,../resultados/reporte_final/principal/figuras/residuos_EXC.png,resultados/reporte_final/principal/figuras/residuos_EXC.png,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,../resultados/reporte_final/principal/tabla_08_diagnosticos_residuales.csv,resultados/reporte_final/principal/tabla_08_diagnosticos_residuales.csv,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,../resultados/reporte_final/principal/figuras/dependencia_contemporanea.png,resultados/reporte_final/principal/figuras/dependencia_contemporanea.png,pendiente de transferencia privada; origen y hash comprobados
+docs/reporte_final.md,evidencia_reporte_final.md,docs/evidencia_reporte_final.md,disponible local
+docs/reporte_final.md,reproducibilidad_entrega_final.md,docs/reproducibilidad_entrega_final.md,disponible local
+docs/reporte_final.md,cierre_academico.md,docs/cierre_academico.md,disponible local
+docs/reporte_final.md,../lista_de_verificacion.md,lista_de_verificacion.md,disponible local
+docs/reporte_final.md,../resultados/reporte_final/,resultados/reporte_final,disponible local
+docs/reporte_final.md,../entornos/requirements-entrega-b3.txt,entornos/requirements-entrega-b3.txt,disponible local
+lista_de_verificacion.md,ficha_especificacion.md,ficha_especificacion.md,disponible local
+lista_de_verificacion.md,docs/especificacion_metodologica_final.html,docs/especificacion_metodologica_final.html,disponible local
+lista_de_verificacion.md,docs/cierre_entrega_estudiantes.md,docs/cierre_entrega_estudiantes.md,disponible local
+lista_de_verificacion.md,resultados/seleccion_b3_validacion.json,resultados/seleccion_b3_validacion.json,disponible local
+lista_de_verificacion.md,docs/diagnostico_conjunto_b3.md,docs/diagnostico_conjunto_b3.md,disponible local
+lista_de_verificacion.md,docs/estimacion_b3.md,docs/estimacion_b3.md,disponible local
+lista_de_verificacion.md,docs/reproducibilidad_entrega_final.md,docs/reproducibilidad_entrega_final.md,disponible local
+lista_de_verificacion.md,resultados/tabla_16_serie_continua_dst_ae.csv,resultados/tabla_16_serie_continua_dst_ae.csv,disponible local
+lista_de_verificacion.md,docs/seleccion_universo_b3.md,docs/seleccion_universo_b3.md,disponible local
+lista_de_verificacion.md,resultados/tabla_18_catalogo_episodios.csv,resultados/tabla_18_catalogo_episodios.csv,disponible local
+lista_de_verificacion.md,resultados/tabla_19_empresa_episodio_b3.csv,resultados/tabla_19_empresa_episodio_b3.csv,disponible local
+lista_de_verificacion.md,docs/bitacora_investigacion.md,docs/bitacora_investigacion.md,disponible local
+lista_de_verificacion.md,docs/investigacion_empresas_candidatas/investigacion_inicial/reference-verification.md,docs/investigacion_empresas_candidatas/investigacion_inicial/reference-verification.md,disponible local
+lista_de_verificacion.md,docs/cierre_entrega_estudiantes.md,docs/cierre_entrega_estudiantes.md,disponible local
+lista_de_verificacion.md,docs/evidencia_reporte_final.md,docs/evidencia_reporte_final.md,disponible local
+docs/cierre_entrega_estudiantes.md,../README.md,README.md,disponible local
+docs/cierre_entrega_estudiantes.md,reporte_final.md,docs/reporte_final.md,disponible local
+docs/cierre_entrega_estudiantes.md,../resultados/reporte_final/auditoria/integracion_estudiantil/cotejo_cifras.csv,resultados/reporte_final/auditoria/integracion_estudiantil/cotejo_cifras.csv,disponible local
+docs/cierre_entrega_estudiantes.md,evidencia_reporte_final.md,docs/evidencia_reporte_final.md,disponible local
+docs/cierre_entrega_estudiantes.md,../resultados/reporte_final/auditoria/integracion_estudiantil/inventario_lineas_con_cifras.csv,resultados/reporte_final/auditoria/integracion_estudiantil/inventario_lineas_con_cifras.csv,disponible local
+docs/cierre_entrega_estudiantes.md,fe_erratas_CTRL-2001-11-24.md,docs/fe_erratas_CTRL-2001-11-24.md,disponible local
+docs/cierre_entrega_estudiantes.md,../resultados/reporte_final/auditoria/integracion_estudiantil/rutas_verificadas.csv,resultados/reporte_final/auditoria/integracion_estudiantil/rutas_verificadas.csv,disponible local
+docs/cierre_entrega_estudiantes.md,../lista_de_verificacion.md,lista_de_verificacion.md,disponible local
+docs/cierre_entrega_estudiantes.md,../resultados/reporte_final/auditoria/integracion_estudiantil/consulta_visibilidad.json,resultados/reporte_final/auditoria/integracion_estudiantil/consulta_visibilidad.json,disponible local
+docs/cierre_entrega_estudiantes.md,cierre_academico.md#secuencia-exacta-de-incorporación-futura,docs/cierre_academico.md,disponible local
+docs/cierre_entrega_estudiantes.md,reproducibilidad_entrega_final.md,docs/reproducibilidad_entrega_final.md,disponible local
+docs/cierre_entrega_estudiantes.md,../resultados/reporte_final/auditoria/integracion_estudiantil/verificacion_final.json,resultados/reporte_final/auditoria/integracion_estudiantil/verificacion_final.json,disponible local
+docs/reproducibilidad_entrega_final.md,cierre_entrega_estudiantes.md,docs/cierre_entrega_estudiantes.md,disponible local
+docs/reproducibilidad_entrega_final.md,../README.md#reproducción-y-verificación,README.md,disponible local
+docs/reproducibilidad_entrega_final.md,fe_erratas_CTRL-2001-11-24.md,docs/fe_erratas_CTRL-2001-11-24.md,disponible local
+docs/reproducibilidad_entrega_final.md,preparacion_reporte_final.md,docs/preparacion_reporte_final.md,disponible local
+docs/reproducibilidad_entrega_final.md,cierre_academico.md,docs/cierre_academico.md,disponible local

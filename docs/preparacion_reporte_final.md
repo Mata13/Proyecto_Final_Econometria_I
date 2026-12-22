@@ -1,5 +1,7 @@
 # Preparación editorial y rutas de entrega
 
+> **Estado al 22 de diciembre de 2026:** se integraron los textos estudiantiles en `docs/reporte_final.md` y `README.md`, con las figuras editoriales de este plan. Véase el [cierre vigente](cierre_entrega_estudiantes.md). La descripción «no se crea todavía» que sigue corresponde al trabajo histórico del PR #6; las rutas financieras permanecen pendientes porque el origen sigue público.
+
 El destino reservado para el texto estudiantil es `docs/reporte_final.md`.
 No se crea todavía ese archivo ni se sustituye el README. Este documento es
 una guía técnica de integración. La rectificación obligatoria está en la

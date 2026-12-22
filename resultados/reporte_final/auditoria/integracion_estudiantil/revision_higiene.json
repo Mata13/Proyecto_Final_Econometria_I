@@ -1,0 +1,10 @@
+{
+  "alcance": "Patrones de alta confianza, archivos textuales de entrega y candidato permitido; sin imprimir valores ni leer bases de sesión. No es auditoría de todo el historial Git.",
+  "archivos_examinados": 499,
+  "coincidencias": [],
+  "financieros_protegidos_seguidos": [],
+  "reglas_venv_y_cache": [
+    ".venv-b3/pyvenv.cfg",
+    "datos/bursatiles/descargas_locales/.cache_yfinance/cookies.db"
+  ]
+}

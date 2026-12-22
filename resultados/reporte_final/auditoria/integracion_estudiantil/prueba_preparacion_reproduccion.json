@@ -1,0 +1,11 @@
+{
+  "originales_sinteticos_copiados": 56,
+  "fuente_preservada": true,
+  "procesados_retirados_solo_de_copia": true,
+  "cache_omitida": true,
+  "indice_copia_sin_procesados": true,
+  "commits_sinteticos": false,
+  "hash_discrepante_rechazado_antes_de_limpiar": true,
+  "destino_dentro_de_origen_rechazado": true,
+  "cuadernos_estimacion_o_descargas_ejecutados": false
+}

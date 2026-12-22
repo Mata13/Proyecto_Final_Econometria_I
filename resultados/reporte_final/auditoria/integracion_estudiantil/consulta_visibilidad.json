@@ -1,0 +1,42 @@
+{
+  "fecha_comprobacion": "2026-12-22",
+  "fuente": "GitHub get_repo autenticado",
+  "repositorio": "Mata13/Proyecto_Final_Econometria_I",
+  "respuesta": {
+    "id": "1486466500",
+    "name": "Proyecto_Final_Econometria_I",
+    "owner": {
+      "login": "Mata13",
+      "id": 36939966,
+      "type": "User",
+      "avatar_url": "https://avatars.githubusercontent.com/u/36939966?v=4",
+      "url": "https://api.github.com/users/Mata13"
+    },
+    "repository_full_name": "Mata13/Proyecto_Final_Econometria_I",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "pull": true,
+      "push": true,
+      "triage": true
+    },
+    "allow_auto_merge": null,
+    "allow_merge_commit": null,
+    "allow_rebase_merge": null,
+    "allow_squash_merge": null,
+    "allow_update_branch": null,
+    "clone_url": "https://github.com/Mata13/Proyecto_Final_Econometria_I.git",
+    "size": 34289,
+    "default_branch": "master",
+    "git_commits_url": "https://api.github.com/repos/Mata13/Proyecto_Final_Econometria_I/git/commits{/sha}",
+    "git_refs_url": "https://api.github.com/repos/Mata13/Proyecto_Final_Econometria_I/git/refs{/sha}",
+    "git_url": "git://github.com/Mata13/Proyecto_Final_Econometria_I.git",
+    "master_branch": null,
+    "visibility": "public",
+    "archived": false,
+    "is_code_search_indexed": null
+  },
+  "incorporacion_financiera_autorizada_condicional": true,
+  "condicion_cumplida": false,
+  "transferencia_realizada": false
+}

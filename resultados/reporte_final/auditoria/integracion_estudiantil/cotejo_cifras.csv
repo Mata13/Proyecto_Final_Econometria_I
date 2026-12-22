@@ -1,0 +1,192 @@
+afirmacion,reportado,valor_fuente,fuente,decimales,estado
+Tabla 1 PEG N,7185,7185,resultados/financiero/cobertura_b3.csv,,coincide
+Tabla 1 PEG primer cierre,1998-01-02,1998-01-02,resultados/financiero/intervalos_elegibles_b3.csv,,coincide
+Tabla 1 IRDM N,4234,4234,resultados/financiero/cobertura_b3.csv,,coincide
+Tabla 1 IRDM primer cierre,2009-09-29,2009-09-29,resultados/financiero/intervalos_elegibles_b3.csv,,coincide
+Tabla 1 GSAT N,4964,4964,resultados/financiero/cobertura_b3.csv,,coincide
+Tabla 1 GSAT primer cierre,2006-11-02,2006-11-02,resultados/financiero/intervalos_elegibles_b3.csv,,coincide
+Tabla 1 DE N,7185,7185,resultados/financiero/cobertura_b3.csv,,coincide
+Tabla 1 DE primer cierre,1998-01-02,1998-01-02,resultados/financiero/intervalos_elegibles_b3.csv,,coincide
+Tabla 1 HAL N,7185,7185,resultados/financiero/cobertura_b3.csv,,coincide
+Tabla 1 HAL primer cierre,1998-01-02,1998-01-02,resultados/financiero/intervalos_elegibles_b3.csv,,coincide
+Tabla 1 SLB N,7185,7185,resultados/financiero/cobertura_b3.csv,,coincide
+Tabla 1 SLB primer cierre,1998-01-02,1998-01-02,resultados/financiero/intervalos_elegibles_b3.csv,,coincide
+Tabla 1 RTX N,972,972,resultados/financiero/cobertura_b3.csv,,coincide
+Tabla 1 RTX primer cierre,2022-09-14,2022-09-14,resultados/financiero/intervalos_elegibles_b3.csv,,coincide
+Tabla 1 EXC N,1125,1125,resultados/financiero/cobertura_b3.csv,,coincide
+Tabla 1 EXC primer cierre,2022-02-03,2022-02-03,resultados/financiero/intervalos_elegibles_b3.csv,,coincide
+Tabla 1 TRMB N,7185,7185,resultados/financiero/cobertura_b3.csv,,coincide
+Tabla 1 TRMB primer cierre,1998-01-02,1998-01-02,resultados/financiero/intervalos_elegibles_b3.csv,,coincide
+Tabla 3 DE gamma_D,0.2495,0.24945477200549124,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 DE gamma_D ic95_inferior_marginal,−0.0254,-0.025393217092750248,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 DE gamma_D ic95_superior_marginal,0.5243,0.52430276110373275,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 DE gamma_A,−0.0170,-0.016954900508779912,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 DE gamma_A ic95_inferior_marginal,−0.0559,-0.055878026843140888,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 DE gamma_A ic95_superior_marginal,0.0220,0.021968225825581066,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 EXC gamma_D,0.5202,0.52020143516743156,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 EXC gamma_D ic95_inferior_marginal,0.1728,0.17276650209112965,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 EXC gamma_D ic95_superior_marginal,0.8676,0.86763636824373347,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 EXC gamma_A,−0.0420,-0.042035000725216445,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 EXC gamma_A ic95_inferior_marginal,−0.1150,-0.11504733982684891,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 EXC gamma_A ic95_superior_marginal,0.0310,0.030977338376416017,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 GSAT gamma_D,−0.6323,-0.63232999406503088,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 GSAT gamma_D ic95_inferior_marginal,−2.0993,-2.099296299127194,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 GSAT gamma_D ic95_superior_marginal,0.8346,0.8346363109971322,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 GSAT gamma_A,0.1112,0.11116672617200027,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 GSAT gamma_A ic95_inferior_marginal,−0.1133,-0.11325227227614262,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 GSAT gamma_A ic95_superior_marginal,0.3356,0.33558572462014313,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 HAL gamma_D,−0.2579,-0.25790414628484687,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 HAL gamma_D ic95_inferior_marginal,−0.6864,-0.686390108353787,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 HAL gamma_D ic95_superior_marginal,0.1706,0.17058181578409326,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 HAL gamma_A,0.0132,0.013234862242230526,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 HAL gamma_A ic95_inferior_marginal,−0.0564,-0.056440421826316478,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 HAL gamma_A ic95_superior_marginal,0.0829,0.082910146310777533,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 IRDM gamma_D,0.2139,0.2139190571978514,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 IRDM gamma_D ic95_inferior_marginal,−0.5966,-0.59661239960449164,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 IRDM gamma_D ic95_superior_marginal,1.0245,1.0244505140001945,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 IRDM gamma_A,−0.0469,-0.046856847030770178,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 IRDM gamma_A ic95_inferior_marginal,−0.1712,-0.1711939986662965,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 IRDM gamma_A ic95_superior_marginal,0.0775,0.077480304604756162,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 PEG gamma_D,−0.1068,-0.10676187100095794,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 PEG gamma_D ic95_inferior_marginal,−0.3764,-0.37635983071709733,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 PEG gamma_D ic95_superior_marginal,0.1628,0.16283608871518143,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 PEG gamma_A,−0.0023,-0.0022666774860491596,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 PEG gamma_A ic95_inferior_marginal,−0.0366,-0.036637528963209993,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 PEG gamma_A ic95_superior_marginal,0.0321,0.032104173991111672,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 RTX gamma_D,−0.3076,-0.30758533011758571,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 RTX gamma_D ic95_inferior_marginal,−0.6822,-0.68222864781207693,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 RTX gamma_D ic95_superior_marginal,0.0671,0.067057987576905509,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 RTX gamma_A,0.0198,0.019783297210021134,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 RTX gamma_A ic95_inferior_marginal,−0.0593,-0.059271698110707025,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 RTX gamma_A ic95_superior_marginal,0.0988,0.098838292530749286,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 SLB gamma_D,−0.2790,-0.27902161315089147,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 SLB gamma_D ic95_inferior_marginal,−0.5840,-0.58398926612249347,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 SLB gamma_D ic95_superior_marginal,0.0259,0.025946039820710587,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 SLB gamma_A,0.0086,0.0086345155027313329,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 SLB gamma_A ic95_inferior_marginal,−0.0447,-0.044720527131321082,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 SLB gamma_A ic95_superior_marginal,0.0620,0.061989558136783744,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 TRMB gamma_D,0.0085,0.0085309048595995796,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 TRMB gamma_D ic95_inferior_marginal,−0.6156,-0.61562489699750544,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 TRMB gamma_D ic95_superior_marginal,0.6327,0.63268670671670468,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 TRMB gamma_A,0.0897,0.089681892191131651,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 TRMB gamma_A ic95_inferior_marginal,−0.0408,-0.040773925288614316,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 3 TRMB gamma_A ic95_superior_marginal,0.2201,0.22013770967087762,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Tabla 4 DE wald,3.169,3.1688523250523057,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,3,coincide
+Tabla 4 DE p_original,0.2051,0.20506543359069801,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 4 DE p_holm,1.0000,1,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 4 EXC wald,12.943,12.942839822854811,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,3,coincide
+Tabla 4 EXC p_original,0.00155,0.0015470275306009686,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,5,coincide
+Tabla 4 EXC p_holm,0.01392,0.013923247775408718,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,5,coincide
+Tabla 4 GSAT wald,1.043,1.0425170663078362,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,3,coincide
+Tabla 4 GSAT p_original,0.5938,0.59377279478467337,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 4 GSAT p_holm,1.0000,1,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 4 HAL wald,1.422,1.4223810194269109,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,3,coincide
+Tabla 4 HAL p_original,0.4911,0.49105923853705336,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 4 HAL p_holm,1.0000,1,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 4 IRDM wald,0.551,0.5512185544974445,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,3,coincide
+Tabla 4 IRDM p_original,0.7591,0.75910947416660846,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 4 IRDM p_holm,1.0000,1,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 4 PEG wald,0.846,0.84570477250335796,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,3,coincide
+Tabla 4 PEG p_original,0.6552,0.65517533886165835,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 4 PEG p_holm,1.0000,1,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 4 RTX wald,3.420,3.4200378127193307,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,3,coincide
+Tabla 4 RTX p_original,0.1809,0.18086237313572079,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 4 RTX p_holm,1.0000,1,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 4 SLB wald,3.527,3.5268374784489831,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,3,coincide
+Tabla 4 SLB p_original,0.1715,0.17145769156503612,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 4 SLB p_holm,1.0000,1,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 4 TRMB wald,1.817,1.8171156209816537,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,3,coincide
+Tabla 4 TRMB p_original,0.4031,0.40310515905523103,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 4 TRMB p_holm,1.0000,1,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,4,coincide
+Tabla 5 D100_A1000 gamma_D,0.5202,0.52020143516743156,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_todos.csv,4,coincide
+Tabla 5 D100_A1000 gamma_A,−0.0420,-0.042035000725216445,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_todos.csv,4,coincide
+Tabla 5 D100_A1000 p Wald,0.00155,0.0015470275306009686,datos/bursatiles/procesados_locales/estimacion_b3/wald_complementarios.csv,5,coincide
+Tabla 5 D50_A1000 gamma_D,0.0567,0.056738613785756162,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_todos.csv,4,coincide
+Tabla 5 D50_A1000 gamma_A,−0.0042,-0.004193474041890053,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_todos.csv,4,coincide
+Tabla 5 D50_A1000 p Wald,0.94560,0.94559503170322823,datos/bursatiles/procesados_locales/estimacion_b3/wald_complementarios.csv,5,coincide
+Tabla 5 D200_A1000 gamma_D,0.8306,0.83055516907961502,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_todos.csv,4,coincide
+Tabla 5 D200_A1000 gamma_A,−0.0193,-0.019325514386317851,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_todos.csv,4,coincide
+Tabla 5 D200_A1000 p Wald,< 0.00001,1.6976457617049683e-09,datos/bursatiles/procesados_locales/estimacion_b3/wald_complementarios.csv,5,coincide
+Tabla 5 D100_A500 gamma_D,0.4794,0.47943846889287545,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_todos.csv,4,coincide
+Tabla 5 D100_A500 gamma_A,−0.0202,-0.020188245718173597,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_todos.csv,4,coincide
+Tabla 5 D100_A500 p Wald,0.00088,0.00088021589742706414,datos/bursatiles/procesados_locales/estimacion_b3/wald_complementarios.csv,5,coincide
+Tabla 5 D100_A1500 gamma_D,0.3788,0.37876528424075001,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_todos.csv,4,coincide
+Tabla 5 D100_A1500 gamma_A,−0.0224,-0.022396470314206756,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_todos.csv,4,coincide
+Tabla 5 D100_A1500 p Wald,0.00375,0.0037483724937619925,datos/bursatiles/procesados_locales/estimacion_b3/wald_complementarios.csv,5,coincide
+Tabla 2 ninguno,6583,6583,resultados/fisica_b3/definitivo/tabla_b3d_04_regimenes_nueve_combinaciones.csv,,coincide
+Tabla 2 porcentaje ninguno,91.62,91.6214335421016,resultados/fisica_b3/definitivo/tabla_b3d_04_regimenes_nueve_combinaciones.csv,2,coincide
+Tabla 2 solo_dst,44,44,resultados/fisica_b3/definitivo/tabla_b3d_04_regimenes_nueve_combinaciones.csv,,coincide
+Tabla 2 porcentaje solo_dst,0.61,0.6123869171885873,resultados/fisica_b3/definitivo/tabla_b3d_04_regimenes_nueve_combinaciones.csv,2,coincide
+Tabla 2 solo_ae,428,428,resultados/fisica_b3/definitivo/tabla_b3d_04_regimenes_nueve_combinaciones.csv,,coincide
+Tabla 2 porcentaje solo_ae,5.96,5.9568545581071675,resultados/fisica_b3/definitivo/tabla_b3d_04_regimenes_nueve_combinaciones.csv,2,coincide
+Tabla 2 ambos,130,130,resultados/fisica_b3/definitivo/tabla_b3d_04_regimenes_nueve_combinaciones.csv,,coincide
+Tabla 2 porcentaje ambos,1.81,1.8093249826026443,resultados/fisica_b3/definitivo/tabla_b3d_04_regimenes_nueve_combinaciones.csv,2,coincide
+N total,47220,47220,datos/bursatiles/procesados_locales/estimacion_b3/muestra_modelos.csv,,coincide
+Especificaciones,72,72,datos/bursatiles/procesados_locales/estimacion_b3/muestra_modelos.csv,,coincide
+Intervalos únicos,7185,7185,resultados/fisica_b3/definitivo/tabla_b3d_04_regimenes_nueve_combinaciones.csv,,coincide
+Tamaño familia individuales,18,18,datos/bursatiles/procesados_locales/estimacion_b3/contrastes_fisicos_holm.csv,,coincide
+Rechazos individuales,0,0,datos/bursatiles/procesados_locales/estimacion_b3/contrastes_fisicos_holm.csv,,coincide
+Tamaño familia conjuntos,9,9,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,,coincide
+Rechazos conjuntos,1,1,datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv,,coincide
+EXC repetición README/reporte estimacion,0.5202,0.52020143516743156,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+EXC repetición README/reporte ic95_inferior_marginal,0.1728,0.17276650209112965,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+EXC repetición README/reporte ic95_superior_marginal,0.8676,0.86763636824373347,datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv,4,coincide
+Incremento R2 pp EXC,0.210,0.21027388497990573,resultados/entrega_final_local/principal/tabla_06_ajuste_incremental.csv,3,coincide
+Incremento R2 pp TRMB,0.073,0.07297560562854466,resultados/entrega_final_local/principal/tabla_06_ajuste_incremental.csv,3,coincide
+Incremento R2 pp RTX,0.068,0.06792377908765301,resultados/entrega_final_local/principal/tabla_06_ajuste_incremental.csv,3,coincide
+EXC Wald D100_A1000 HC1,0.00341,0.0034119895507565747,datos/bursatiles/procesados_locales/estimacion_b3/wald_complementarios.csv,5,coincide
+EXC Wald D100_A1000 HAC10,0.00121,0.0012110758829294668,datos/bursatiles/procesados_locales/estimacion_b3/wald_complementarios.csv,5,coincide
+EXC Wald D100_A1000 HAC20,0.00100,0.00099827045922360022,datos/bursatiles/procesados_locales/estimacion_b3/wald_complementarios.csv,5,coincide
+EXC Wald D50_A1000 HAC5,0.94560,0.94559503170322823,datos/bursatiles/procesados_locales/estimacion_b3/wald_complementarios.csv,5,coincide
+EXC exclusión gamma_D mínimo,0.4947,0.49470765091589686,datos/bursatiles/procesados_locales/estimacion_b3/exclusiones_bloques.csv,4,coincide
+EXC exclusión gamma_D máximo,0.5680,0.5679723841041382,datos/bursatiles/procesados_locales/estimacion_b3/exclusiones_bloques.csv,4,coincide
+EXC exclusión gamma_A mínimo,−0.0634,-0.06335875107692039,datos/bursatiles/procesados_locales/estimacion_b3/exclusiones_bloques.csv,4,coincide
+EXC exclusión gamma_A máximo,−0.0318,-0.031844037243781674,datos/bursatiles/procesados_locales/estimacion_b3/exclusiones_bloques.csv,4,coincide
+Gammas con cambio de signo,7,7,datos/bursatiles/procesados_locales/estimacion_b3/estabilidad.csv,,coincide
+Rechazos residuales Jarque_Bera,9,9,datos/bursatiles/procesados_locales/estimacion_b3/pruebas_residuos.csv,,coincide
+Rechazos residuales Koenker_BP,4,4,datos/bursatiles/procesados_locales/estimacion_b3/pruebas_residuos.csv,,coincide
+Rechazos residuales BG5,4,4,datos/bursatiles/procesados_locales/estimacion_b3/pruebas_residuos.csv,,coincide
+Rechazos residuales ARCH5,8,8,datos/bursatiles/procesados_locales/estimacion_b3/pruebas_residuos.csv,,coincide
+Correlación residuos HAL/SLB,0.704,0.70385595159290837,datos/bursatiles/procesados_locales/estimacion_b3/dependencia_contemporanea.csv,3,coincide
+Reproducción histórica productos_comparados,97,97,resultados/entrega_final_local/reproduccion_certificada/ejecucion.json,,coincide
+Reproducción histórica iguales_sha256,96,96,resultados/entrega_final_local/reproduccion_certificada/ejecucion.json,,coincide
+Pruebas históricas aprobadas,102,102,resultados/entrega_final_local/reproduccion_certificada/continuacion_pruebas.log,,coincide
+Máximo QR/SVD,9.99e-15,9.992007221626409e-15,resultados/entrega_final_local/auditoria/verificacion_independiente.json,17,coincide
+Máximo HAC independiente,1.55e-15,1.5543122344752192e-15,resultados/entrega_final_local/auditoria/verificacion_independiente.json,17,coincide
+Dst horas_en_archivos,250560,250560,resultados/tabla_16_serie_continua_dst_ae.csv,,coincide
+Dst horas_que_faltan,0,0,resultados/tabla_16_serie_continua_dst_ae.csv,,coincide
+Dst horas_duplicadas,0,0,resultados/tabla_16_serie_continua_dst_ae.csv,,coincide
+Dst horas_con_codigo_de_faltante,0,0,resultados/tabla_16_serie_continua_dst_ae.csv,,coincide
+Dst fin UTC,2026-08-01 23:00:00,2026-08-01 23:00:00,resultados/tabla_16_serie_continua_dst_ae.csv,,coincide
+AE horas_en_archivos,250560,250560,resultados/tabla_16_serie_continua_dst_ae.csv,,coincide
+AE horas_que_faltan,0,0,resultados/tabla_16_serie_continua_dst_ae.csv,,coincide
+AE horas_duplicadas,0,0,resultados/tabla_16_serie_continua_dst_ae.csv,,coincide
+AE horas_con_codigo_de_faltante,0,0,resultados/tabla_16_serie_continua_dst_ae.csv,,coincide
+AE fin UTC,2026-08-01 23:00:00,2026-08-01 23:00:00,resultados/tabla_16_serie_continua_dst_ae.csv,,coincide
+EV-2024-GAN Dst/AE,-406/1966,-406/1966,resultados/tabla_07_resumen_omni_eventos.csv,0,coincide
+EV-2022-02 Dst/AE,-66/1175,-66/1175,resultados/tabla_07_resumen_omni_eventos.csv,0,coincide
+EV-1989-03 Dst/AE,-589/1884,-589/1884,resultados/tabla_07_resumen_omni_eventos.csv,0,coincide
+Pearson intensidades,0.70,0.7017860046234837,resultados/fisica_b3/definitivo/tabla_b3d_08_correlaciones_regresores.csv,2,coincide
+Diseños completos,81,81,datos/bursatiles/procesados_locales/conjunta_b3/diseno.csv,,coincide
+Leverage previo RTX,0.39,0.38712281370128154,datos/bursatiles/procesados_locales/conjunta_b3/diseno.csv,2,coincide
+Top3 % Z2 RTX z_dst,72,71.95744380590988,datos/bursatiles/procesados_locales/conjunta_b3/concentracion.csv,0,coincide
+Intervalos Dst RTX,35,35,datos/bursatiles/procesados_locales/conjunta_b3/concentracion.csv,,coincide
+Bloques Dst RTX,26,26,datos/bursatiles/procesados_locales/conjunta_b3/concentracion.csv,,coincide
+Top3 % Z2 RTX z_ae,53,52.90927322666433,datos/bursatiles/procesados_locales/conjunta_b3/concentracion.csv,0,coincide
+Leverage previo EXC,0.39,0.38533126200939793,datos/bursatiles/procesados_locales/conjunta_b3/diseno.csv,2,coincide
+Top3 % Z2 EXC z_dst,72,71.95744380590988,datos/bursatiles/procesados_locales/conjunta_b3/concentracion.csv,0,coincide
+Intervalos Dst EXC,35,35,datos/bursatiles/procesados_locales/conjunta_b3/concentracion.csv,,coincide
+Bloques Dst EXC,26,26,datos/bursatiles/procesados_locales/conjunta_b3/concentracion.csv,,coincide
+Top3 % Z2 EXC z_ae,50,50.16163027349172,datos/bursatiles/procesados_locales/conjunta_b3/concentracion.csv,0,coincide
+Bloques calendario dst,120,120,resultados/fisica_b3/definitivo/tabla_b3d_06_bloques_activacion.csv,,coincide
+Bloques calendario ae,422,422,resultados/fisica_b3/definitivo/tabla_b3d_06_bloques_activacion.csv,,coincide
+Cobertura documental Dst 50,19,19,resultados/fisica_b3/definitivo/tabla_b3d_11_episodios_representados_por_umbral.csv,,coincide
+Cobertura documental Dst 100,18,18,resultados/fisica_b3/definitivo/tabla_b3d_11_episodios_representados_por_umbral.csv,,coincide
+Cobertura documental Dst 200,17,17,resultados/fisica_b3/definitivo/tabla_b3d_11_episodios_representados_por_umbral.csv,,coincide
+Cobertura documental AE 500,19,19,resultados/fisica_b3/definitivo/tabla_b3d_11_episodios_representados_por_umbral.csv,,coincide
+Cobertura documental AE 1000,19,19,resultados/fisica_b3/definitivo/tabla_b3d_11_episodios_representados_por_umbral.csv,,coincide
+Cobertura documental AE 1500,14,14,resultados/fisica_b3/definitivo/tabla_b3d_11_episodios_representados_por_umbral.csv,,coincide
+Vínculos cubiertos,82,82,resultados/tabla_19_empresa_episodio_b3.csv,,coincide
+Episodios únicos cubiertos,19,19,resultados/tabla_19_empresa_episodio_b3.csv,,coincide
+Candidatos,28,28,docs/investigacion_empresas_candidatas/empresas_candidatas.csv,,coincide
+Registros documentales complementarios,46,46,docs/investigacion_empresas_candidatas/investigacion_complementaria/afectaciones_geomagneticas.csv,,coincide
