@@ -547,7 +547,7 @@ def ejecutar(destino=LOCAL):
     _, _, final = verificar_previo()
     fuentes = [Path(__file__), RAIZ/"codigo/estimacion_b3.py", RAIZ/"codigo/diagnosticos_estimacion_b3.py",
                RAIZ/"codigo/validar_estimacion_b3.py", RAIZ/"codigo/test_estimacion_b3.py",
-               RAIZ/"codigo/06_estimacion_b3.ipynb", RAIZ/"requirements-estimacion-b3.txt",
+               RAIZ/"codigo/06_estimacion_b3.ipynb", RAIZ/"entornos/requirements-estimacion-b3.txt",
                RAIZ/"docs/estimacion_b3.md", BASE, LOCAL/"cierre_previo.json",
                LOCAL/"bloques_preseleccionados.csv"]
     productos = inventariar_productos(out, rutas_productos)

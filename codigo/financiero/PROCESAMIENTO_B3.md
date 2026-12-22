@@ -14,7 +14,7 @@ python3 -m unittest discover -s codigo/financiero -p 'test_*.py' -v
 
 El segundo comando ejecuta el notebook y regenera sus siete tablas y siete figuras. Para generar sólo las tablas, usar `python3 -m codigo.financiero.diagnostico_financiero`. Importar los módulos no escribe ni consulta la red. El procesamiento no requiere yfinance ni una conexión: reutiliza el lector de originales, que importa yfinance únicamente dentro de la función de adquisición que aquí nunca se invoca.
 
-Entorno comprobado: Python 3.10.12; versiones en [requirements-procesamiento.txt](requirements-procesamiento.txt) y en el manifiesto de ejecución. Se separan de `requirements.txt` para conservar las dependencias y el entorno de la línea física. No se instalaron paquetes. La auditoría anterior usó exchange_calendars 4.13.1; esta ejecución emplea **4.5.3**, disponible localmente, con excepciones explícitas versionadas. Cambiar versiones requiere revisar el calendario, las pruebas y las huellas de productos; no se presume equivalencia de resultados.
+Entorno comprobado: Python 3.10.12; versiones en [requirements-procesamiento.txt](../../entornos/requirements-procesamiento.txt) y en el manifiesto de ejecución. Se separan del [entorno físico histórico](../../entornos/requirements-fisico-historico.txt) para conservar las dependencias y el entorno de la línea física. No se instalaron paquetes. La auditoría anterior usó exchange_calendars 4.13.1; esta ejecución emplea **4.5.3**, disponible localmente, con excepciones explícitas versionadas. Cambiar versiones requiere revisar el calendario, las pruebas y las huellas de productos; no se presume equivalencia de resultados.
 
 ## Módulos
 

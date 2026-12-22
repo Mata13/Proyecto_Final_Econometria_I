@@ -10,7 +10,7 @@ python3 -m codigo.financiero.ejecutar_notebook
 python3 -m unittest discover -s codigo/financiero -p 'test_*.py' -v
 ```
 
-Contrato para Claude: [`resultados/financiero/intervalos_elegibles_b3.csv`](../../resultados/financiero/intervalos_elegibles_b3.csv), con exactamente las cuatro columnas acordadas y sin precios/rendimientos. La base financiera, tablas, figuras y notebook ejecutado se guardan en **`datos/bursatiles/procesados_locales/`**, excluida de Git. La [plantilla del notebook](04_diagnostico_financiero_b3.ipynb) se versiona sin salidas. No se descargan series ni se estima B3. Dependencias propias: [requirements-procesamiento.txt](requirements-procesamiento.txt), sin alterar el entorno físico.
+Tabla de intervalos para la agregación física: [`resultados/financiero/intervalos_elegibles_b3.csv`](../../resultados/financiero/intervalos_elegibles_b3.csv), con exactamente las cuatro columnas acordadas y sin precios/rendimientos. La base financiera, tablas, figuras y notebook ejecutado se guardan en **`datos/bursatiles/procesados_locales/`**, excluida de Git. La [plantilla del notebook](04_diagnostico_financiero_b3.ipynb) se versiona sin salidas. No se descargan series ni se estima B3. Dependencias propias: [requirements-procesamiento.txt](../../entornos/requirements-procesamiento.txt), sin alterar el entorno físico.
 
 **Las referencias a procesamiento pendiente que siguen describen el estado anterior a esta implementación.** La sincronización física, umbrales definitivos, estimación y diagnósticos de residuos siguen pendientes.
 

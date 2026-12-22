@@ -1,6 +1,6 @@
 # Productos preparados para la entrega
 
-> **Estado al 22 de diciembre de 2026:** [reporte estudiantil](../docs/reporte_final.md) y README integrados para revisión; [comprobaciones y pendientes vigentes](../docs/cierre_entrega_estudiantes.md). La colección financiera sigue local porque GitHub confirma origen público. El texto siguiente conserva la preparación histórica del PR #5/#6.
+> **Estado al 22 de diciembre de 2026:** la colección está en [reporte_final/](reporte_final/): `principal/` contiene las tablas y figuras del [reporte](../docs/reporte_final.md) y `complementarios/`, el resto. El texto siguiente conserva la preparación histórica, cuando el repositorio aún era público.
 
 > **Cierre académico:** [fe de erratas](../docs/fe_erratas_CTRL-2001-11-24.md), [mapa y figuras](../docs/preparacion_reporte_final.md) y [validación técnica](../docs/cierre_academico.md). El catálogo y los productos originales se conservan; las nuevas figuras están en `resultados/reporte_final/figuras/`. La colección financiera sigue ignorada y local.
 

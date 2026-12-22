@@ -366,8 +366,8 @@ def empaquetar():
         copiar(p,q)
     for carpeta in [Path('datos/bursatiles/descargas_locales'),FIN]:
         shutil.copytree(RAIZ/carpeta,destino/carpeta,dirs_exist_ok=True,symlinks=False,copy_function=copiar)
-    copiar(RAIZ/'requirements.txt',destino/'entornos/requirements-fisico-historico.txt')
-    copiar(RAIZ/'entornos/requirements-entrega-b3.txt',destino/'requirements.txt')
+    copiar(RAIZ/'entornos/requirements-fisico-historico.txt',destino/'entornos/requirements-fisico-historico.txt')
+    copiar(RAIZ/'requirements.txt',destino/'requirements.txt')
     reporte=destino/'resultados/reporte_final'
     for carpeta in ['principal','complementarios','auditoria']:
         shutil.copytree(SALIDA/carpeta,reporte/carpeta,dirs_exist_ok=True,copy_function=copiar)
@@ -396,7 +396,7 @@ def empaquetar():
     guardar(SALIDA/'manifiesto_paquete_privado.json',{'ruta':str(destino),'archivos_sha256':productos,
         'incluye_git':False,'README_final_redactado':False,'publicado':False,
         'deduplicacion':'Enlaces físicos exclusivamente entre copias internas del candidato; sin enlaces al árbol original',
-        'requirements_default':'entornos/requirements-entrega-b3.txt',
+        'requirements_default':'requirements.txt',
         'requirements_historico_preservado':'entornos/requirements-fisico-historico.txt'})
     return len(productos)
 

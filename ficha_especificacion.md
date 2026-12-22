@@ -1,6 +1,6 @@
 # Ficha de especificación
 
-> **Estado documental, 22 de diciembre de 2026:** [reporte](docs/reporte_final.md) y README integrados para revisión estudiantil. La especificación y sus decisiones previas se conservan; [cierre y comprobaciones vigentes](docs/cierre_entrega_estudiantes.md). No se reestima B3.
+> El [reporte académico](docs/reporte_final.md) presenta los resultados de esta especificación. En esta ficha, «B3» es el identificador interno del modelo por regímenes, y una clave como «D100/A1000» indica los umbrales en nT de Dst y AE.
 
 Proyecto final de Econometría I (Facultad de Ciencias, UNAM, 2027-I). Conserva los siete apartados del formato de `Clase_15_CodigoAsistidoPorIA/01_Escribir_con_especificacion/ficha_especificacion.md`.
 
