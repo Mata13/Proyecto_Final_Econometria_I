@@ -6,6 +6,7 @@ si no se dispone de su entorno, se registra esa limitación y no se certifica el
 flujo histórico completo. El flujo definitivo se contrasta archivo por archivo.
 """
 import argparse
+import csv
 import hashlib
 import json
 import os
@@ -29,6 +30,51 @@ def sha(p):
 def guardar(p, valor):
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(valor, ensure_ascii=False, indent=2, allow_nan=False)+'\n')
+
+
+def preparar_originales_copia(destino):
+    """Prepara sólo una copia recién clonada; nunca modifica el árbol fuente.
+
+    El plan del PR #6 es una lista cerrada de originales CSV/JSON, sin cachés.
+    Un clon privado puede heredar procesados: se retiran sólo en la copia.
+    """
+    destino = destino.resolve()
+    if destino == RAIZ or destino.is_relative_to(RAIZ):
+        raise ValueError('La copia de prueba debe quedar fuera del repositorio')
+    prefijo = 'datos/bursatiles/descargas_locales/'
+    with (RAIZ/'resultados/reporte_final/archivos_transferibles_privados.csv').open() as f:
+        fuentes = [x for x in csv.DictReader(f) if x['ruta_candidato'].startswith(prefijo)]
+    for x in fuentes:
+        rel = Path(x['ruta_candidato'])
+        assert rel.parts[:3] == ('datos', 'bursatiles', 'descargas_locales')
+        assert '..' not in rel.parts and not any(a.startswith('.') for a in rel.parts)
+        assert rel.suffix in {'.csv', '.json'}
+        assert sha(RAIZ/rel) == x['sha256_candidato'], f'Original discrepante: {rel}'
+    rutas = [Path(x['ruta_candidato']) for x in fuentes]
+    assert len(set(rutas)) == 56 and len(rutas) == 56, 'Se requieren los 56 originales autorizados'
+    assert sum(p.suffix == '.csv' for p in rutas) == 28
+    assert {p.with_suffix('') for p in rutas if p.suffix == '.csv'} == {
+        p.with_suffix('') for p in rutas if p.suffix == '.json'}
+    retirados = {str(p.relative_to(destino)): sha(p)
+                 for p in sorted((destino/LOCAL).rglob('*')) if p.is_file()}
+    # Los validadores heredados exigen procesados ignorados. Retirar su
+    # seguimiento sólo del índice de la copia; el índice fuente no se toca.
+    if (destino/'.git').exists():
+        subprocess.run(['git', 'rm', '-r', '--cached', '--ignore-unmatch', '--', str(LOCAL)],
+                       cwd=destino, check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    for carpeta in [destino/LOCAL, destino/prefijo]:
+        if carpeta.exists():
+            shutil.rmtree(carpeta)
+    copiados = {}
+    for x in fuentes:
+        rel = Path(x['ruta_candidato'])
+        q = destino/rel
+        q.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(RAIZ/rel, q)
+        assert sha(q) == x['sha256_candidato']
+        copiados[str(rel)] = sha(q)
+    assert not (destino/LOCAL).exists(), 'Derivados locales presentes antes de ejecutar'
+    return copiados, retirados
 
 
 def notebook(origen, destino, raiz):
@@ -152,7 +198,9 @@ def ejecutar(destino, salida):
     if destino.is_relative_to(RAIZ):
         raise ValueError('La copia limpia debe quedar fuera del repositorio de origen')
     inicio = time.monotonic()
-    salida.mkdir(parents=True, exist_ok=True)
+    if salida.exists():
+        raise ValueError('La carpeta de salida debe ser nueva; no se sobrescriben comprobantes')
+    salida.mkdir(parents=True)
     estado = {'inicio_utc': datetime.now(timezone.utc).isoformat(), 'copia': str(destino),
               'python': platform.python_version(), 'ejecutable': sys.executable,
               'versiones': {p: version(p) for p in ['numpy', 'pandas', 'scipy', 'matplotlib',
@@ -181,21 +229,15 @@ def ejecutar(destino, salida):
         return r.returncode == 0
 
     try:
-        correr('clon_local', ['git', 'clone', '--no-hardlinks', '--branch', 'master', str(RAIZ), str(destino)])
+        revision = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=RAIZ, text=True).strip()
+        correr('clon_local', ['git', 'clone', '--no-hardlinks', '--no-checkout', str(RAIZ), str(destino)])
+        correr('revision_origen', ['git', 'checkout', '--detach', revision])
         estado['commit'] = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=destino, text=True).strip()
-        # Se incorpora únicamente el ejecutor nuevo, aún sin commit.
+        # Conserva la versión del ejecutor invocada desde el árbol fuente.
         shutil.copy2(Path(__file__), destino/'codigo/reproducir_entrega_final.py')
-        fuentes = sorted((RAIZ/'datos/bursatiles/descargas_locales').rglob('*'))
-        estado['originales_copiados_sha256'] = {}
-        for p in fuentes:
-            if p.is_file():
-                rel = p.relative_to(RAIZ)
-                q = destino/rel
-                q.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copy2(p, q)
-                assert sha(p) == sha(q)
-                estado['originales_copiados_sha256'][str(rel)] = sha(q)
-        assert not (destino/LOCAL).exists(), 'Derivados locales presentes antes de ejecutar'
+        originales, retirados = preparar_originales_copia(destino)
+        estado['originales_copiados_sha256'] = originales
+        estado['derivados_retirados_solo_de_copia_sha256'] = retirados
         estado['sin_derivados_financieros_al_inicio'] = True
         # Elimina todo producto definitivo heredado de Git. Conserva los
         # provisionales históricos sólo para el contraste que exige conjunta_b3.

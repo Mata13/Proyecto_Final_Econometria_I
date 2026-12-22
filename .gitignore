@@ -25,6 +25,7 @@ __pycache__/
 
 # Entornos virtuales
 .venv/
+.venv-*/
 venv/
 env/
 
@@ -67,6 +68,7 @@ credentials*.json
 */bert-base-uncased/
 */facebook/
 .cache/
+.cache_yfinance/
 
 # Diagnóstico financiero: cachés locales, nunca series para redistribuir
 /datos/bursatiles/.cache/

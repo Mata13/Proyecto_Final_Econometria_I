@@ -1,5 +1,7 @@
 # Cierre técnico para integración académica
 
+> **Actualización de estado, 22 de diciembre de 2026:** el [cierre estudiantil](cierre_entrega_estudiantes.md) registra la integración del reporte y README, las confirmaciones humanas aportadas y la nueva consulta autenticada de GitHub. El origen sigue público y la transferencia sigue pendiente. El texto siguiente es el comprobante histórico del PR #6; sus manifiestos y su validador ligado a la base anterior se preservan sin regenerarlos.
+
 Preparación del 21 de diciembre de 2026 (UTC−6), sobre `feat/academic-report`,
 base Git `72d441c554f9a3134b1fd4e0b114bc5d7ee3b346`. B3 permanece congelado.
 No se crea el reporte estudiantil `docs/reporte_final.md`, no se sustituye el

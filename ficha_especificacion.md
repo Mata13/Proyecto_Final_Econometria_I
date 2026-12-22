@@ -1,5 +1,7 @@
 # Ficha de especificación
 
+> **Estado documental, 22 de diciembre de 2026:** [reporte](docs/reporte_final.md) y README integrados para revisión estudiantil. La especificación y sus decisiones previas se conservan; [cierre y comprobaciones vigentes](docs/cierre_entrega_estudiantes.md). No se reestima B3.
+
 Proyecto final de Econometría I (Facultad de Ciencias, UNAM, 2027-I). Conserva los siete apartados del formato de `Clase_15_CodigoAsistidoPorIA/01_Escribir_con_especificacion/ficha_especificacion.md`.
 
 **Actualización: 21 de diciembre de 2026 (UTC−6).** Síntesis formal del [HTML vigente](docs/especificacion_metodologica_final.html), que conserva la especificación extensa y el registro de decisiones. Sustituye la ficha anterior de eventos. **Cierre previo a estimar:** D100/A1000, HAC5 y dos familias Holm; [procedimiento](docs/estimacion_b3.md). B3 reutiliza la base y diagnósticos auditados; resultados financieros exclusivamente locales.

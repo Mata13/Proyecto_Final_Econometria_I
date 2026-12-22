@@ -1,12 +1,12 @@
 # Lista de verificación antes de entregar — B3
 
-Adaptación de `Clase_15_CodigoAsistidoPorIA/05_Reproducibilidad/lista_de_verificacion.md`, actualizada el **21 de diciembre de 2026 (UTC−6)** sobre `master` `dbb1b5f` para la etapa de estimación. Referencias vigentes: [ficha](ficha_especificacion.md) y [HTML](docs/especificacion_metodologica_final.html). Conserva los siete apartados de la materia.
+Adaptación de `Clase_15_CodigoAsistidoPorIA/05_Reproducibilidad/lista_de_verificacion.md`, actualizada el **22 de diciembre de 2026 (UTC−6)** para la integración estudiantil sobre `feat/final-report`, base `f85cb59`. Referencias vigentes: [ficha](ficha_especificacion.md) y [HTML](docs/especificacion_metodologica_final.html). Conserva los siete apartados de la materia.
 
 - `[x]` = comprobado; se identifica la evidencia y, si corresponde, su ejecución histórica.
 - `[ ]` = pendiente; incluye comprobaciones posteriores a sincronización/estimación, aún no ejecutadas.
 - **No aplica a B3** = requisito de otro diseño, sin presentarlo como prueba realizada.
 
-Esta revisión reutiliza los cuadernos y productos físicos/conjuntos/financieros anteriores y ejecuta el notebook de estimación B3. No reconstruye preprocesamientos. El cierre de umbrales, inferencia y bloques se registró antes de estimar; resultados y verificaciones en `datos/bursatiles/procesados_locales/estimacion_b3/`.
+El cierre actual coteja documentos, productos congelados y huellas; no ejecuta el notebook ni reconstruye preprocesamientos. Las marcas de ejecución de los apartados siguientes se refieren a comprobantes históricos, no a nuevas estimaciones. Véase el [registro vigente](docs/cierre_entrega_estudiantes.md). El cierre de umbrales, inferencia y bloques se registró antes de estimar; resultados y verificaciones en `datos/bursatiles/procesados_locales/estimacion_b3/`.
 
 ## 1. El cuaderno corre
 
@@ -21,7 +21,7 @@ Esta revisión reutiliza los cuadernos y productos físicos/conjuntos/financiero
 ## 2. El ambiente está declarado
 
 - [x] `requirements.txt` registra versiones exactas, incluida `yfinance==0.2.64`; no se modificó en esta intervención.
-- [x] Python 3.11.9 es el entorno físico documentado en el README. La selección B3 registra Python 3.10.12, pandas 2.1.1 y NumPy 1.26.0 en su manifiesto: son ejecuciones distintas, no un único entorno ya certificado.
+- [x] Python 3.11.9 es el entorno físico histórico documentado en la [guía](docs/reproducibilidad_entrega_final.md). La selección B3 registra Python 3.10.12, pandas 2.1.1 y NumPy 1.26.0 en su manifiesto: son ejecuciones distintas, no un único entorno ya certificado.
 - [x] Semillas físicas históricas: `default_rng(2026)` para permutaciones y `default_rng(2027)` para bootstrap del cuaderno 03. B3 no adopta el placebo ni su semilla del diseño anterior.
 - [x] Entorno efectivo de sincronización registrado en manifiestos y `requirements-conjunta-b3.txt`: Python 3.10.12, pandas 2.1.1 y NumPy 1.26.0, sin cambios de dependencias. El calendario no se reconstruye; se usa el contrato financiero certificado.
 - [x] Entorno efectivo de estimación: Python 3.10.12 y versiones instaladas en manifiesto; statsmodels 0.14.1, `requirements-estimacion-b3.txt`. Sin instalar ni actualizar paquetes.
@@ -72,9 +72,11 @@ Esta revisión reutiliza los cuadernos y productos físicos/conjuntos/financiero
 ## 7. El uso de IA está documentado
 
 - [x] README declara usos de IA; la armonización previa y esta integración con Codex quedan registradas en [bitácora](docs/bitacora_investigacion.md).
-- [ ] Cada integrante confirma bibliografía contra la fuente real. Conservar estados parciales del [registro empresarial](docs/investigacion_empresas_candidatas/investigacion_inicial/reference-verification.md); esta revisión local no reconsultó enlaces externos ni certificó todas las referencias.
-- [ ] Cada integrante confirma procedencia de sus cifras. Los conteos y diagnósticos actuales salen de código reproducible sobre datos locales, con manifiestos y huellas; las estimaciones nuevas se conservan exclusivamente en el reporte local y sus tablas.
-- [ ] Cada integrante puede explicar el código y las decisiones entregadas; confirmación personal pendiente.
+- [x] Marco (Marcos Mata Rodriguez) confirmó la revisión bibliográfica, su aprobación de la declaratoria conjunta de IA y su comprensión del proyecto, según la confirmación aportada por el usuario para este cierre. El [registro empresarial](docs/investigacion_empresas_candidatas/investigacion_inicial/reference-verification.md) conserva sus estados históricos; no se sustituyen por una nueva consulta técnica de las fuentes.
+- [x] Luis revisó y aprobó el desarrollo narrativo y metodológico del reporte, según la confirmación aportada por el usuario.
+- [x] Procedencia técnica de las cifras del reporte/README cotejada con productos originales e índice de evidencia; corrección y alcance en el [cierre](docs/cierre_entrega_estudiantes.md). No constituye una confirmación personal adicional de cada integrante.
+- [x] Declaratoria conjunta de IA y contribuciones estudiantiles integradas en el README, conservando su texto.
+- [ ] Confirmación explícita de Luis sobre la declaratoria conjunta de IA y su capacidad de explicar el código; no se infiere de su aprobación narrativa/metodológica. Ratificación final de ambos del conjunto integrado y sus contribuciones.
 
 ## Evidencia de la etapa de estimación
 
@@ -83,7 +85,7 @@ Esta revisión reutiliza los cuadernos y productos físicos/conjuntos/financiero
 - [x] Segunda corrida en salida separada y comparación de huellas de tablas, figuras y reporte; ejecución de notebook completa y plantilla sin salidas.
 - [x] Resultados numéricos, manifiestos y notebook ejecutado en almacenamiento local ignorado por Git. Sin commits ni push.
 
-La revisión final humana, bibliográfica y del permiso permanece pendiente. Las
+La revisión humana tiene las confirmaciones parciales anteriores; siguen pendientes la ratificación final del conjunto integrado y anexar el documento de permiso anunciado. Las
 marcas anteriores acreditan comprobaciones técnicas, sin demostrar exogeneidad,
 causalidad ni suficiencia de episodios físicos independientes.
 
@@ -98,7 +100,12 @@ causalidad ni suficiencia de episodios físicos independientes.
 - [x] Requisitos exactos B3 separados de los entornos históricos y candidato local de entrega preparados.
 - [ ] Historial íntegro sin derivados previos: reproducir provisionales con su versión certificada. Se reutilizaron referencias provisionales versionadas para comparación; no se marca esta exigencia como cumplida.
 - [ ] Instalación/ejecución en máquina limpia; la prueba actual comparte máquina y paquetes instalados.
-- [ ] Incorporación privada autorizada, coordinación de acceso/recepción, reporte académico y README final.
-- [ ] Confirmaciones personales de IA, contribuciones y bibliografía por cada integrante; permanecen pendientes.
+- [x] Reporte académico y README estudiantiles integrados; revisión de cifras y rutas documentada en el cierre vigente.
+- [x] Figuras editoriales del PR #6 seleccionadas; productos y manifiestos históricos conservados.
+- [x] Visibilidad consultada nuevamente con acceso autenticado: **pública**. Transferencia financiera no ejecutada; los 716 archivos permitidos se mantienen como lista histórica para futura revisión.
+- [x] Preparación de reproducción adaptada para un clon privado con procesados congelados y verificada con archivos sintéticos; no se ejecutó el análisis.
+- [ ] Incorporación al repositorio confirmado privado y comprobación de enlaces financieros desde ese clon.
+- [ ] Coordinación de acceso/recepción con el profesor y anexo documental del permiso ya declarado.
+- [ ] Ratificaciones personales restantes, descritas en el apartado 7; conservar las confirmaciones ya aportadas.
 
 Los logs, notebooks ejecutados, huellas y límites están en `resultados/entrega_final_local/`. No se realizaron commits ni push.
