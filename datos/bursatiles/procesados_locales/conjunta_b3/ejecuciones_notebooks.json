@@ -1,0 +1,23 @@
+[
+  {
+    "ruta": "resultados/fisica_b3/definitivo/04_diagnostico_fisico_b3_ejecutado.ipynb",
+    "sha256": "7271e88f15610b60bb4b428e777db412cb4c0a79583ef6dc750147996d0fe582",
+    "celdas_codigo": 22,
+    "errores": 0,
+    "orden_consecutivo": true
+  },
+  {
+    "ruta": "datos/bursatiles/procesados_locales/conjunta_b3/05_diagnostico_conjunto_b3_ejecutado.ipynb",
+    "sha256": "8aaaa6ebc4e1beaba094041fce095073c9352d7e6c17d43248cc6af6d62c1464",
+    "celdas_codigo": 6,
+    "errores": 0,
+    "orden_consecutivo": true
+  },
+  {
+    "ruta": "datos/bursatiles/procesados_locales/conjunta_b3/04_diagnostico_financiero_b3_revalidado.ipynb",
+    "sha256": "11001f96c60df30ccc48303b5183ad6cd6891c799ec9a3244557eb1973f906a9",
+    "celdas_codigo": 7,
+    "errores": 0,
+    "orden_consecutivo": true
+  }
+]

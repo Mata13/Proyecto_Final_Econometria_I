@@ -1,0 +1,16 @@
+{
+  "GSAT": {
+    "fecha": "2025-02-11",
+    "split_registrado": 0.06666666666666667,
+    "razon_adj_entre_observaciones": 1.039743603433195,
+    "razon_close_entre_observaciones": 1.039743603433195,
+    "tratamiento": "original sin modificar; sin aplicar factor adicional"
+  },
+  "EXC": {
+    "fecha": "2022-02-02",
+    "split_registrado": 1.402,
+    "razon_adj_entre_observaciones": 1.0390749708988143,
+    "razon_close_entre_observaciones": 1.0390751923638393,
+    "tratamiento": "fuera de tramo; no se certifica ni reconstruye distribución"
+  }
+}

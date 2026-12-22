@@ -1,0 +1,22 @@
+{
+  "comparacion_con_antes_del_parche": {
+    "principal": {
+      "productos": 37,
+      "inventario_identico": true,
+      "huellas_productos_identicas": true,
+      "fuentes_actualizadas": true,
+      "sha256_manifiesto": "3b8837b2c155e7898fd64403c9f7b969b0d241826c59324085cfee0162f6914d"
+    },
+    "reproduccion": {
+      "productos": 36,
+      "inventario_identico": true,
+      "huellas_productos_identicas": true,
+      "fuentes_actualizadas": true,
+      "sha256_manifiesto": "0928dca6908926f26f1797d4bc13d28033b448bdefb236347ffe57fa4388b659"
+    }
+  },
+  "fuentes_metodologia_base_y_modulos_estadisticos_identicas": true,
+  "validacion_estandar_identica": true,
+  "commit_sin_cambios": true,
+  "instantanea_previa_sha256": "78eebd506d9e29ba856034acb1da16b168ab9331c71535f8f11af9962289a18b"
+}

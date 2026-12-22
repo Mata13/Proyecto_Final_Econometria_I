@@ -1,0 +1,22 @@
+{
+  "fisicas": {
+    "n": 23,
+    "resultado": "OK",
+    "sha256_log": "0bb3264d2776bca3977e80147ae79243aa414949081a34b9d7e67866f1c8ab88"
+  },
+  "financieras": {
+    "n": 38,
+    "resultado": "OK",
+    "sha256_log": "de60bd8d5a47be71393a78eb699bcdb74b9ffe9ffb054d8bc085b42944b3c6ae"
+  },
+  "integracion": {
+    "n": 19,
+    "resultado": "OK",
+    "sha256_log": "0af8fd846cc98a2a2f1368c37cfd0993c8e71e93e886e96d80ba8c90e17f8529"
+  },
+  "estimacion": {
+    "n": 22,
+    "resultado": "OK",
+    "sha256_log": "924dcd2dee5a77bbaa0d9fe272c103c9f4725d72ffd03660f77f37d63d905d09"
+  }
+}
