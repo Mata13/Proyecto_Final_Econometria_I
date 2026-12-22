@@ -33,3 +33,18 @@ Permanece el pendiente administrativo de anexar el documento de permiso anunciad
 - [x] Código modular, plantilla sin salidas, tablas/figuras y reporte consolidado en almacenamiento local ignorado.
 - [x] Contraste QR/SVD y residuos ortogonales; HAC contiguo estándar, casos sintéticos irregulares y simetría/PSD; integridad y reproducción en manifiestos locales.
 - [ ] Ambos: revisar las cifras financieras y sus límites, explicar magnitud/precisión/robustez y confirmar bibliografía y procedencia para la entrega. Las exclusiones de bloques son diagnósticos, sin justificar descartes.
+
+
+## Preparación de evidencia para entrega · 21 dic 2026
+
+- [x] Rama `feat/final-delivery` sobre `master` actualizado `9afa08b`; visibilidad pública comprobada en GitHub, sin modificarla.
+- [x] Inventario técnico y colección de ocho tablas principales, ocho figuras existentes y complementarios; [índice para redactar y auditar](evidencia_reporte_final.md).
+- [x] Originales y productos anteriores conservados; huella documental histórica desactualizada identificada y explicada sin reescribir el manifiesto antiguo.
+- [x] Copia nueva con originales financieros y sin procesados locales iniciales: reconstrucción definitiva, cuadernos y 102 pruebas aprobadas. 96/97 productos coinciden por SHA; sólo cambia el conteo de antecedentes en una frase del reporte técnico.
+- [x] Verificaciones independientes consolidadas; referencia HAC adicional sobre muestras reales con huecos, rendimientos desde originales y Holm contra statsmodels.
+- [x] Cierre exacto transitivo del entorno B3 y preparación local de estructura privada; [ejecución y límites](reproducibilidad_entrega_final.md).
+- [ ] Reproducción histórica integral sin derivados previos: falta el entorno provisional 4.13.1; se conservaron sus productos versionados sólo como referencias de comparación.
+- [ ] Instalación y ejecución en otra máquina limpia. La prueba actual utiliza otra carpeta y el entorno instalado; no certifica la instalación física histórica.
+- [ ] Incorporar originales/metadatos y productos en el repositorio privado autorizado, completar el reporte/README y las revisiones personales. La rúbrica consultada indica modalidad pública y una fecha anterior; coordinar recepción/acceso con el profesor.
+
+No se hicieron descargas de datos/paquetes, cambios analíticos, commits ni push.
