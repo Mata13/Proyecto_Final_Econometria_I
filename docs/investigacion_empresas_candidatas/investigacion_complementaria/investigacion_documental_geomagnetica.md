@@ -1,5 +1,7 @@
 # Investigación documental complementaria: afectaciones durante 15 episodios de clima espacial
 
+> **Adición documental de cierre:** [fe de erratas de CTRL-2001-11-24](../../fe_erratas_CTRL-2001-11-24.md). La fuente S02 de este inventario también registra para el 24 de noviembre de 2001 una GIC máxima de 89.9 A y disparo de filtros del compensador estático de Chester. No se regeneran las tablas históricas de esta investigación ni el catálogo; el episodio no debe presentarse como ausencia de afectación.
+
 **Proyecto:** Econometría I — actividad geomagnética y consecuencias financieras.  
 **Fecha de corte y consulta:** 2026-12-16.  
 **Alcance:** investigación documental y preevaluación de datos; no constituye selección de muestra ni análisis de rendimientos.

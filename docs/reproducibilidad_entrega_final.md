@@ -1,5 +1,7 @@
 # Reproducción externa y preparación privada
 
+> **Adición de cierre académico:** consultar [fe de erratas de CTRL-2001-11-24](fe_erratas_CTRL-2001-11-24.md), [preparación editorial](preparacion_reporte_final.md) y [pasos de incorporación privada](cierre_academico.md). Se conservan este procedimiento y sus comprobantes históricos; no se reejecuta B3. El PR #5 ya está integrado, pero el paquete financiero sigue local y pendiente de incorporación privada. La revisión detectó dos bases `.cache_yfinance` en el candidato histórico: se excluyen del nuevo plan; no ejecutar `empaquetar` ni copiar el paquete completo sin filtrar esas cachés.
+
 Este procedimiento complementa el README histórico, sin sustituirlo por un
 reporte final. Base congelada: `9afa08bf5613fff223ff6b7fddd7492b49dbf630`.
 No instala paquetes ni descarga datos durante la ejecución de las pruebas.

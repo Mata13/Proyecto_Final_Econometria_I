@@ -1,0 +1,60 @@
+{
+  "generador": "codigo/figuras_reporte_final.py",
+  "generador_sha256": "5bc3dc4d1f1841980c7ca241c73c2f0f92b32acf3f5bbdf29afe18a422412eb0",
+  "entorno": {
+    "python": "3.10.12",
+    "matplotlib": "3.8.3",
+    "pandas": "2.1.1",
+    "numpy": "1.26.0"
+  },
+  "fuentes_originales_sha256": {
+    "codigo/figuras_marco_conceptual.py": "fe9777032c669f5d6183bacf463a60e4e26b871867476f9e3cc334c363c000db",
+    "codigo/omni.py": "5441255a94e83451bc3bcc210521effbede69320425f38f98672ea2732a7cb91",
+    "codigo/04_diagnostico_fisico_b3.ipynb": "1208f1c5150aa8a0874da12b417400dbe8f22462ae1a02e517aab6d8c7a32b98",
+    "codigo/03_exploracion_eventos.ipynb": "0562478406b1f1807bfdb0c331b8c509fca25746166781903de83da133336031",
+    "docs/assets/figures/fig_mc_01_tormenta_mayo_2024.png": "cbba6679beddee73d3a3bdf79b4d776d55c02562db1ada8b83f015d37952b9d9",
+    "resultados/fisica_b3/definitivo/fig_b3d_05_dispersion_regimenes_principal.png": "d75bfadc7f7b1e8d98a9dcf9772c71b34bd831a2c269bcb07cbdad4414d6676e",
+    "resultados/eventos/EV-2022-02.png": "e0182432de96b13ae86d394f4934a49524457af11b502d2d13c6f2b6b8c2f1b2",
+    "docs/assets/figures/DAG_mecanismo_causal.svg": "f498200d4fed0ce47df9fa2f9a55e2a5b8aec34b87f1187f1522ab5c51aa489e",
+    "docs/assets/figures/fases_tormenta_dst_pennati2026.jpg": "cfb8d9b9e687aeaab8ffcd80acf0d97f66a875a17feb91a441e2645989dbf2a8",
+    "datos/omni_tormentas/2024-05-10-11-351nT-412nT.lst": "a83ee81344b7eed029e8613a74bc74b06d73202d70f3ca6288c2661b68beab36",
+    "datos/omni_eventos/EV-2022-02_20220131_20220211.lst": "4fdbbb527997809060615a8b675bfa07991ce806f59a0a034ebb952084580b8a",
+    "resultados/tabla_08_eventos_maestro.csv": "d4e2cf2ccbe749b971ae1ab0862e9613a8e120bb454dc2693e6523d45da03439",
+    "resultados/fisica_b3/definitivo/b3d_intervalos_unicos_con_dst_ae.csv": "97e17a86edb2f4aa39e4aef9fec5337660c84e35e76fbdac5f4e324236f2447e",
+    "resultados/fisica_b3/definitivo/tabla_b3d_04_regimenes_nueve_combinaciones.csv": "2b70c27c8427f9a56aa9fe229c1bc3c0c85c718d9f15f0c013a38be2fb70e964"
+  },
+  "verificacion": {
+    "dispersion": {
+      "intervalos_unicos": 7185,
+      "regimenes": {
+        "ninguno": 6583,
+        "solo_dst": 44,
+        "solo_ae": 428,
+        "ambos": 130
+      },
+      "c_dst_nt": 100,
+      "c_ae_nt": 1000,
+      "igualdad_en_umbral": "inactiva"
+    },
+    "evento": {
+      "paneles": [
+        "Dst",
+        "AE"
+      ],
+      "horas": 288,
+      "dst_min_nt": -66.0,
+      "ae_max_nt": 1175.0,
+      "dst_min_ut": "2022-02-03 10:00:00",
+      "lanzamiento_ut": "2022-02-03 18:13:00",
+      "fuentes_documentales": "https://doi.org/10.1029/2022SW003152; https://doi.org/10.1051/swsc/2022034",
+      "nota": "La marca histórica afectacion_inicio_utc corresponde al lanzamiento, no a un instante comprobado de pérdida."
+    }
+  },
+  "productos_sha256": {
+    "DAG_mecanismo_causal.svg": "6a633eb4ffbbdbc43a2b73466a69e448a26a88495d7991039df5cba85878d414",
+    "EV-2022-02.png": "a0755f0b79d38e5d156ca09b1af48c70559f35d6c362a4671dd286fe68b40698",
+    "fig_b3d_05_dispersion_regimenes_principal.png": "8daa93bec99e2dac90e5f8f26aa562adecd36f450b580628ff656ae3ef27585d",
+    "fig_mc_01_tormenta_mayo_2024.png": "537637201da2012ec50fce11a1977dbb7e34067dec990cded4254c275a0b5bb8"
+  },
+  "b3_reestimado": false
+}

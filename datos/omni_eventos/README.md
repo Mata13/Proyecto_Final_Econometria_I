@@ -1,5 +1,7 @@
 # `datos/omni_eventos/`: datos OMNI horarios de los eventos con afectación documentada
 
+> **Rectificación documental:** [CTRL-2001-11-24](../../docs/fe_erratas_CTRL-2001-11-24.md) tiene afectación documentada por CMP/S02 (89.9 A y disparo de filtros en Chester). La denominación CTRL y los conteos de controles que siguen son históricos. Se conservan los originales OMNI y su interpretación física; B3 no cambia.
+
 > **En una frase:** un archivo por evento documentado (afectaciones de la investigación
 > de Luis), con 25 variables del viento solar, de índices geomagnéticos y de partículas,
 > hora por hora, desde 3 días antes de la primera fecha documentada hasta 3 días

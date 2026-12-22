@@ -1,5 +1,7 @@
 # Diagnóstico físico B3 sobre intervalos definitivos
 
+> **Nota documental de cierre:** [fe de erratas de CTRL-2001-11-24](fe_erratas_CTRL-2001-11-24.md). CMP/S02 documenta afectación operativa; las etiquetas históricas del catálogo no deben interpretarse como ausencia de afectación. Agregados, cobertura y resultados B3 permanecen intactos. Para el reporte usar las [figuras editoriales](preparacion_reporte_final.md).
+
 **21 de diciembre de 2026 (UTC−6).** Contrato financiero leído directamente de
 `resultados/financiero/intervalos_elegibles_b3.csv`, sin reconstruir calendarios.
 SHA-256: `0f61e9bdaaaf77f7500c1b42ca4f466b78344c0b8b31fe0c87a44c5c7fe83dab`.

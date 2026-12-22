@@ -1,5 +1,7 @@
 # Plan: datos físicos para los eventos con afectaciones documentadas
 
+> **Rectificación posterior a este plan histórico:** [fe de erratas de CTRL-2001-11-24](fe_erratas_CTRL-2001-11-24.md). S02 documenta 89.9 A y disparo de filtros en Chester. Las menciones siguientes a control o ausencia de afectación para este episodio registran la clasificación anterior, ya rectificada para interpretación. No cambian el catálogo original ni B3.
+
 **Antecedente histórico del 17 de diciembre; no es el itinerario vigente.** Se conserva íntegro el plan y sus propuestas, incluidas ampliaciones físicas y selección de métodos entonces pendientes. El [HTML B3](especificacion_metodologica_final.html), la [selección definitiva](seleccion_universo_b3.md) y el [itinerario actual](itinerario.md) los actualizan: nueve empresas, SPY ajustado, Dst/AE exclusivamente, toda la serie continua elegible y bisagras por cierre a cierre UTC. Descargas ampliadas, otros índices, día 0, AR/CAR y ventanas del estudio de eventos no son requisitos de B3. Su conservación no autoriza ejecutarlos.
 
 > **Qué es esto.** Bitácora de pasos para cumplir lo que pidió Luis: tener los datos
