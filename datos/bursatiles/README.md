@@ -1,6 +1,6 @@
 # Información bursátil: diagnóstico y adquisición local
 
-**Jerarquía vigente:** [HTML metodológico](../../docs/especificacion_metodologica_final.html) → [ficha formal](../../ficha_especificacion.md); el [itinerario](../../docs/itinerario.md) registra implementación y la bitácora, cambios históricos. Este README documenta evidencia y procedimientos financieros. Los estados pendientes de los informes de adquisición/diagnóstico se leen a su fecha, no como decisiones B3 todavía abiertas.
+**Jerarquía vigente:** [HTML metodológico](../../docs/especificacion_metodologica_final.pdf) → [ficha formal](../../ficha_especificacion.md); el [itinerario](../../docs/itinerario.md) registra implementación y la bitácora, cambios históricos. Este README documenta evidencia y procedimientos financieros. Los estados pendientes de los informes de adquisición/diagnóstico se leen a su fecha, no como decisiones B3 todavía abiertas.
 
 **Actualización 2026-12-20:** se cerró la [selección B3 de nueve empresas](../../docs/seleccion_universo_b3.md), reutilizando la auditoría y los originales locales. La [tabla central ampliada](../../docs/investigacion_empresas_candidatas/empresas_candidatas.csv) y el [resumen generado](../../resultados/seleccion_b3_resumen.md) contienen tramos, pares ajustados consecutivos con SPY y las 19 exclusiones. No hubo nuevas descargas ni cambios de originales. El diagnóstico y las propuestas de adquisición que siguen se conservan como antecedentes; SPY ajustado ya es el benchmark único acordado.
 
@@ -12,7 +12,7 @@ PEG, IRDM, GSAT, DE, HAL, SLB, RTX, EXC y TRMB conservan los recortes de la sele
 
 Los **47,230 pares potenciales** y los 19 episodios únicos cubiertos usan fechas civiles/ventanas documentales; no son observaciones sincronizadas ni exposiciones independientes. Faltan calendarios, cierres efectivos UTC, horario de verano y sesiones abreviadas; medianoche del proveedor no es cierre. La tabla 16 registra 250,560 horas por índice sin faltantes, duplicados ni códigos de faltante; completitud no es calidad homogénea (Dst provisional y AE *quick look* desde 2021). Los tramos cortos RTX/EXC pueden limitar regímenes/precisión. SPY puede dejar factores sin controlar y absorber parte de una respuesta geomagnética común; se interpretarán asociaciones condicionadas a SPY, sin causalidad demostrada.
 
-Principales propuestos Dst −100 nT y AE 1,000 nT; sensibilidad Dst −50/−200 y AE 500/1,500, un umbral a la vez y sin selección por significancia. Los umbrales definitivos requieren diagnóstico sincronizado; la cobertura documental del [HTML](../../docs/especificacion_metodologica_final.html#cobertura-19) no los valida ni prueba capacidad predictiva.
+Principales propuestos Dst −100 nT y AE 1,000 nT; sensibilidad Dst −50/−200 y AE 500/1,500, un umbral a la vez y sin selección por significancia. Los umbrales definitivos requieren diagnóstico sincronizado; la cobertura documental del [HTML](../../docs/especificacion_metodologica_final.pdf#cobertura-19) no los valida ni prueba capacidad predictiva.
 
 ## Auditoría de calidad y preparación del procesamiento
 

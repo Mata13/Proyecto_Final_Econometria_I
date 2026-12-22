@@ -24,7 +24,7 @@
 
 La tabla 16 acredita 250,560 horas por índice; los intervalos definitivos usan 250,439 horas únicas completas. Dst provisional y AE *quick look* desde 2021 limitan homogeneidad, especialmente RTX/EXC. La base sincronizada y los 19 episodios representados no certifican independencia ni suficiencia de inferencia. SPY puede dejar factores sin controlar y absorber respuesta común al mercado.
 
-El [HTML](especificacion_metodologica_final.html) fija la especificación extensa y alternativas, la [ficha](../ficha_especificacion.md) la sintetiza, este itinerario organiza implementación, la [bitácora](bitacora_investigacion.md) conserva historia y los documentos especializados aportan evidencia.
+El [HTML](especificacion_metodologica_final.pdf) fija la especificación extensa y alternativas, la [ficha](../ficha_especificacion.md) la sintetiza, este itinerario organiza implementación, la [bitácora](bitacora_investigacion.md) conserva historia y los documentos especializados aportan evidencia.
 
 Permanece el pendiente administrativo de anexar el documento de permiso anunciado, conservando la confirmación previa y las huellas. No se programan nuevas descargas ni investigaciones extensas de instrumentos excluidos. La etapa B3 implementa y ejecuta las 72 especificaciones, el notebook reproducible y sus verificaciones; las cifras se conservan en el reporte local. Pendiente: revisión e interpretación final por ambos integrantes y anexar el permiso anunciado. No se altera la muestra a la vista de resultados. No hubo descargas, cambios de dependencias, commits ni push.
 

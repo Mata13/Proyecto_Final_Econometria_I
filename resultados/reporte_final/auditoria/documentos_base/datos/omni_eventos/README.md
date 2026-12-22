@@ -15,7 +15,7 @@ Para entender qué es cada fenómeno, ver [`docs/marco_conceptual.md`](../../doc
 - La ventana de cada archivo (±3 días) es una **ventana de adquisición**: asegura tener los
   datos alrededor de las fechas documentadas. No delimita la muestra temporal B3, que utiliza toda la serie continua elegible.
   Ventanas de estimación/evento y día 0 pertenecen al diseño histórico; véase el
-  [HTML vigente](../../docs/especificacion_metodologica_final.html).
+  [HTML vigente](../../docs/especificacion_metodologica_final.pdf).
 Para el plan y las fechas, ver [`docs/plan_datos_eventos.md`](../../docs/plan_datos_eventos.md) (§8).
 
 ## 1. Fuente y adquisición

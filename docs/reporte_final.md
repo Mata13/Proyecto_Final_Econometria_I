@@ -100,7 +100,7 @@ Suecia ofrece dos casos más recientes. El 30 de octubre de 2003, durante las ll
 
 La evidencia también incluye tormentas fuertes sin daño. En mayo de 2024 el operador neozelandés Transpower desconectó circuitos de manera preventiva y los restituyó sin que se afectara el suministro (Transpower, 2024). En octubre de ese año, PJM, que coordina la red de una amplia región del este estadounidense, emitió un aviso, lo elevó a una acción operativa e informó que no hubo impactos significativos (PJM Interconnection, 2024). Exelon (EXC) participa en ese sistema porque sus filiales de transmisión son miembros de PJM (Exelon Corporation, 2025). Esto documenta una exposición por pertenencia a la red, no un daño de la empresa.
 
-Los registros de Central Maine Power, reproducidos por un tercero en un expediente regulatorio, muestran con claridad por qué medir una corriente no equivale a observar una falla. En mayo de 1998 y abril de 2000 se registraron disparos de equipos con máximos de 74.3 y 81.7 amperes. En noviembre de 2004 y mayo de 2005 las corrientes fueron mayores, de 88.0 y 83.1 amperes, sin impacto conocido (Foundation for Resilient Societies, 2013). El 24 de noviembre de 2001, la misma fuente registra 89.9 A y disparo de los filtros del compensador estático de Chester. El episodio había sido clasificado como control sin afectación en la exploración inicial. La [fe de erratas](fe_erratas_CTRL-2001-11-24.md) rectifica su interpretación sin alterar el catálogo histórico ni los resultados del modelo: la etiqueta no determina la muestra continua. Algo parecido ocurre con el gasoducto finlandés de Mäntsälä: el 20 de noviembre de 2003 y el 8 de noviembre de 2004 se contaron, respectivamente, 667 y 833 lecturas de diez segundos superiores a 5 amperes (Viljanen et al., 2010). Son mediciones de una corriente, no de averías.
+Los registros de Central Maine Power, reproducidos por un tercero en un expediente regulatorio, muestran con claridad por qué medir una corriente no equivale a observar una falla. En mayo de 1998 y abril de 2000 se registraron disparos de equipos con máximos de 74.3 y 81.7 amperes. En noviembre de 2004 y mayo de 2005 las corrientes fueron mayores, de 88.0 y 83.1 amperes, sin impacto conocido (Foundation for Resilient Societies, 2013). El 24 de noviembre de 2001, la misma fuente registra 89.9 A y disparo de los filtros del compensador estático de Chester. El episodio había sido clasificado como control sin afectación en la exploración inicial. La [fe de erratas](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/docs/fe_erratas_CTRL-2001-11-24.md) rectifica su interpretación sin alterar el catálogo histórico ni los resultados del modelo: la etiqueta no determina la muestra continua. Algo parecido ocurre con el gasoducto finlandés de Mäntsälä: el 20 de noviembre de 2003 y el 8 de noviembre de 2004 se contaron, respectivamente, 667 y 833 lecturas de diez segundos superiores a 5 amperes (Viljanen et al., 2010). Son mediciones de una corriente, no de averías.
 
 ### 3.3 Satélites de órbita baja
 
@@ -152,7 +152,7 @@ Inicialmente contemplamos un estudio de eventos mediante rendimientos anormales 
 
 Elegimos un modelo de regresión continua por regímenes de activación geomagnética, al que en adelante llamamos modelo por regímenes: lineal en parámetros, con dos funciones bisagra independientes y una ecuación por empresa. La especificación conserva información de toda su historia elegible, pero hace nula la contribución física de cada índice cuando no supera su umbral. No estima una respuesta para cada tormenta particular. Este diseño permite estudiar una pendiente media global en el régimen de exposición potencial sin tener que definir ventanas econométricas independientes por episodio.
 
-La elección fue también una decisión de viabilidad. Con las restricciones de tiempo preferimos desarrollar y diagnosticar una especificación que pudiéramos entender, implementar, verificar y discutir adecuadamente, antes que combinar modelos dinámicos, controles numerosos o medidas locales para las que no contábamos con información suficientemente homogénea. La [ficha de especificación](../ficha_especificacion.md) y la [especificación metodológica extensa](especificacion_metodologica_final.html) registran el diseño cerrado antes de la estimación y las alternativas consideradas.
+La elección fue también una decisión de viabilidad. Con las restricciones de tiempo preferimos desarrollar y diagnosticar una especificación que pudiéramos entender, implementar, verificar y discutir adecuadamente, antes que combinar modelos dinámicos, controles numerosos o medidas locales para las que no contábamos con información suficientemente homogénea. La [ficha de especificación](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/ficha_especificacion.md) y la [especificación metodológica extensa](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/docs/especificacion_metodologica_final.pdf) registran el diseño cerrado antes de la estimación y las alternativas consideradas.
 
 ## 5. Construcción de la información para el modelo
 
@@ -177,11 +177,11 @@ Las nueve empresas seleccionadas, cotizadas en dólares estadounidenses, represe
 | TRMB | Navegación de precisión | 1998-01-02 | 7,185 |
 | **Total** | | | **47,220** |
 
-*Tabla 1. Universo y muestra definitiva. El primer rendimiento requiere un cierre posterior al indicado. Todos los tramos terminan el 31 de julio de 2026. Fuente: [tabla de muestra](../resultados/reporte_final/principal/tabla_01_muestra_empresa.csv) y [criterios de selección](seleccion_universo_b3.md).*
+*Tabla 1. Universo y muestra definitiva. El primer rendimiento requiere un cierre posterior al indicado. Todos los tramos terminan el 31 de julio de 2026. Fuente: [tabla de muestra](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/resultados/reporte_final/principal/tabla_01_muestra_empresa.csv) y [criterios de selección](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/docs/seleccion_universo_b3.md).*
 
 El tramo de IRDM excluye la historia anterior de GHL; GSAT conserva el ajuste corporativo corroborado, sin aplicar una segunda corrección por su split; EXC comienza después de la escisión de CEG, para no incorporar un salto cuya corrección no estuviera certificada; RTX comienza en el periodo respaldado por el contrato WAAS de septiembre de 2022, sin atribuirle automáticamente la historia de las empresas predecesoras. No recortamos las demás historias al inicio de RTX para construir un panel balanceado. Hacerlo habría descartado información valiosa para el objetivo de estimar una asociación propia por empresa.
 
-El [inventario empresarial](investigacion_empresas_candidatas/empresas_candidatas.csv), el [reporte de selección](seleccion_universo_b3.md) y el [cruce empresa–episodio–mecanismo](../resultados/tabla_19_empresa_episodio_b3.csv) permiten seguir cada decisión. Los 82 vínculos cubiertos entre empresas seleccionadas y episodios corresponden a 19 episodios únicos. Son respaldo documental, no 82 afectaciones propias ni observaciones independientes.
+El [inventario empresarial](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/docs/investigacion_empresas_candidatas/empresas_candidatas.csv), el [reporte de selección](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/docs/seleccion_universo_b3.md) y el [cruce empresa–episodio–mecanismo](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/resultados/tabla_19_empresa_episodio_b3.csv) permiten seguir cada decisión. Los 82 vínculos cubiertos entre empresas seleccionadas y episodios corresponden a 19 episodios únicos. Son respaldo documental, no 82 afectaciones propias ni observaciones independientes.
 
 ### 5.2 Rendimientos y control de mercado
 
@@ -214,7 +214,7 @@ La verificación física documentó 250,560 observaciones horarias por índice, 
 
 La tabla financiera de intervalos tenía 47,230 pares potenciales. Excluimos diez enlaces correspondientes a las cinco historias largas que terminaban el 1 y el 2 de junio de 2005, por no haber podido certificar la hora efectiva de cierre de SPY/AMEX. Conservar los precios originales y excluir únicamente los enlaces afectados evita imputar una ventana física de duración incierta. La unión definitiva sobre las cuatro claves (empresa, fecha de sesión y ambos cierres UTC) fue uno a uno, sin pérdidas adicionales. Obtuvimos 47,220 filas y 7,185 intervalos únicos; en ellos no existían horas físicas faltantes o parciales. Esta sincronización establece coherencia temporal, pero no identifica el momento exacto en que el mercado recibió información, ni descarta anticipación o simultaneidad intradiaria.
 
-La trazabilidad completa está en el [procesamiento financiero](../codigo/financiero/PROCESAMIENTO_B3.md), la [tabla de intervalos elegibles](../resultados/financiero/intervalos_elegibles_b3.csv), la [documentación física definitiva](reporte_fisico_b3_definitivo.md) y el [diagnóstico conjunto](diagnostico_conjunto_b3.md).
+La trazabilidad completa está en el [procesamiento financiero](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/codigo/financiero/PROCESAMIENTO_B3.md), la [tabla de intervalos elegibles](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/resultados/financiero/intervalos_elegibles_b3.csv), la [documentación física definitiva](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/docs/reporte_fisico_b3_definitivo.md) y el [diagnóstico conjunto](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/docs/diagnostico_conjunto_b3.md).
 
 ## 6. Especificación del modelo por regímenes
 
@@ -273,7 +273,7 @@ La configuración definitiva, congelada antes de estimar, fijó umbrales de 100 
 | Ambos | 130 | 1.81% |
 | Total | 7,185 | 100.00% |
 
-*Tabla 2. Soporte de la configuración principal sobre los intervalos temporales únicos. Fuente: [soporte de umbrales](../resultados/reporte_final/principal/tabla_02_soporte_umbrales.csv). Los 174 intervalos activos Dst y 558 AE se agrupan en 120 y 422 bloques contiguos, respectivamente.*
+*Tabla 2. Soporte de la configuración principal sobre los intervalos temporales únicos. Fuente: [soporte de umbrales](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/resultados/reporte_final/principal/tabla_02_soporte_umbrales.csv). Los 174 intervalos activos Dst y 558 AE se agrupan en 120 y 422 bloques contiguos, respectivamente.*
 
 ![Soporte de los nueve diseños físicos](../resultados/reporte_final/principal/figuras/fig_b3d_03_regimenes_nueve_combinaciones.png)
 
@@ -295,7 +295,7 @@ RTX y EXC presentan tramos cortos y un soporte particularmente concentrado: tien
 
 *Figura 6. Soporte por bloques físicos en las historias elegibles. Elaboración del proyecto.*
 
-Decidimos conservar estas empresas, porque sus criterios de inclusión no dependían de los resultados inferenciales, pero registrar la fragilidad y examinar la influencia de los bloques. Las restricciones de datos afectan de modo desigual la calidad de la inferencia. Los diagnósticos detallados están en la [base conjunta y sus procedimientos](diagnostico_conjunto_b3.md), el [reporte físico](reporte_fisico_b3_definitivo.md) y las tablas complementarias.
+Decidimos conservar estas empresas, porque sus criterios de inclusión no dependían de los resultados inferenciales, pero registrar la fragilidad y examinar la influencia de los bloques. Las restricciones de datos afectan de modo desigual la calidad de la inferencia. Los diagnósticos detallados están en la [base conjunta y sus procedimientos](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/docs/diagnostico_conjunto_b3.md), el [reporte físico](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/docs/reporte_fisico_b3_definitivo.md) y las tablas complementarias.
 
 ## 8. Estimación e inferencia
 
@@ -339,7 +339,7 @@ HAC no corrige endogeneidad, omisión de variables, cambios en la relación con 
 
 Planteamos dos familias a priori: 18 contrastes individuales de las gammas (familia principal) y nueve contrastes Wald conjuntos (familia secundaria). Dentro de cada familia aplicamos Holm al 5%. Si los valores p marginales son válidos, el procedimiento controla la probabilidad de al menos un rechazo falso en la familia sin exigir independencia entre pruebas. No significa que exista un único control al 5% para las 27 hipótesis juntas. Los intervalos que mostramos son marginales al 95%, no intervalos simultáneos ajustados por Holm.
 
-En total se estimaron 72 especificaciones: ocho por empresa, correspondientes a M0, MD, MA, MDA principal y las cuatro sensibilidades de umbrales con MDA. Las variaciones de covarianza mantienen el mismo estimador puntual. La [especificación y procedimiento de estimación](estimacion_b3.md) registra el cierre previo al cálculo de resultados.
+En total se estimaron 72 especificaciones: ocho por empresa, correspondientes a M0, MD, MA, MDA principal y las cuatro sensibilidades de umbrales con MDA. Las variaciones de covarianza mantienen el mismo estimador puntual. La [especificación y procedimiento de estimación](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/docs/estimacion_b3.md) registra el cierre previo al cálculo de resultados.
 
 ## 9. Resultados
 
@@ -357,7 +357,7 @@ En total se estimaron 72 especificaciones: ocho por empresa, correspondientes a 
 | SLB | −0.2790 | [−0.5840, 0.0259] | 0.0086 | [−0.0447, 0.0620] |
 | TRMB | 0.0085 | [−0.6156, 0.6327] | 0.0897 | [−0.0408, 0.2201] |
 
-*Tabla 3. Modelo principal (MDA) con umbrales de 100 nT para Dst y 1000 nT para AE, covarianza HAC5. Coeficientes e intervalos en puntos porcentuales de log-rendimiento por 100 nT adicionales de exceso sobre el umbral. Cifras redondeadas. La [tabla completa](../resultados/reporte_final/principal/tabla_03_coeficientes_ic.csv) incluye constante, beta, errores estándar e intervalos; los [valores p originales y ajustados](../resultados/reporte_final/principal/tabla_04_p_nominal_holm.csv) constituyen la evidencia inferencial.*
+*Tabla 3. Modelo principal (MDA) con umbrales de 100 nT para Dst y 1000 nT para AE, covarianza HAC5. Coeficientes e intervalos en puntos porcentuales de log-rendimiento por 100 nT adicionales de exceso sobre el umbral. Cifras redondeadas. La [tabla completa](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/resultados/reporte_final/principal/tabla_03_coeficientes_ic.csv) incluye constante, beta, errores estándar e intervalos; los [valores p originales y ajustados](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/resultados/reporte_final/principal/tabla_04_p_nominal_holm.csv) constituyen la evidencia inferencial.*
 
 ![Coeficientes físicos por empresa](../resultados/reporte_final/principal/figuras/coeficientes_principales.png)
 
@@ -385,13 +385,13 @@ El Wald evalúa las dos restricciones simultáneamente utilizando la covarianza 
 | SLB | 3.527 | 0.1715 | 1.0000 |
 | TRMB | 1.817 | 0.4031 | 1.0000 |
 
-*Tabla 4. Contrastes conjuntos MDA principal, Wald HAC5. Fuente: [tabla de Wald y Holm](../resultados/reporte_final/principal/tabla_05_wald_conjunto.csv).*
+*Tabla 4. Contrastes conjuntos MDA principal, Wald HAC5. Fuente: [tabla de Wald y Holm](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/resultados/reporte_final/principal/tabla_05_wald_conjunto.csv).*
 
 EXC es la única empresa que rechaza en esta familia secundaria. La inferencia conjunta aprovecha la geometría de la matriz de covarianza de las dos gammas, cuya correlación estimada para EXC es aproximadamente −0.805. El resultado es una señal estadística bajo la especificación principal, no una demostración de significancia individual ajustada de cualquiera de los dos coeficientes. Veremos que la sensibilidad a las decisiones que definen los regímenes limita considerablemente la firmeza de su interpretación.
 
 ### 9.3 Capacidad explicativa incremental
 
-Comparamos el ajuste de MDA con M0, manteniendo la misma muestra para cada empresa. La incorporación de las dos bisagras produce incrementos pequeños de $R^2$. El mayor corresponde a EXC: de aproximadamente 0.05342 a 0.05552, un incremento de 0.210 puntos porcentuales de $R^2$. En TRMB y RTX los incrementos son de alrededor de 0.073 y 0.068 puntos porcentuales. Como M0 está anidado en MDA, el $R^2$ ordinario no puede disminuir al añadir regresores sobre la misma muestra; por ello no interpretamos el incremento mecánico como evidencia confirmatoria. La [tabla de ajuste incremental](../resultados/reporte_final/principal/tabla_06_ajuste_incremental.csv) incluye $R^2$ ajustado y otras medidas descriptivas.
+Comparamos el ajuste de MDA con M0, manteniendo la misma muestra para cada empresa. La incorporación de las dos bisagras produce incrementos pequeños de $R^2$. El mayor corresponde a EXC: de aproximadamente 0.05342 a 0.05552, un incremento de 0.210 puntos porcentuales de $R^2$. En TRMB y RTX los incrementos son de alrededor de 0.073 y 0.068 puntos porcentuales. Como M0 está anidado en MDA, el $R^2$ ordinario no puede disminuir al añadir regresores sobre la misma muestra; por ello no interpretamos el incremento mecánico como evidencia confirmatoria. La [tabla de ajuste incremental](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/resultados/reporte_final/principal/tabla_06_ajuste_incremental.csv) incluye $R^2$ ajustado y otras medidas descriptivas.
 
 El ajuste global, además, está dominado por observaciones en que ambas bisagras son nulas. Una asociación presente en un régimen de escasa frecuencia puede aportar poco poder explicativo global aun si fuera operativamente relevante durante ese régimen. Sería útil complementar en otro estudio estos diagnósticos con medidas de error y capacidad predictiva condicionadas al soporte activo, fuera de muestra. No hemos realizado esa evaluación aquí.
 
@@ -409,7 +409,7 @@ El propósito de modificar un umbral a la vez era examinar hasta qué punto la i
 | 100 / 500 | 0.4794 | −0.0202 | 0.00088 |
 | 100 / 1500 | 0.3788 | −0.0224 | 0.00375 |
 
-*Tabla 5. Sensibilidad de EXC a los umbrales, misma muestra y HAC5. Contrastes complementarios nominales, no una nueva familia confirmatoria. Fuentes: [tabla de sensibilidad EXC](../resultados/reporte_final/principal/tabla_07_sensibilidad_EXC.csv) y [Wald complementarios](../resultados/reporte_final/complementarios/estimacion/wald_complementarios.csv).*
+*Tabla 5. Sensibilidad de EXC a los umbrales, misma muestra y HAC5. Contrastes complementarios nominales, no una nueva familia confirmatoria. Fuentes: [tabla de sensibilidad EXC](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/resultados/reporte_final/principal/tabla_07_sensibilidad_EXC.csv) y [Wald complementarios](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/resultados/complementarios/estimacion/wald_complementarios.csv).*
 
 ![Sensibilidad de los parámetros a los umbrales](../resultados/reporte_final/principal/figuras/sensibilidad_umbrales.png)
 
@@ -439,7 +439,7 @@ Los diagnósticos de residuos incluyen distribución, gráficos cuantiles, evolu
 
 ![Diagnóstico residual de EXC](../resultados/reporte_final/principal/figuras/residuos_EXC.png)
 
-*Figura 10. Diagnóstico de residuos de EXC. Elaboración del proyecto. La [tabla de pruebas residuales](../resultados/reporte_final/principal/tabla_08_diagnosticos_residuales.csv) y los complementos conservan los resultados por empresa.*
+*Figura 10. Diagnóstico de residuos de EXC. Elaboración del proyecto. La [tabla de pruebas residuales](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/resultados/reporte_final/principal/tabla_08_diagnosticos_residuales.csv) y los complementos conservan los resultados por empresa.*
 
 La correlación contemporánea de los residuos sobre fechas comunes varía entre parejas. Por ejemplo, HAL y SLB presentan una correlación cercana a 0.704. Esta dependencia es coherente con la posibilidad de que SPY no capture todos los factores comunes, especialmente los sectoriales. No la interpretamos como identificación de un factor concreto ni como prueba de sesgo de las pendientes físicas. Sería razonable investigar benchmarks sectoriales y modelos de factores apropiados antes de cambiar la estructura financiera.
 
@@ -455,7 +455,7 @@ El flujo definitivo completo se reconstruyó en una carpeta nueva, desde los ori
 
 Esa reconstrucción se realizó en la misma computadora y reutilizó los paquetes instalados. La repetimos después en otra computadora, con Linux y Python 3.10.12, instalando las dependencias desde cero y partiendo de los mismos originales. Se aprobaron de nuevo las 102 pruebas. Las 67 tablas comparadas coincidieron: 36 con huella idéntica y 31 dentro de tolerancias numéricas (relativa $10^{-10}$ y absoluta $10^{-12}$), por diferencias de redondeo entre procesadores. Las 28 figuras fueron idénticas píxel por píxel. El calendario provisional de la etapa exploratoria, que exige la versión 4.13.1 de exchange_calendars, no se regeneró en ninguna de las dos pruebas: sus productos, conservados en el repositorio, sirven sólo como referencia del diagnóstico y no como datos de la estimación. El registro de la selección empresarial conserva la huella de una versión anterior de su documento de criterios; la diferencia está documentada y la selección es la misma. La repetibilidad numérica no equivale a una validación independiente de los supuestos.
 
-La [guía de reproducción](reproducibilidad_entrega_final.md) detalla los comandos y el [índice técnico de evidencia](evidencia_reporte_final.md) relaciona cada resultado con su origen. Las tablas y figuras se organizan en [la carpeta de resultados](../resultados/reporte_final/). La reproducción depende de los originales financieros autorizados y de las [versiones exactas de los paquetes](../requirements.txt).
+La [guía de reproducción](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/docs/reproducibilidad_entrega_final.md) detalla los comandos y el [índice técnico de evidencia](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/docs/evidencia_reporte_final.pdf) relaciona cada resultado con su origen. Las tablas y figuras se organizan en [la carpeta de resultados](https://github.com/Mata13/Proyecto_Final_Econometria_I/tree/master/resultados/reporte_final/). La reproducción depende de los originales financieros autorizados y de las [versiones exactas de los paquetes](https://github.com/Mata13/Proyecto_Final_Econometria_I/blob/master/requirements.txt).
 
 ## 12. Limitaciones y extensiones
 

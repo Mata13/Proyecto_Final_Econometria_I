@@ -6,12 +6,12 @@
 
 Preparación del 21 de diciembre de 2026 (UTC−6), sobre `feat/academic-report`,
 base Git `72d441c554f9a3134b1fd4e0b114bc5d7ee3b346`. B3 permanece congelado.
-No se crea el reporte estudiantil `docs/reporte_final.md`, no se sustituye el
+No se crea el reporte estudiantil `docs/reporte_final.pdf`, no se sustituye el
 README y no se realizan commits, push, integración remota ni cambios de visibilidad.
 En el README sólo se añade una referencia documental de cierre.
 
 La [fe de erratas](fe_erratas_CTRL-2001-11-24.md) rectifica la interpretación de
-CTRL-2001-11-24; la [preparación editorial](preparacion_reporte_final.md) contiene
+CTRL-2001-11-24; la [preparación editorial](preparacion_reporte_final.pdf) contiene
 figuras, atribuciones y rutas relativas listas para la futura redacción.
 
 ## Estado comprobado del PR y del candidato
@@ -98,7 +98,7 @@ la autorización de incorporación. No se ejecutan durante esta intervención.
    exactas del manifiesto), sin eliminar protecciones globales ni usar
    `git add -f .`. Revisar el diff preparado y escanear secretos antes de cualquier
    commit. **Nada de este paso se ejecutó aquí.**
-8. Los estudiantes completan `docs/reporte_final.md` y el README sintético de
+8. Los estudiantes completan `docs/reporte_final.pdf` y el README sintético de
    presentación/reproducción. Integran la fe de erratas, seleccionan las nuevas
    figuras y verifican contribuciones, declaraciones y atribuciones. Comprobar
    que los enlaces del mapa se resuelven desde `docs/`; los destinos financieros

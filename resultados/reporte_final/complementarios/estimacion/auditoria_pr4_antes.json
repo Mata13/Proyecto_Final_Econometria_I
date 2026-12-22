@@ -4,7 +4,7 @@
     "esquema": 1,
     "fecha": "2026-12-21 UTC-06:00",
     "commit_reproduccion": "dbb1b5fda7cce97bbec0f4f6a0876fa773e340c3",
-    "git_status_efectivo": " M README.md\n M docs/especificacion_metodologica_final.html\n M docs/itinerario.md\n M ficha_especificacion.md\n M lista_de_verificacion.md\n?? codigo/06_estimacion_b3.ipynb\n?? codigo/diagnosticos_estimacion_b3.py\n?? codigo/ejecutar_estimacion_b3.py\n?? codigo/estimacion_b3.py\n?? codigo/test_estimacion_b3.py\n?? codigo/validar_estimacion_b3.py\n?? docs/estimacion_b3.md\n?? requirements-estimacion-b3.txt\n",
+    "git_status_efectivo": " M README.md\n M docs/especificacion_metodologica_final.pdf\n M docs/itinerario.md\n M ficha_especificacion.md\n M lista_de_verificacion.md\n?? codigo/06_estimacion_b3.ipynb\n?? codigo/diagnosticos_estimacion_b3.py\n?? codigo/ejecutar_estimacion_b3.py\n?? codigo/estimacion_b3.py\n?? codigo/test_estimacion_b3.py\n?? codigo/validar_estimacion_b3.py\n?? docs/estimacion_b3.md\n?? requirements-estimacion-b3.txt\n",
     "python": "3.10.12",
     "versiones": {
       "numpy": "1.26.0",
@@ -230,7 +230,7 @@
     "esquema": 1,
     "fecha": "2026-12-21 UTC-06:00",
     "commit_reproduccion": "dbb1b5fda7cce97bbec0f4f6a0876fa773e340c3",
-    "git_status_efectivo": " M README.md\n M docs/bitacora_investigacion.md\n M docs/especificacion_metodologica_final.html\n M docs/itinerario.md\n M ficha_especificacion.md\n M lista_de_verificacion.md\n?? codigo/06_estimacion_b3.ipynb\n?? codigo/diagnosticos_estimacion_b3.py\n?? codigo/ejecutar_estimacion_b3.py\n?? codigo/estimacion_b3.py\n?? codigo/test_estimacion_b3.py\n?? codigo/validar_estimacion_b3.py\n?? docs/estimacion_b3.md\n?? requirements-estimacion-b3.txt\n",
+    "git_status_efectivo": " M README.md\n M docs/bitacora_investigacion.md\n M docs/especificacion_metodologica_final.pdf\n M docs/itinerario.md\n M ficha_especificacion.md\n M lista_de_verificacion.md\n?? codigo/06_estimacion_b3.ipynb\n?? codigo/diagnosticos_estimacion_b3.py\n?? codigo/ejecutar_estimacion_b3.py\n?? codigo/estimacion_b3.py\n?? codigo/test_estimacion_b3.py\n?? codigo/validar_estimacion_b3.py\n?? docs/estimacion_b3.md\n?? requirements-estimacion-b3.txt\n",
     "python": "3.10.12",
     "versiones": {
       "numpy": "1.26.0",
@@ -457,7 +457,7 @@
     "codigo/06_estimacion_b3.ipynb": "6fe713af1bc958b372219ba3fc15a0994f00d9567fd9d7f7a404ac016ef7e7c8",
     "docs/estimacion_b3.md": "ebae90a1f3b8519e31d462b2a0f2d400832b6f5c63b64e174ceab4cbc0eaa1f1",
     "ficha_especificacion.md": "d5acc318767955651e20570cff00c5447a76f0432752ff8c618072d000fba669",
-    "docs/especificacion_metodologica_final.html": "56b30996458438518d68c00415b1fd3555ca054eef697cbb718c98ef5699c9d2",
+    "docs/especificacion_metodologica_final.pdf": "56b30996458438518d68c00415b1fd3555ca054eef697cbb718c98ef5699c9d2",
     "datos/bursatiles/procesados_locales/conjunta_b3/base_econometrica_b3.csv": "a91f6ac9d82edc1329391822a337fb2fb3c1eaf11ce0b95fc8e751851db5bb8e",
     "datos/bursatiles/procesados_locales/estimacion_b3/cierre_previo.json": "b1f7798e6253f9d78e53c549a77daff4010fc1436e6e38a5e644fdf213431d19"
   },

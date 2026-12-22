@@ -2,7 +2,7 @@
 
 **Selección vigente (2026-12-20):** el [inventario central](empresas_candidatas.csv) se amplió para B3, preservando exactamente los 18 campos previos y las investigaciones originales. Se eligieron nueve empresas y se excluyeron 19 registros. Véanse [fundamento y reproducción](../seleccion_universo_b3.md), [resumen](../../resultados/seleccion_b3_resumen.md) y [relación empresa–episodio](../../resultados/tabla_19_empresa_episodio_b3.csv). Las afirmaciones de muestra/metodología pendientes del cierre documental anterior son antecedentes.
 
-**Alcance de las secciones siguientes:** conservan el cierre documental y los procedimientos anteriores a la selección B3. Las afirmaciones de muestra o metodología pendientes se refieren a esas fechas; las investigaciones originales y sus clasificaciones no se reescriben. La [especificación extensa](../especificacion_metodologica_final.html) y la [ficha](../../ficha_especificacion.md) contienen los acuerdos vigentes.
+**Alcance de las secciones siguientes:** conservan el cierre documental y los procedimientos anteriores a la selección B3. Las afirmaciones de muestra o metodología pendientes se refieren a esas fechas; las investigaciones originales y sus clasificaciones no se reescriben. La [especificación extensa](../especificacion_metodologica_final.pdf) y la [ficha](../../ficha_especificacion.md) contienen los acuerdos vigentes.
 
 Esta carpeta reúne evidencia para justificar la exposición física, tecnológica o económica de posibles emisores antes de observar sus rendimientos. Orienta el cruce con la información física y la posterior investigación financiera. El cierre documental del 16 de diciembre de 2026 es provisional: no fija muestra, fenómenos definitivos, hipótesis ni metodología.
 

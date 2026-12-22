@@ -1,6 +1,6 @@
 # `datos/omni_tormentas/` — Datos del viento solar y del campo magnético de la Tierra durante 19 tormentas geomagnéticas
 
-**Uso vigente (20 dic 2026):** esta carpeta conserva la selección exploratoria de 19 archivos, sus variables y comprobaciones físicas. El modelo actual es [B3](../../docs/especificacion_metodologica_final.html), con [nueve empresas](../../docs/seleccion_universo_b3.md), SPY ajustado y bisagras independientes Dst/AE sobre toda la serie continua elegible por cierre a cierre UTC. Las reglas Dst ≤ −200 nT del catálogo no son umbrales definitivos B3. El estudio de eventos, aerolíneas y ventanas descritos como motivación original en §9 son antecedentes, no el diseño financiero vigente.
+**Uso vigente (20 dic 2026):** esta carpeta conserva la selección exploratoria de 19 archivos, sus variables y comprobaciones físicas. El modelo actual es [B3](../../docs/especificacion_metodologica_final.pdf), con [nueve empresas](../../docs/seleccion_universo_b3.md), SPY ajustado y bisagras independientes Dst/AE sobre toda la serie continua elegible por cierre a cierre UTC. Las reglas Dst ≤ −200 nT del catálogo no son umbrales definitivos B3. El estudio de eventos, aerolíneas y ventanas descritos como motivación original en §9 son antecedentes, no el diseño financiero vigente.
 
 > **En una frase:** cada archivo de esta carpeta es una tabla, hora por hora, de lo que
 > llegaba del Sol a la Tierra (viento solar y su campo magnético) y de qué tan fuerte

@@ -1,6 +1,6 @@
 # Lista de verificación antes de entregar — B3
 
-Adaptación de `Clase_15_CodigoAsistidoPorIA/05_Reproducibilidad/lista_de_verificacion.md`, actualizada el **21 de diciembre de 2026 (UTC−6)** sobre `master` `dbb1b5f` para la etapa de estimación. Referencias vigentes: [ficha](ficha_especificacion.md) y [HTML](docs/especificacion_metodologica_final.html). Conserva los siete apartados de la materia.
+Adaptación de `Clase_15_CodigoAsistidoPorIA/05_Reproducibilidad/lista_de_verificacion.md`, actualizada el **21 de diciembre de 2026 (UTC−6)** sobre `master` `dbb1b5f` para la etapa de estimación. Referencias vigentes: [ficha](ficha_especificacion.md) y [HTML](docs/especificacion_metodologica_final.pdf). Conserva los siete apartados de la materia.
 
 - `[x]` = comprobado; se identifica la evidencia y, si corresponde, su ejecución histórica.
 - `[ ]` = pendiente; incluye comprobaciones posteriores a sincronización/estimación, aún no ejecutadas.

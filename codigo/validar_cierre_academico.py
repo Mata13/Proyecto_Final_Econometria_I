@@ -23,7 +23,7 @@ DOCUMENTOS_EDITABLES = {
     "README.md", "docs/marco_conceptual.md", "docs/plan_datos_eventos.md",
     "datos/eventos/README.md", "datos/omni_eventos/README.md",
     "docs/investigacion_empresas_candidatas/investigacion_complementaria/investigacion_documental_geomagnetica.md",
-    "docs/evidencia_reporte_final.md", "docs/reproducibilidad_entrega_final.md",
+    "docs/evidencia_reporte_final.pdf", "docs/reproducibilidad_entrega_final.md",
     "docs/reporte_fisico_b3_definitivo.md", "resultados/README_entrega_final.md",
 }
 EXCLUIR = {".git", "__pycache__", ".pytest_cache", ".ipynb_checkpoints", ".cache", ".agents", ".codex", ".aws"}
@@ -203,7 +203,7 @@ def main():
         imagenes.append({"ruta": str(p.relative_to(RAIZ)), "dimension": dimension, "sha256": sha(p)})
 
     # Enlaces reales nuevos + referencias destinadas al reporte aún reservado.
-    documentos = DOCUMENTOS_EDITABLES | {"docs/fe_erratas_CTRL-2001-11-24.md", "docs/preparacion_reporte_final.md", "docs/cierre_academico.md"}
+    documentos = DOCUMENTOS_EDITABLES | {"docs/fe_erratas_CTRL-2001-11-24.md", "docs/preparacion_reporte_final.pdf", "docs/cierre_academico.md"}
     rotos = []
     for s in sorted(documentos):
         p = RAIZ / s
@@ -249,7 +249,7 @@ def main():
         "enlaces_fisicos_con_origen": enlaces_origen, "enlaces_relativos_rotos": rotos,
         "mapa_rutas_filas": len(filas), "insumos_clasificados": len(insumos),
         "imagenes": imagenes, "render_github_remoto_probado": False,
-        "reporte_academico_creado": (RAIZ / "docs/reporte_final.md").exists(),
+        "reporte_academico_creado": (RAIZ / "docs/reporte_final.pdf").exists(),
     }
     guardar(AUD / "revision_entrega.json", revision)
     assert not hallazgos and not caches_transferibles and not sensibles_seguidos

@@ -77,7 +77,7 @@ def validar():
         if p not in ["bloques_preseleccionados.csv"]:
             exigir(sha(path) == h, "Producto no reproducido: "+p)
     docs = ["README.md", "ficha_especificacion.md", "lista_de_verificacion.md",
-            "docs/especificacion_metodologica_final.html", "docs/itinerario.md",
+            "docs/especificacion_metodologica_final.pdf", "docs/itinerario.md",
             "docs/bitacora_investigacion.md", "docs/estimacion_b3.md"]
     guardar_json(LOCAL/"validacion_final.json", {
         "fecha": "2026-12-21 UTC-06:00", **integridad, "pruebas": suites,

@@ -1,10 +1,10 @@
 # Ficha de especificación
 
-> El [reporte académico](docs/reporte_final.md) presenta los resultados de esta especificación. En esta ficha, «B3» es el identificador interno del modelo por regímenes, y una clave como «D100/A1000» indica los umbrales en nT de Dst y AE.
+> El [reporte académico](docs/reporte_final.pdf) presenta los resultados de esta especificación. En esta ficha, «B3» es el identificador interno del modelo por regímenes, y una clave como «D100/A1000» indica los umbrales en nT de Dst y AE.
 
 Proyecto final de Econometría I (Facultad de Ciencias, UNAM, 2027-I). Conserva los siete apartados del formato de `Clase_15_CodigoAsistidoPorIA/01_Escribir_con_especificacion/ficha_especificacion.md`.
 
-**Actualización: 21 de diciembre de 2026 (UTC−6).** Síntesis formal del [HTML vigente](docs/especificacion_metodologica_final.html), que conserva la especificación extensa y el registro de decisiones. Sustituye la ficha anterior de eventos. **Cierre previo a estimar:** D100/A1000, HAC5 y dos familias Holm; [procedimiento](docs/estimacion_b3.md). B3 reutiliza la base y diagnósticos auditados; resultados financieros exclusivamente locales.
+**Actualización: 21 de diciembre de 2026 (UTC−6).** Síntesis formal del [HTML vigente](docs/especificacion_metodologica_final.pdf), que conserva la especificación extensa y el registro de decisiones. Sustituye la ficha anterior de eventos. **Cierre previo a estimar:** D100/A1000, HAC5 y dos familias Holm; [procedimiento](docs/estimacion_b3.md). B3 reutiliza la base y diagnósticos auditados; resultados financieros exclusivamente locales.
 
 ## 1. Pregunta empírica
 
@@ -108,11 +108,11 @@ La actividad física no responde a decisiones bursátiles, pero ello no demuestr
 
 Dst/AE son proxies agregadas: no observan dosis local, todos los eslabones tecnológicos ni daño. Los extremos pierden duración y secuencia; fines de semana y otros intervalos largos tienen más oportunidades de contener picos. La calidad provisional/*quick look*, el sesgo de disponibilidad/supervivencia y la selección documental hacia tormentas severas restringen alcance y potencia. RTX y EXC tienen sólo 35 activaciones Dst en 26 bloques y ocho Dst aisladas; AE 99/114 activaciones. Tres bloques concentran ~72% de Z_D² y ~53%/~50% de Z_A². Su leverage previo máximo ronda 0.39 y toda su física es reciente/provisional/quick look. Esto restringe soporte independiente y precisión. Las exclusiones individuales de los tres bloques dominantes por bisagra, preseleccionados por Z², son sólo diagnósticos; no sustituyen la muestra principal.
 
-El [registro de decisiones del HTML](docs/especificacion_metodologica_final.html#decisiones) conserva, para las simplificaciones, decisión, motivación, supuesto, alcance, alternativa y su valor/costo. Paneles, factores sectoriales, índices locales, dinámica, datos intradía o diseños causales son extensiones de investigación, no requisitos de la implementación presente. La estimación describe asociaciones condicionales; no identifica causalidad.
+El [registro de decisiones del HTML](docs/especificacion_metodologica_final.pdf#decisiones) conserva, para las simplificaciones, decisión, motivación, supuesto, alcance, alternativa y su valor/costo. Paneles, factores sectoriales, índices locales, dinámica, datos intradía o diseños causales son extensiones de investigación, no requisitos de la implementación presente. La estimación describe asociaciones condicionales; no identifica causalidad.
 
 ## Referencias y trazabilidad
 
-- [HTML metodológico](docs/especificacion_metodologica_final.html): ecuación, unidades, hipótesis, diagnóstico y alternativas vigentes.
+- [HTML metodológico](docs/especificacion_metodologica_final.pdf): ecuación, unidades, hipótesis, diagnóstico y alternativas vigentes.
 - [Selección B3](docs/seleccion_universo_b3.md), [criterios financieros](docs/criterios_tratamiento_datos_financieros.md), [itinerario](docs/itinerario.md) y [lista de verificación](lista_de_verificacion.md): evidencia especializada, secuencia y estados.
 - King, J. H., & Papitashvili, N. E. (2005). Solar wind spatial scales in and comparisons of hourly Wind and ACE plasma and magnetic field data. *Journal of Geophysical Research, 110*, A02104. https://doi.org/10.1029/2004JA010649
 - Brown y Warner (1985) y MacKinlay (1997) se conservan en el [marco conceptual](docs/marco_conceptual.md#11-referencias) como referencias del diseño histórico de eventos; no fundamentan una especificación AR/CAR vigente.

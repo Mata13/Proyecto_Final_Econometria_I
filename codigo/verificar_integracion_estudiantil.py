@@ -111,7 +111,7 @@ def prueba_preparacion():
 
 
 def main():
-    reporte = (RAIZ/'docs/reporte_final.md').read_text()
+    reporte = (RAIZ/'docs/reporte_final.pdf').read_text()
     readme = (RAIZ/'README.md').read_text()
     checks = []
 
@@ -278,7 +278,7 @@ def main():
     # Rutas desde cada documento; distinguir destinos privados de enlaces rotos.
     mapa = {x['destino_entrega']: x for x in filas('resultados/reporte_final/mapa_rutas_entrega.csv') if x['destino_entrega']}
     enlaces = []
-    for nombre in ['README.md', 'docs/reporte_final.md', 'lista_de_verificacion.md', 'docs/cierre_entrega_estudiantes.md', 'docs/reproducibilidad_entrega_final.md']:
+    for nombre in ['README.md', 'docs/reporte_final.pdf', 'lista_de_verificacion.md', 'docs/cierre_entrega_estudiantes.md', 'docs/reproducibilidad_entrega_final.md']:
         texto = (RAIZ/nombre).read_text()
         for url in re.findall(r'!?\[[^\]]*\]\(([^)]+)\)', texto):
             if urlsplit(url).scheme or url.startswith('//'):
@@ -301,7 +301,7 @@ def main():
             enlaces.append({'documento': nombre, 'enlace': url, 'destino': rel, 'estado': estado})
     tabla('rutas_verificadas.csv', enlaces)
     lineas_cifras = []
-    for nombre, texto in [('README.md', readme), ('docs/reporte_final.md', reporte)]:
+    for nombre, texto in [('README.md', readme), ('docs/reporte_final.pdf', reporte)]:
         seccion = ''
         for n, linea in enumerate(texto.splitlines(), 1):
             if linea.startswith('#'):
@@ -313,13 +313,13 @@ def main():
             elif re.match(r'###? [23]\.', seccion):
                 clase, fuentes = 'física/documental; contraste de registros locales y confirmación bibliográfica humana', 'docs/marco_conceptual.md; resultados/tabla_07_resumen_omni_eventos.csv; resultados/tabla_16_serie_continua_dst_ae.csv; resultados/reporte_final/figuras/manifiesto_figuras_reporte.json; docs/investigacion_empresas_candidatas/investigacion_inicial/; docs/investigacion_empresas_candidatas/investigacion_complementaria/'
             else:
-                clase, fuentes = 'resultados/diseño o metadatos del texto estudiantil', 'cotejo_cifras.csv; docs/evidencia_reporte_final.md; ficha_especificacion.md; texto estudiantil recibido'
+                clase, fuentes = 'resultados/diseño o metadatos del texto estudiantil', 'cotejo_cifras.csv; docs/evidencia_reporte_final.pdf; ficha_especificacion.md; texto estudiantil recibido'
             lineas_cifras.append({'documento': nombre, 'linea': n, 'seccion': seccion, 'texto': linea, 'clase_y_alcance': clase, 'fuentes': fuentes})
     tabla('inventario_lineas_con_cifras.csv', lineas_cifras)
     # Existencia/decodificación de figuras elegidas, incluso las aún privadas.
     from PIL import Image
     figuras = []
-    for nombre, texto in [('README.md', readme), ('docs/reporte_final.md', reporte)]:
+    for nombre, texto in [('README.md', readme), ('docs/reporte_final.pdf', reporte)]:
         for url in re.findall(r'!\[[^\]]*\]\(([^)]+)\)', texto):
             p = ((RAIZ/nombre).parent/url).resolve()
             rel = str(p.relative_to(RAIZ))
@@ -341,10 +341,10 @@ def main():
             faltantes.append(ruta)
         elif sha(p) != h:
             modificados.append(ruta)
-    autorizados = {'.gitignore', 'README.md', 'docs/reporte_final.md', 'lista_de_verificacion.md',
+    autorizados = {'.gitignore', 'README.md', 'docs/reporte_final.pdf', 'lista_de_verificacion.md',
                    'ficha_especificacion.md', 'codigo/reproducir_entrega_final.py',
                    'docs/bitacora_investigacion.md', 'docs/itinerario.md',
-                   'docs/preparacion_reporte_final.md', 'docs/evidencia_reporte_final.md',
+                   'docs/preparacion_reporte_final.pdf', 'docs/evidencia_reporte_final.pdf',
                    'docs/reproducibilidad_entrega_final.md', 'docs/cierre_academico.md',
                    'resultados/README_entrega_final.md'}
     assert not faltantes and set(modificados) <= autorizados, (faltantes, modificados)

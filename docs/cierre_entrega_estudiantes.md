@@ -4,11 +4,11 @@
 
 22 de diciembre de 2026 (UTC−6), rama `feat/final-report`, base `f85cb59239c7476039632d964a14530771d5f971`.
 
-Se integró `README_final.md` como [README de la raíz](../README.md), conservando el archivo recibido. El [reporte estudiantil](reporte_final.md) ya estaba en su destino solicitado y se revisó allí. Se conservaron su estructura, estilo narrativo, contenido conceptual, metodología e interpretación. No se ejecutaron cuadernos, descargas, nuevos análisis ni estimaciones. No se hicieron commits, push ni cambios en el índice Git.
+Se integró `README_final.md` como [README de la raíz](../README.md), conservando el archivo recibido. El [reporte estudiantil](reporte_final.pdf) ya estaba en su destino solicitado y se revisó allí. Se conservaron su estructura, estilo narrativo, contenido conceptual, metodología e interpretación. No se ejecutaron cuadernos, descargas, nuevos análisis ni estimaciones. No se hicieron commits, push ni cambios en el índice Git.
 
 ## Cifras y correcciones
 
-El [cotejo por cifra](../resultados/reporte_final/auditoria/integracion_estudiantil/cotejo_cifras.csv) contrasta los cinco cuadros del reporte con los CSV originales: muestra/primer cierre, regímenes, coeficientes e IC, Wald/Holm y sensibilidades de EXC. Incluye las cifras principales repetidas en el README, ajuste incremental, sensibilidad de covarianza, exclusiones de EXC, signos, pruebas residuales y los comprobantes históricos de reproducción. Las fuentes y sus hashes se contrastan con la procedencia de las tablas y el [índice de evidencia](evidencia_reporte_final.md).
+El [cotejo por cifra](../resultados/reporte_final/auditoria/integracion_estudiantil/cotejo_cifras.csv) contrasta los cinco cuadros del reporte con los CSV originales: muestra/primer cierre, regímenes, coeficientes e IC, Wald/Holm y sensibilidades de EXC. Incluye las cifras principales repetidas en el README, ajuste incremental, sensibilidad de covarianza, exclusiones de EXC, signos, pruebas residuales y los comprobantes históricos de reproducción. Las fuentes y sus hashes se contrastan con la procedencia de las tablas y el [índice de evidencia](evidencia_reporte_final.pdf).
 
 | Lugar | Texto recibido | Texto integrado | Justificación |
 |---|---|---|---|

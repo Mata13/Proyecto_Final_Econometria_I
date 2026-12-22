@@ -1,6 +1,6 @@
 # Lista de verificación antes de entregar — B3
 
-Adaptación de `Clase_15_CodigoAsistidoPorIA/05_Reproducibilidad/lista_de_verificacion.md`, actualizada el **22 de diciembre de 2026 (UTC−6)** para la integración estudiantil sobre `feat/final-report`, base `f85cb59`. Referencias vigentes: [ficha](ficha_especificacion.md) y [HTML](docs/especificacion_metodologica_final.html). Conserva los siete apartados de la materia.
+Adaptación de `Clase_15_CodigoAsistidoPorIA/05_Reproducibilidad/lista_de_verificacion.md`, actualizada el **22 de diciembre de 2026 (UTC−6)** para la integración estudiantil sobre `feat/final-report`, base `f85cb59`. Referencias vigentes: [ficha](ficha_especificacion.md) y [HTML](docs/especificacion_metodologica_final.pdf). Conserva los siete apartados de la materia.
 
 - `[x]` = comprobado; se identifica la evidencia y, si corresponde, su ejecución histórica.
 - `[ ]` = pendiente; incluye comprobaciones posteriores a sincronización/estimación, aún no ejecutadas.
@@ -94,7 +94,7 @@ causalidad ni suficiencia de episodios físicos independientes.
 ## Preparación de evidencia para entrega · 21 dic 2026
 
 - [x] Base y rama verificadas contra GitHub; origen público y colecciones financieras completas ignoradas.
-- [x] [Índice técnico](docs/evidencia_reporte_final.md), inventario local, tablas/figuras principales y complementarios con procedencia generados por código.
+- [x] [Índice técnico](docs/evidencia_reporte_final.pdf), inventario local, tablas/figuras principales y complementarios con procedencia generados por código.
 - [x] Copia nueva sin procesados financieros locales iniciales: reconstrucción definitiva y 102 pruebas; 96/97 productos idénticos por SHA, diferencia documental explicada.
 - [x] Verificación alternativa HAC sobre muestras reales, reconstrucción desde originales, Holm y calendario; máximos/tolerancias en el informe local de auditoría.
 - [x] Una fuente documental histórica discrepante explicada y recuperada desde Git; manifiestos anteriores preservados.

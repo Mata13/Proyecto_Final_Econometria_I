@@ -2,7 +2,7 @@
 
 Lista de pendientes que aún no se han incorporado al itinerario del proyecto. El itinerario contempla los pasos necesarios para completar la etapa en curso. Una vez concluida esta etapa, se elaborará un nuevo itinerario para la siguiente fase del proyecto. En esta sección se registran los pendientes que no se han incorporado al itinerario vigente, pero que deberán resolverse a continuación.
 
-**Actualización: 20 de diciembre de 2026.** El [itinerario](itinerario.md) contiene la secuencia vigente B3; esta lista conserva tareas complementarias y antecedentes, sin autorizar ampliaciones de alcance. El [HTML](especificacion_metodologica_final.html) y la [ficha](../ficha_especificacion.md) son las especificaciones vigentes. Los umbrales definitivos, base sincronizada e inferencia siguen pendientes; la selección de nueve empresas y SPY ajustado ya están cerrados.
+**Actualización: 20 de diciembre de 2026.** El [itinerario](itinerario.md) contiene la secuencia vigente B3; esta lista conserva tareas complementarias y antecedentes, sin autorizar ampliaciones de alcance. El [HTML](especificacion_metodologica_final.pdf) y la [ficha](../ficha_especificacion.md) son las especificaciones vigentes. Los umbrales definitivos, base sincronizada e inferencia siguen pendientes; la selección de nueve empresas y SPY ajustado ya están cerrados.
 
 ## Documentación y consistencia
 

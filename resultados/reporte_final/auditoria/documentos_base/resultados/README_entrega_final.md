@@ -1,6 +1,6 @@
 # Productos preparados para la entrega
 
-El índice técnico está en [docs/evidencia_reporte_final.md](../docs/evidencia_reporte_final.md)
+El índice técnico está en [docs/evidencia_reporte_final.pdf](../docs/evidencia_reporte_final.pdf)
 y las instrucciones en [docs/reproducibilidad_entrega_final.md](../docs/reproducibilidad_entrega_final.md).
 
 La colección completa se prepara en `resultados/entrega_final_local/`, ignorada

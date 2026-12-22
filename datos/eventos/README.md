@@ -2,7 +2,7 @@
 
 > **Lectura obligatoria del catálogo histórico:** [fe de erratas de CTRL-2001-11-24](../../docs/fe_erratas_CTRL-2001-11-24.md). Aunque las tablas conservan tipo/control y sus campos históricos, CMP/S02 documenta afectación operativa (89.9 A y disparo de filtros en Chester). No usar esa fila como evidencia de ausencia de afectación; B3 no cambia.
 
-**Alcance vigente B3 (20 dic 2026):** estas tablas conservan evidencia y cronología del catálogo. Las referencias posteriores a posibles días 0 son antecedentes del estudio de eventos. El [modelo B3](../../docs/especificacion_metodologica_final.html) utiliza toda la serie continua elegible, mínimo Dst/máximo AE por intervalo cierre a cierre UTC y SPY ajustado; los protones u otras variables aquí documentadas no son regresores adicionales de su especificación principal. La cobertura documental no acredita daño empresarial, sincronización ni capacidad predictiva.
+**Alcance vigente B3 (20 dic 2026):** estas tablas conservan evidencia y cronología del catálogo. Las referencias posteriores a posibles días 0 son antecedentes del estudio de eventos. El [modelo B3](../../docs/especificacion_metodologica_final.pdf) utiliza toda la serie continua elegible, mínimo Dst/máximo AE por intervalo cierre a cierre UTC y SPY ajustado; los protones u otras variables aquí documentadas no son regresores adicionales de su especificación principal. La cobertura documental no acredita daño empresarial, sincronización ni capacidad predictiva.
 
 Dos tablas capturadas a mano a partir de fuentes externas. Junto con los datos OMNI de
 `datos/omni_eventos/` y los registros de Luis, alimentan la tabla maestra

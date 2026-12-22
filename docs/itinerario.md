@@ -1,6 +1,6 @@
 # Itinerario de trabajo
 
-> **Estado al 22 de diciembre de 2026:** el [reporte](reporte_final.md), el [README](../README.md) y la [guía de reproducción](reproducibilidad_entrega_final.md) están integrados. El repositorio ya es privado. Las etapas siguientes se conservan como registro histórico.
+> **Estado al 22 de diciembre de 2026:** el [reporte](reporte_final.pdf), el [README](../README.md) y la [guía de reproducción](reproducibilidad_entrega_final.md) están integrados. El repositorio ya es privado. Las etapas siguientes se conservan como registro histórico.
 
 **Actualización: 21 de diciembre de 2026 (UTC−6).** B3 y nueve empresas conservados; sincronización, diagnósticos conjuntos y etapa de estimación B3 completados, con productos locales. La [selección documentada](seleccion_universo_b3.md) actualiza los planes anteriores: las reconstrucciones de instrumentos excluidos y referencias internacionales no son requisitos para avanzar.
 
@@ -26,7 +26,7 @@
 
 La tabla 16 acredita 250,560 horas por índice; los intervalos definitivos usan 250,439 horas únicas completas. Dst provisional y AE *quick look* desde 2021 limitan homogeneidad, especialmente RTX/EXC. La base sincronizada y los 19 episodios representados no certifican independencia ni suficiencia de inferencia. SPY puede dejar factores sin controlar y absorber respuesta común al mercado.
 
-El [HTML](especificacion_metodologica_final.html) fija la especificación extensa y alternativas, la [ficha](../ficha_especificacion.md) la sintetiza, este itinerario organiza implementación, la [bitácora](bitacora_investigacion.md) conserva historia y los documentos especializados aportan evidencia.
+El [HTML](especificacion_metodologica_final.pdf) fija la especificación extensa y alternativas, la [ficha](../ficha_especificacion.md) la sintetiza, este itinerario organiza implementación, la [bitácora](bitacora_investigacion.md) conserva historia y los documentos especializados aportan evidencia.
 
 Permanece el pendiente administrativo de anexar el documento de permiso anunciado, conservando la confirmación previa y las huellas. No se programan nuevas descargas ni investigaciones extensas de instrumentos excluidos. La etapa B3 implementa y ejecuta las 72 especificaciones, el notebook reproducible y sus verificaciones; las cifras se conservan en el reporte local. Pendiente: revisión e interpretación final por ambos integrantes y anexar el permiso anunciado. No se altera la muestra a la vista de resultados. No hubo descargas, cambios de dependencias, commits ni push.
 
@@ -40,7 +40,7 @@ Permanece el pendiente administrativo de anexar el documento de permiso anunciad
 ## Preparación de evidencia para entrega · 21 dic 2026
 
 - [x] Rama `feat/final-delivery` sobre `master` actualizado `9afa08b`; visibilidad pública comprobada en GitHub, sin modificarla.
-- [x] Inventario técnico y colección de ocho tablas principales, ocho figuras existentes y complementarios; [índice para redactar y auditar](evidencia_reporte_final.md).
+- [x] Inventario técnico y colección de ocho tablas principales, ocho figuras existentes y complementarios; [índice para redactar y auditar](evidencia_reporte_final.pdf).
 - [x] Originales y productos anteriores conservados; huella documental histórica desactualizada identificada y explicada sin reescribir el manifiesto antiguo.
 - [x] Copia nueva con originales financieros y sin procesados locales iniciales: reconstrucción definitiva, cuadernos y 102 pruebas aprobadas. 96/97 productos coinciden por SHA; sólo cambia el conteo de antecedentes en una frase del reporte técnico.
 - [x] Verificaciones independientes consolidadas; referencia HAC adicional sobre muestras reales con huecos, rendimientos desde originales y Holm contra statsmodels.

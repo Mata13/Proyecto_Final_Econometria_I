@@ -14,7 +14,7 @@ Tabla de intervalos para la agregación física: [`resultados/financiero/interva
 
 **Las referencias a procesamiento pendiente que siguen describen el estado anterior a esta implementación.** La sincronización física, umbrales definitivos, estimación y diagnósticos de residuos siguen pendientes.
 
-**Especificación y próxima etapa:** el [HTML B3](../../docs/especificacion_metodologica_final.html) es la referencia extensa y la [ficha](../../ficha_especificacion.md) su síntesis. La implementación pendiente se organiza en el [itinerario](../../docs/itinerario.md); los comandos siguientes documentan herramientas existentes y no indican que esta intervención documental las haya ejecutado.
+**Especificación y próxima etapa:** el [HTML B3](../../docs/especificacion_metodologica_final.pdf) es la referencia extensa y la [ficha](../../ficha_especificacion.md) su síntesis. La implementación pendiente se organiza en el [itinerario](../../docs/itinerario.md); los comandos siguientes documentan herramientas existentes y no indican que esta intervención documental las haya ejecutado.
 
 ## Selección B3 vigente (20 de diciembre de 2026)
 

@@ -10,7 +10,7 @@ el registro horario con hora HR es el promedio de HR:00 a HR+1:00 («average for
 "1" is from 01:00 to 02:00»). Por eso aquí cada hora se identifica por su
 INICIO y ocupa el intervalo semiabierto [HR, HR+1h).
 
-Regla de inclusión (docs/especificacion_metodologica_final.html): una hora
+Regla de inclusión (docs/especificacion_metodologica_final.pdf): una hora
 entra en el intervalo (cierre_anterior, cierre] sólo si TODO su intervalo
 horario está contenido entre los dos cierres:
 

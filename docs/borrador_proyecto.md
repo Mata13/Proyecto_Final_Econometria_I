@@ -2,11 +2,11 @@
 
 *Borrador del proyecto final de Econometría I*
 
-Este texto conserva el fundamento físico y económico de la investigación y el historial de alternativas. La especificación vigente se desarrolla en el [HTML metodológico](especificacion_metodologica_final.html) y se resume formalmente en la [ficha](../ficha_especificacion.md); el [itinerario](itinerario.md) indica las tareas pendientes.
+Este texto conserva el fundamento físico y económico de la investigación y el historial de alternativas. La especificación vigente se desarrolla en el [HTML metodológico](especificacion_metodologica_final.pdf) y se resume formalmente en la [ficha](../ficha_especificacion.md); el [itinerario](itinerario.md) indica las tareas pendientes.
 
 ## Síntesis metodológica vigente — 20 de diciembre de 2026
 
-La pregunta es si la intensidad geomagnética se asocia con la media condicional del rendimiento de empresas potencialmente expuestas, considerando SPY. Se adopta **B3 continuo por regímenes físicos**, con funciones bisagra, una ecuación MCO por empresa y parámetros constantes en su tramo. Se usan rendimientos logarítmicos porcentuales de cierres ajustados, SPY ajustado como única proxy del S&P 500, mínimo Dst y máximo AE por intervalo efectivo cierre a cierre UTC. La activación es independiente; no se incluyen interacción, rezagos, agravamiento/recuperación ni controles macroeconómicos adicionales. La ecuación, escala por 100 nT de exceso, coeficientes y contrastes bilaterales individuales/conjunto se conservan en [HTML, §3 y §6](especificacion_metodologica_final.html#modelo).
+La pregunta es si la intensidad geomagnética se asocia con la media condicional del rendimiento de empresas potencialmente expuestas, considerando SPY. Se adopta **B3 continuo por regímenes físicos**, con funciones bisagra, una ecuación MCO por empresa y parámetros constantes en su tramo. Se usan rendimientos logarítmicos porcentuales de cierres ajustados, SPY ajustado como única proxy del S&P 500, mínimo Dst y máximo AE por intervalo efectivo cierre a cierre UTC. La activación es independiente; no se incluyen interacción, rezagos, agravamiento/recuperación ni controles macroeconómicos adicionales. La ecuación, escala por 100 nT de exceso, coeficientes y contrastes bilaterales individuales/conjunto se conservan en [HTML, §3 y §6](especificacion_metodologica_final.pdf#modelo).
 
 El universo definitivo es **PEG, IRDM, GSAT, DE, HAL, SLB, RTX, EXC y TRMB**, con los recortes y reservas de la [selección](seleccion_universo_b3.md). Se usa toda la historia continua elegible por firma, sin exigir panel balanceado ni afectación propia en cada episodio. Los 47,230 pares potenciales y los 19 episodios únicos cubiertos son diagnósticos por fechas civiles/ventanas documentales, no observaciones sincronizadas, exposiciones independientes ni capacidad predictiva acreditada.
 
@@ -14,7 +14,7 @@ Los umbrales definitivos quedan pendientes del soporte sincronizado: principales
 
 La interpretación será de **asociaciones condicionadas a SPY, sin atribución causal demostrada**. SPY no controla necesariamente todos los factores sistemáticos, sectoriales o macroeconómicos y puede absorber parte de una respuesta geomagnética común. La condición externa del fenómeno no garantiza exogeneidad econométrica. Faltan sincronización, diagnóstico de soporte, congelación de umbrales/inferencia y estimación. HAC y la política de multiplicidad conservan el estado de propuestas operativas del HTML.
 
-El [registro de decisiones](especificacion_metodologica_final.html#decisiones) documenta motivación, restricción, consecuencias, alternativa, valor y recursos de cada simplificación. Placebos, AR/CAR, paneles, SUR, instrumentos, dinámica y otros controles son antecedentes o extensiones, no requisitos adicionales de B3.
+El [registro de decisiones](especificacion_metodologica_final.pdf#decisiones) documenta motivación, restricción, consecuencias, alternativa, valor y recursos de cada simplificación. Placebos, AR/CAR, paneles, SUR, instrumentos, dinámica y otros controles son antecedentes o extensiones, no requisitos adicionales de B3.
 
 ## Antecedentes de planteamiento y alternativas — texto histórico
 

@@ -1,6 +1,6 @@
 # Índice técnico de evidencia
 
-Este índice relaciona cada resultado del [reporte](reporte_final.md) con el archivo del que proviene y el programa que lo genera. «B3» es el identificador interno del modelo por regímenes.
+Este índice relaciona cada resultado del [reporte](reporte_final.pdf) con el archivo del que proviene y el programa que lo genera. «B3» es el identificador interno del modelo por regímenes.
 
 El control CTRL-2001-11-24 del catálogo tiene una [fe de erratas](fe_erratas_CTRL-2001-11-24.md): su clasificación histórica no acredita ausencia de afectación.
 

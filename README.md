@@ -15,7 +15,7 @@ Las tormentas geomagnéticas pueden perturbar tecnologías de transmisión eléc
 
 ![Mecanismo conceptual](resultados/reporte_final/figuras/DAG_mecanismo_causal.svg)
 
-El diseño final es un **modelo de regresión continua por regímenes de activación geomagnética** (en adelante, modelo por regímenes), con una ecuación por empresa. Es un estudio de asociación contemporánea en media condicional, no un diseño de identificación causal ni un estudio de eventos AR/CAR. La trayectoria de decisiones, el marco físico, los datos, los diagnósticos y la discusión de resultados se desarrollan en el **[reporte académico completo](docs/reporte_final.md)**.
+El diseño final es un **modelo de regresión continua por regímenes de activación geomagnética** (en adelante, modelo por regímenes), con una ecuación por empresa. Es un estudio de asociación contemporánea en media condicional, no un diseño de identificación causal ni un estudio de eventos AR/CAR. La trayectoria de decisiones, el marco físico, los datos, los diagnósticos y la discusión de resultados se desarrollan en el **[reporte académico completo](docs/reporte_final.pdf)**.
 
 ## Datos y metodología
 
@@ -41,7 +41,7 @@ $$
 
 Los intervalos de la figura son marginales, no simultáneos. La evidencia no permite sostener una asociación contemporánea robusta bajo la especificación estudiada; tampoco demuestra ausencia de efectos, causalidad o irrelevancia económica. Los tramos cortos, la concentración en pocos bloques, el control de mercado agregado y la posibilidad de efectos dinámicos o sobre volatilidad delimitan las conclusiones.
 
-[Tablas y figuras de resultados](resultados/reporte_final/) · [Índice de evidencia: origen de cada cifra](docs/evidencia_reporte_final.md)
+[Tablas y figuras de resultados](resultados/reporte_final/) · [Índice de evidencia: origen de cada cifra](docs/evidencia_reporte_final.pdf)
 
 ## Reproducción y verificación
 
@@ -90,7 +90,7 @@ El orden de ejecución es: eventos y exploración física, selección de empresa
 
 **Documentos**
 
-- [Ficha de especificación](ficha_especificacion.md) y [especificación metodológica extensa](docs/especificacion_metodologica_final.html)
+- [Ficha de especificación](ficha_especificacion.md) y [especificación metodológica extensa](docs/especificacion_metodologica_final.pdf)
 - [Lista de verificación](lista_de_verificacion.md)
 - [Guía detallada de reproducción](docs/reproducibilidad_entrega_final.md)
 - [Procesamiento financiero](codigo/financiero/PROCESAMIENTO_B3.md), [agregación física](docs/fisica_b3_agregacion.md), [diagnóstico conjunto](docs/diagnostico_conjunto_b3.md) y [estimación](docs/estimacion_b3.md)

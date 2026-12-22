@@ -380,7 +380,7 @@ def empaquetar():
     (destino/'LEER_ANTES_DE_REPRODUCIR.md').write_text(
         '# Candidato local para incorporación privada\n\n'
         'El README se conserva como antecedente, sin redactar la entrega académica. '
-        'Consultar `docs/reproducibilidad_entrega_final.md` y `docs/evidencia_reporte_final.md`. '
+        'Consultar `docs/reproducibilidad_entrega_final.md` y `docs/evidencia_reporte_final.pdf`. '
         'El paquete no contiene `.git`: incorporarlo en el repositorio privado autorizado antes de la prueba de clonación.\n\n'
         '`requirements.txt` es el cierre exacto del entorno B3 Python 3.10.12; '
         'el archivo histórico original se conserva en `entornos/requirements-fisico-historico.txt`. '
