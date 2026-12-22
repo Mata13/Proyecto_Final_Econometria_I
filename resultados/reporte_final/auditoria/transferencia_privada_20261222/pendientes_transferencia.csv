@@ -1,0 +1,3 @@
+destino,origen,sha256,bytes,motivo
+resultados/reporte_final/complementarios/conjunta/base_econometrica_b3.csv,resultados/entrega_final_local/complementarios/conjunta/base_econometrica_b3.csv,a91f6ac9d82edc1329391822a337fb2fb3c1eaf11ce0b95fc8e751851db5bb8e,47748874,espacio insuficiente; original congelado disponible y preparado para Git en su ruta original
+resultados/reporte_final/complementarios/conjunta/observaciones.csv,resultados/entrega_final_local/complementarios/conjunta/observaciones.csv,57e6c2e4c92f9e9050f27b73686efb5dbea87b9a98c0cc54806ef422f89c1392,64017263,espacio insuficiente; original congelado disponible y preparado para Git en su ruta original

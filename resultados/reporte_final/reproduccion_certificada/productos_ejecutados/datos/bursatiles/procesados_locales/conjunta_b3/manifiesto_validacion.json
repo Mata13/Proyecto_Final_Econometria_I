@@ -1,0 +1,138 @@
+{
+  "esquema": 2,
+  "commit_base_intervencion": "55bd84be89adad7ef83e120bd134fbdbf2a4802a",
+  "commit_reproduccion": "9afa08bf5613fff223ff6b7fddd7492b49dbf630",
+  "python": "3.10.12",
+  "versiones": {
+    "numpy": "1.26.0",
+    "pandas": "2.1.1",
+    "scipy": "1.11.4",
+    "matplotlib": "3.8.3",
+    "nbformat": "5.9.2",
+    "nbclient": "0.9.0",
+    "ipykernel": "6.24.0",
+    "exchange_calendars": "4.5.3"
+  },
+  "fuentes_sha256": {
+    "resultados/financiero/intervalos_elegibles_b3.csv": "0f61e9bdaaaf77f7500c1b42ca4f466b78344c0b8b31fe0c87a44c5c7fe83dab",
+    "datos/bursatiles/procesados_locales/base_financiera_b3.csv": "84a116e690290f1035294145a4b613257b4c5e3dcba59c5f04c82a1600b37d80",
+    "datos/bursatiles/procesados_locales/clasificacion_fechas.csv": "cfaf8545edbc894f89f31283159358b005e0d0e31559126c06ada9259d3d0339",
+    "resultados/fisica_b3/definitivo/b3d_agregado_empresa_sesion.csv": "6d9f8ba4406357ade91520bc7520c2ed2fce03aa58fb0e8be3268c641db90b39",
+    "resultados/financiero/validacion_financiera_b3.json": "d92f2bea644955451bb00c683d0e31e65b674fea4a79a259dc79206ebe1bdad4",
+    "docs/investigacion_empresas_candidatas/empresas_candidatas.csv": "90734a8bdfa849b24aa82a08f6849cf71fa922d26e5843f8d954f7270a1ede7e",
+    "datos/omni_tormentas_continuo/1998-2008.lst": "f1a581acef643f4f647ff21d530badcd0e5dfae02531e4898dd2257edd937e7a",
+    "datos/omni_tormentas_continuo/2009-2019.lst": "7b163f71aac8d8313095c40dd20c09ac66fca1909dc3631ee9f100e41b2de6e0",
+    "datos/omni_tormentas_continuo/2020-2023.lst": "d16699f7a8c7a0a86014b9735981b3062bf79b0772097aa55ca302aaf520ced3",
+    "datos/omni_tormentas_continuo/2024-2025.lst": "b5b2268f72d38564eaa8e6a6079f309336daf5f323a47d88412ddebe5e642657",
+    "datos/omni_tormentas_continuo/2026-enero-agosto.lst": "fcd396e04b55646eaacf147ff24ff3286fd1a2c1ffd006fcc330173128c614d4",
+    "datos/omni_tormentas_continuo/datos_continuo.txt": "d6c13f6d8f2e28cb96dbe300e55fe16e6b7b00ed5f6016ad7ecffa4d7e823ac0",
+    "codigo/conjunta_b3.py": "348766e35bc69940633fe7e814f6d897c281d8e1f8bb96f81d4e3412b5b4bee6",
+    "codigo/fisica_b3.py": "871601dbcef9641bf8c045441651fbdaceeba5ac98c4c6e3ce54a28f2cd4dbdb",
+    "codigo/omni.py": "5441255a94e83451bc3bcc210521effbede69320425f38f98672ea2732a7cb91",
+    "codigo/05_diagnostico_conjunto_b3.ipynb": "733ba4ab4ac5f57340242b31ff7d5444884a670614f5572eda69e447e02f8f88",
+    "codigo/04_diagnostico_fisico_b3.ipynb": "1208f1c5150aa8a0874da12b417400dbe8f22462ae1a02e517aab6d8c7a32b98",
+    "resultados/tabla_16_serie_continua_dst_ae.csv": "95aaa576250789ce859e261d40e30259e2d78c4a2357e3b963f6e430a09e31cf",
+    "resultados/tabla_18_catalogo_episodios.csv": "ae8c095c60ab0f12ae99b1c247cbbab7b3dff26b98230af2bca3ca914421a7a5",
+    "resultados/tabla_19_empresa_episodio_b3.csv": "7f06f0071ba057fc90b7b7082a9c34fb8be914c690edfca988a25546fc639431",
+    "resultados/fisica_b3/provisional/b3p_intervalos_unicos_con_dst_ae.csv": "ddc4fc0dfe683294daecec9381c645c12b535c31ee9e23201efb1aa6b84b2f5f",
+    "resultados/fisica_b3/provisional/intervalos_provisionales_xnys.csv": "d7a23dc71f52497516cf48b8185b819cb9ea961149b1f3b1c05d256263060316",
+    "resultados/fisica_b3/provisional/tabla_b3p_01_cobertura_por_empresa.csv": "203ae44b5173b5e74310784362ecb9c767b76983caf7d0c991e467b29ed44d12",
+    "resultados/fisica_b3/provisional/tabla_b3p_02_verificacion_independiente.csv": "609a90918c42f4c63c7f47b589d740da2492928d08eb188fd19e1ec57ef148a0",
+    "resultados/fisica_b3/provisional/tabla_b3p_03_distribucion_intensidades.csv": "eb37a22467f5058bf6a976121cb4036adf7cde41406551dc940e6f458b4a8a76",
+    "resultados/fisica_b3/provisional/tabla_b3p_04_regimenes_nueve_combinaciones.csv": "b5c839e26296dbfb10b903ef17ceeb28c80f24740c2da86cb075c84f0f3cf0af",
+    "resultados/fisica_b3/provisional/tabla_b3p_05_excesos_y_concentracion.csv": "6c8626c9952de462097a9c44a831cdf0489c1e382d0460ad4131b63d40d5c52b",
+    "resultados/fisica_b3/provisional/tabla_b3p_06_bloques_activacion.csv": "8922b4eb77013e2ed068eb7eeff1bc7a25130345d1e5c16f1761512b1dea44bb",
+    "resultados/fisica_b3/provisional/tabla_b3p_07_lista_bloques_calendario_principal.csv": "69f02ff7ddbd75aecb0118bc9772a19778429ee7e1c5e5720165fe9f49905fef",
+    "resultados/fisica_b3/provisional/tabla_b3p_08_correlaciones_regresores.csv": "4bf5966711fe19a4f31edd4f5c49371e0b2da87dc90a3280b34b7797c3cf42d4",
+    "resultados/fisica_b3/provisional/tabla_b3p_09_variabilidad_por_regimen.csv": "621e3c0ec2589fe6f970e7d9ad40b08fac2d300674ca3904e10043ce9f30f16f",
+    "resultados/fisica_b3/provisional/tabla_b3p_10_episodios_documentales_e_intervalos.csv": "91b7ae35bfc3581fe809a3a0a25b49d5173125ec21b4477b4b458439927aa478",
+    "resultados/fisica_b3/provisional/tabla_b3p_11_episodios_representados_por_umbral.csv": "34721ae153ec2c4c44052cfa36634272cbc37dc12350c988ea50c98d4ed1b945"
+  },
+  "originales_verificados": 56,
+  "n_empresa_intervalo": 47220,
+  "n_intervalos_unicos": 7185,
+  "comparacion_provisional": {
+    "filas_antes": 47230,
+    "filas_ahora": 47220,
+    "diferencias_claves": 10,
+    "intervalos_unicos_antes": 7187,
+    "intervalos_unicos_ahora": 7185,
+    "cambios_fisicos_en_comunes": 0
+  },
+  "cobertura": {
+    "ninguno": 47220
+  },
+  "filas_por_empresa": {
+    "DE": 7185,
+    "EXC": 1125,
+    "GSAT": 4964,
+    "HAL": 7185,
+    "IRDM": 4234,
+    "PEG": 7185,
+    "RTX": 972,
+    "SLB": 7185,
+    "TRMB": 7185
+  },
+  "configuraciones_diagnosticas": [
+    [
+      50,
+      500
+    ],
+    [
+      50,
+      1000
+    ],
+    [
+      50,
+      1500
+    ],
+    [
+      100,
+      500
+    ],
+    [
+      100,
+      1000
+    ],
+    [
+      100,
+      1500
+    ],
+    [
+      200,
+      500
+    ],
+    [
+      200,
+      1000
+    ],
+    [
+      200,
+      1500
+    ]
+  ],
+  "principal_solo_propuesta": [
+    100,
+    1000
+  ],
+  "umbral_definitivo": null,
+  "hac": null,
+  "multiplicidad": null,
+  "modelos_estimados": [],
+  "transformacion": "Constante=1; regresores centrados/RMS centrada ddof=0; SVD, tolerancia max(n,p)*eps*s1",
+  "rango_algebraico": "Menor 4x4 de X original con determinante racional no nulo; aritmética Fraction sobre decimales guardados. Sólo certifica rango de la matriz observada.",
+  "proyeccion": "Ortogonalización exclusiva de columnas X por SVD; no se calcula coeficiente ni residuo de rendimientos empresariales",
+  "productos_sha256": {
+    "base_econometrica_b3.csv": "a91f6ac9d82edc1329391822a337fb2fb3c1eaf11ce0b95fc8e751851db5bb8e",
+    "bloques.csv": "f06c947b7734efc6ecfc99cac8e74a1965f96a74370297c9cb858a15cc76057f",
+    "concentracion.csv": "55e6903aac740b6da95753a1dcf8a7f295508c72e3d4e826dff94c33b4b86126",
+    "correlaciones.csv": "150a8fed69ec974527ff3c4ef3d26a65222b7909fdd7703082933b4cc3ae946b",
+    "diseno.csv": "9353a3167374c5c4ea9cb222c66cee441bc185b178fcb6232c18d0fc381cbbf9",
+    "observaciones.csv": "57e6c2e4c92f9e9050f27b73686efb5dbea87b9a98c0cc54806ef422f89c1392",
+    "reporte_conjunto_b3.md": "cd0eec9c8cc195fd4534a6c06502dc81078a16a54efbde387cc023344e71afea",
+    "variacion_vif.csv": "e941f96bace472c42379c81cdaa0bf43cfbf64ef75bea2750d2f067a0988d7ed",
+    "figuras/01_condicion_y_variacion.png": "eb946d9b0a9229adb26ac8a1bd160b534ddfc53abd1297dec133c98785be0977",
+    "figuras/02_concentracion.png": "ab1480539b614732833fada7f81d34dca464e8d1c6410840084fb4dc52870247",
+    "leverage_top5_principal.csv": "aede887f86eb63e4b93a085f847fb028279684cb2e23e15f9aa9407641cde150"
+  }
+}

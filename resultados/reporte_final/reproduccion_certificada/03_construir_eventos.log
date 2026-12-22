@@ -1,0 +1,31 @@
+      id_evento    tipo  dst_min_nT kp_max nivel_G       nivel_S afectacion_inicio_utc                               divulgacion
+     EV-1989-03  evento      -589.0     9o      G5            S3   1989-03-13 07:44:17                                1989-03-14
+     EV-1994-01  evento       -40.0     5o      G1            S0      1994-01-20 17:34                                1994-01-21
+            E01  evento      -205.0     9-      G4            S2            1998-05-04                                2013; 2021
+            E02  evento      -207.0     8+      G4            S1            1998-09-25                      sin fecha verificada
+            E03  evento      -237.0     8o      G4            S0            1999-10-21                          2001-12-01; 2021
+            E04  evento      -292.0     9-      G4            S1            2000-04-06                    2010; 2013; 2014; 2020
+     EV-2000-07  evento      -300.0     9o      G5            S4                   NaN                                       NaN
+            E05  evento      -234.0     8-      G4            S1            2000-08-12                                      2020
+            E06  evento      -201.0     8+      G4 no verificado            2000-09-17                                      2010
+            E07  evento      -387.0     9-      G4            S3            2001-03-30    2010; 2013; 2020; sin fecha verificada
+  EV-2001-11-06  evento      -292.0     9-      G4            S4      2001-11-06 01:52                                       NaN
+CTRL-2001-11-24 control      -221.0     8+      G4            S4                   NaN                                       NaN
+    EV-2003-HAL  evento      -383.0     9o      G5            S4            2003-10-19                                2003-10-30
+            E08  evento      -422.0     9-      G4            S1            2003-11-20                    2004-01-30; 2010; 2014
+            E09  evento      -374.0     9-      G4            S2            2004-11-07              2007; 2008; 2010; 2013; 2020
+     EV-2005-01  evento      -103.0     8o      G4            S3            2005-01-17                                       NaN
+            E10  evento      -247.0     8+      G4            S3            2005-05-15                          2010; 2013; 2014
+     EV-2012-01  evento       -75.0     5o      G1            S3            2012-01-23                                2012-01-24
+     EV-2012-03  evento      -145.0     8o      G4            S3            2012-03-08                                2012-03-08
+            E11  evento      -234.0     8-      G4 no verificado            2015-03-17 2015-04; 2015-06-25 (actualización); 2020
+     EV-2022-02  evento       -66.0     5+      G1 no verificado      2022-02-03 18:13                                2022-02-08
+     EV-2023-04  evento      -213.0     8+      G4 no verificado      2023-04-24 03:56                                       NaN
+    EV-2024-GAN  evento      -406.0     9o      G5 no verificado            2024-05-10                                2024-05-11
+            E12  evento      -188.0     8o      G4 no verificado      2024-08-12 00:55                                      2024
+            E13  evento      -333.0     9-      G4 no verificado            2024-10-10     2024; 2024-10; 2024-10-10; 2024-11-03
+CTRL-2025-01-01 control      -212.0     8o      G4 no verificado                   NaN                                       NaN
+            E14  evento      -217.0     9-      G4 no verificado            2025-11-11           2025-11-12; 2025-12-10; 2026-01
+            E15  evento      -236.0     9-      G4 no verificado      2026-01-19 19:40                                   2026-04
+
+28 eventos guardados en resultados/tabla_08_eventos_maestro.csv

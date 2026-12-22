@@ -1,0 +1,15 @@
+{
+  "biblioteca_referencia": "pandas_market_calendars==4.4.0",
+  "filas_vigentes": 21564,
+  "fechas_referencia_NYSE": 7189,
+  "discrepancias": 8,
+  "max_diferencia_horaria_absoluta_segundos": 10800.0,
+  "fechas_con_diferencias": [
+    "1999-12-31",
+    "2005-06-01",
+    "2025-01-09"
+  ],
+  "tolerancia_segundos": 0,
+  "se_modifico_calendario": false,
+  "interpretacion": "Se conservan las reglas vigentes y sus excepciones documentadas. Diferencias no se corrigen automáticamente; NYSE no es un calendario independiente de todos los mercados."
+}

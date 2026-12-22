@@ -1,0 +1,584 @@
+{
+  "resultados/financiero/calendario_sesiones_utc.csv": {
+    "grupo": "finanzas",
+    "sha256_origen": "ccc3e39379958f82d85c0e61588ab6b2d727c654a76dce6625907048062a5873",
+    "sha256_copia": "ccc3e39379958f82d85c0e61588ab6b2d727c654a76dce6625907048062a5873",
+    "igual_sha256": true
+  },
+  "resultados/financiero/cobertura_b3.csv": {
+    "grupo": "finanzas",
+    "sha256_origen": "54515b372b46e68215d29fbb657940c3f1db1b4c8afccb6873709064e3b1edde",
+    "sha256_copia": "54515b372b46e68215d29fbb657940c3f1db1b4c8afccb6873709064e3b1edde",
+    "igual_sha256": true
+  },
+  "resultados/financiero/exclusiones_intervalos_b3.csv": {
+    "grupo": "finanzas",
+    "sha256_origen": "38eaee2fbc98dc492eed2475114476f9441e9aa150340bd485ef1308be5bc660",
+    "sha256_copia": "38eaee2fbc98dc492eed2475114476f9441e9aa150340bd485ef1308be5bc660",
+    "igual_sha256": true
+  },
+  "resultados/financiero/intervalos_elegibles_b3.csv": {
+    "grupo": "finanzas",
+    "sha256_origen": "0f61e9bdaaaf77f7500c1b42ca4f466b78344c0b8b31fe0c87a44c5c7fe83dab",
+    "sha256_copia": "0f61e9bdaaaf77f7500c1b42ca4f466b78344c0b8b31fe0c87a44c5c7fe83dab",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/acciones_y_factores.csv": {
+    "grupo": "finanzas_locales",
+    "sha256_origen": "9cb81c5f39b074efcc55e275776f54b7347b3e79b1a945b421a0c9d4ce57f177",
+    "sha256_copia": "9cb81c5f39b074efcc55e275776f54b7347b3e79b1a945b421a0c9d4ce57f177",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/base_financiera_b3.csv": {
+    "grupo": "finanzas_locales",
+    "sha256_origen": "84a116e690290f1035294145a4b613257b4c5e3dcba59c5f04c82a1600b37d80",
+    "sha256_copia": "84a116e690290f1035294145a4b613257b4c5e3dcba59c5f04c82a1600b37d80",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/clasificacion_fechas.csv": {
+    "grupo": "finanzas_locales",
+    "sha256_origen": "cfaf8545edbc894f89f31283159358b005e0d0e31559126c06ada9259d3d0339",
+    "sha256_copia": "cfaf8545edbc894f89f31283159358b005e0d0e31559126c06ada9259d3d0339",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/elegibilidad_sesiones.csv": {
+    "grupo": "finanzas_locales",
+    "sha256_origen": "2af5908b118daaf9b4665da0ade659bcaaf85c9be1db55a59818f8dccdc0cbb2",
+    "sha256_copia": "2af5908b118daaf9b4665da0ade659bcaaf85c9be1db55a59818f8dccdc0cbb2",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/serie_spy.csv": {
+    "grupo": "finanzas_locales",
+    "sha256_origen": "f97e6c3aea8fda7cdd461e0deebddf18ccacb3f9a107d0c3dfc45dd041c17c90",
+    "sha256_copia": "f97e6c3aea8fda7cdd461e0deebddf18ccacb3f9a107d0c3dfc45dd041c17c90",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/diagnostico/autocorrelaciones.csv": {
+    "grupo": "diagnostico_financiero",
+    "sha256_origen": "bf39a425413dbf8ee0534631335da09e1cfe557187cf44d685e9f54f341822b5",
+    "sha256_copia": "bf39a425413dbf8ee0534631335da09e1cfe557187cf44d685e9f54f341822b5",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/diagnostico/bloques_civiles.csv": {
+    "grupo": "diagnostico_financiero",
+    "sha256_origen": "0485d2d5a24126405550196fe4a354152da94d695b483dba7c4b3a6006d99373",
+    "sha256_copia": "0485d2d5a24126405550196fe4a354152da94d695b483dba7c4b3a6006d99373",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/diagnostico/descriptivos.csv": {
+    "grupo": "diagnostico_financiero",
+    "sha256_origen": "dca92e680d38e2127878f11ae8f81e0397329a12102da372b09b6eae3dbc1ccc",
+    "sha256_copia": "dca92e680d38e2127878f11ae8f81e0397329a12102da372b09b6eae3dbc1ccc",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/diagnostico/evolucion_temporal.csv": {
+    "grupo": "diagnostico_financiero",
+    "sha256_origen": "2a1fb33e9c49396351762493240e9a3fc5aca748c043610467993a805de20fc9",
+    "sha256_copia": "2a1fb33e9c49396351762493240e9a3fc5aca748c043610467993a805de20fc9",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/diagnostico/observaciones_extremas.csv": {
+    "grupo": "diagnostico_financiero",
+    "sha256_origen": "31c5c655f4a9d0942002edfbd1a0e29ef4147ac4025ef8f06127b76fb930316a",
+    "sha256_copia": "31c5c655f4a9d0942002edfbd1a0e29ef4147ac4025ef8f06127b76fb930316a",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/diagnostico/relacion_spy.csv": {
+    "grupo": "diagnostico_financiero",
+    "sha256_origen": "00a32965dbc81688df03b8c031a659c83c6ed43fdac2f8e35a4a400beec2fa02",
+    "sha256_copia": "00a32965dbc81688df03b8c031a659c83c6ed43fdac2f8e35a4a400beec2fa02",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/diagnostico/resumen_anual.csv": {
+    "grupo": "diagnostico_financiero",
+    "sha256_origen": "01fcc18aa569c6d15ba4959c02b80d4e9097b790a4a7b0e76b62e5c3f83cc333",
+    "sha256_copia": "01fcc18aa569c6d15ba4959c02b80d4e9097b790a4a7b0e76b62e5c3f83cc333",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/b3d_agregado_empresa_sesion.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "6d9f8ba4406357ade91520bc7520c2ed2fce03aa58fb0e8be3268c641db90b39",
+    "sha256_copia": "6d9f8ba4406357ade91520bc7520c2ed2fce03aa58fb0e8be3268c641db90b39",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/b3d_intervalos_unicos_con_dst_ae.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "97e17a86edb2f4aa39e4aef9fec5337660c84e35e76fbdac5f4e324236f2447e",
+    "sha256_copia": "97e17a86edb2f4aa39e4aef9fec5337660c84e35e76fbdac5f4e324236f2447e",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/comparacion_fisica_intervalos_comunes.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "6e0b9fb7a162aa5df204d9149d5e1e554ad0de93f029b7e6fcf36a2ae7229b50",
+    "sha256_copia": "6e0b9fb7a162aa5df204d9149d5e1e554ad0de93f029b7e6fcf36a2ae7229b50",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/comparacion_tabla_03.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "4b039e76d3dec5c4a85197250ec476bd110fdcb5be3144b2afcd5e1f7501d636",
+    "sha256_copia": "4b039e76d3dec5c4a85197250ec476bd110fdcb5be3144b2afcd5e1f7501d636",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/comparacion_tabla_04.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "d4171d1531b490d1eb3d911b4b333c3a0c9441e5e81f1095409e6671eab8ea0e",
+    "sha256_copia": "d4171d1531b490d1eb3d911b4b333c3a0c9441e5e81f1095409e6671eab8ea0e",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/comparacion_tabla_06.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "115785dea7bbea3e83c10ed5a0f94496028769c0a3d61ac2adb581bf58645eba",
+    "sha256_copia": "115785dea7bbea3e83c10ed5a0f94496028769c0a3d61ac2adb581bf58645eba",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/comparacion_tabla_11.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "aff84502f9f995c5debdf4ce271a50028bb71ca58ed869ad72fdbdc89b029d8d",
+    "sha256_copia": "aff84502f9f995c5debdf4ce271a50028bb71ca58ed869ad72fdbdc89b029d8d",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/diferencias_contrato_vs_provisional.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "750f6198043ca7379dfcdef3eb685e8395783e48ee15de3b8d5add99934cc6c3",
+    "sha256_copia": "750f6198043ca7379dfcdef3eb685e8395783e48ee15de3b8d5add99934cc6c3",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/distribucion_activacion_por_duracion.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "86c4e0d2a4e40c9deffe905ada2aa684299a717d1a71c3315abb6c6c7687b204",
+    "sha256_copia": "86c4e0d2a4e40c9deffe905ada2aa684299a717d1a71c3315abb6c6c7687b204",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/tabla_b3d_01_cobertura_por_empresa.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "5d7a70f229f6fce8940c2dcc3dea52cf3babf1ce9a7bf81c96cd4f0028c44ab1",
+    "sha256_copia": "5d7a70f229f6fce8940c2dcc3dea52cf3babf1ce9a7bf81c96cd4f0028c44ab1",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/tabla_b3d_02_verificacion_independiente.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "bda415de69730e7b92e2f659ffc354eea1ac97928e8e31edb013d2ba1a58d775",
+    "sha256_copia": "bda415de69730e7b92e2f659ffc354eea1ac97928e8e31edb013d2ba1a58d775",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/tabla_b3d_03_distribucion_intensidades.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "2df35bf6d15290153d86beb1783cc82e89d6d14926644a3bf17a0e5cdfe5d593",
+    "sha256_copia": "2df35bf6d15290153d86beb1783cc82e89d6d14926644a3bf17a0e5cdfe5d593",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/tabla_b3d_04_regimenes_nueve_combinaciones.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "2b70c27c8427f9a56aa9fe229c1bc3c0c85c718d9f15f0c013a38be2fb70e964",
+    "sha256_copia": "2b70c27c8427f9a56aa9fe229c1bc3c0c85c718d9f15f0c013a38be2fb70e964",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/tabla_b3d_05_excesos_y_concentracion.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "e9cf68d330f33bbd1caad5382cdd9b26ca60f37b1e624a34311a9fd3166c95b7",
+    "sha256_copia": "e9cf68d330f33bbd1caad5382cdd9b26ca60f37b1e624a34311a9fd3166c95b7",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/tabla_b3d_06_bloques_activacion.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "3f1e9d7a78127c04f696570e01f127ee4d3ffe2c1399f1da8b4ad28730264df6",
+    "sha256_copia": "3f1e9d7a78127c04f696570e01f127ee4d3ffe2c1399f1da8b4ad28730264df6",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/tabla_b3d_07_lista_bloques_calendario_principal.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "69f02ff7ddbd75aecb0118bc9772a19778429ee7e1c5e5720165fe9f49905fef",
+    "sha256_copia": "69f02ff7ddbd75aecb0118bc9772a19778429ee7e1c5e5720165fe9f49905fef",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/tabla_b3d_08_correlaciones_regresores.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "6f5ddd642cfcb2906ab662d45e3982650345a4ce1e1c4d967e4fd0c668f04857",
+    "sha256_copia": "6f5ddd642cfcb2906ab662d45e3982650345a4ce1e1c4d967e4fd0c668f04857",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/tabla_b3d_09_variabilidad_por_regimen.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "88d622a5db087efd94cd181d8dcdadb8d57589e929c179f372b890117423e438",
+    "sha256_copia": "88d622a5db087efd94cd181d8dcdadb8d57589e929c179f372b890117423e438",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/tabla_b3d_10_episodios_documentales_e_intervalos.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "91b7ae35bfc3581fe809a3a0a25b49d5173125ec21b4477b4b458439927aa478",
+    "sha256_copia": "91b7ae35bfc3581fe809a3a0a25b49d5173125ec21b4477b4b458439927aa478",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/tabla_b3d_11_episodios_representados_por_umbral.csv": {
+    "grupo": "fisica_definitiva",
+    "sha256_origen": "34721ae153ec2c4c44052cfa36634272cbc37dc12350c988ea50c98d4ed1b945",
+    "sha256_copia": "34721ae153ec2c4c44052cfa36634272cbc37dc12350c988ea50c98d4ed1b945",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/conjunta_b3/base_econometrica_b3.csv": {
+    "grupo": "conjunta",
+    "sha256_origen": "a91f6ac9d82edc1329391822a337fb2fb3c1eaf11ce0b95fc8e751851db5bb8e",
+    "sha256_copia": "a91f6ac9d82edc1329391822a337fb2fb3c1eaf11ce0b95fc8e751851db5bb8e",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/conjunta_b3/bloques.csv": {
+    "grupo": "conjunta",
+    "sha256_origen": "f06c947b7734efc6ecfc99cac8e74a1965f96a74370297c9cb858a15cc76057f",
+    "sha256_copia": "f06c947b7734efc6ecfc99cac8e74a1965f96a74370297c9cb858a15cc76057f",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/conjunta_b3/concentracion.csv": {
+    "grupo": "conjunta",
+    "sha256_origen": "55e6903aac740b6da95753a1dcf8a7f295508c72e3d4e826dff94c33b4b86126",
+    "sha256_copia": "55e6903aac740b6da95753a1dcf8a7f295508c72e3d4e826dff94c33b4b86126",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/conjunta_b3/correlaciones.csv": {
+    "grupo": "conjunta",
+    "sha256_origen": "150a8fed69ec974527ff3c4ef3d26a65222b7909fdd7703082933b4cc3ae946b",
+    "sha256_copia": "150a8fed69ec974527ff3c4ef3d26a65222b7909fdd7703082933b4cc3ae946b",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/conjunta_b3/diseno.csv": {
+    "grupo": "conjunta",
+    "sha256_origen": "9353a3167374c5c4ea9cb222c66cee441bc185b178fcb6232c18d0fc381cbbf9",
+    "sha256_copia": "9353a3167374c5c4ea9cb222c66cee441bc185b178fcb6232c18d0fc381cbbf9",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/conjunta_b3/leverage_top5_principal.csv": {
+    "grupo": "conjunta",
+    "sha256_origen": "aede887f86eb63e4b93a085f847fb028279684cb2e23e15f9aa9407641cde150",
+    "sha256_copia": "aede887f86eb63e4b93a085f847fb028279684cb2e23e15f9aa9407641cde150",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/conjunta_b3/observaciones.csv": {
+    "grupo": "conjunta",
+    "sha256_origen": "57e6c2e4c92f9e9050f27b73686efb5dbea87b9a98c0cc54806ef422f89c1392",
+    "sha256_copia": "57e6c2e4c92f9e9050f27b73686efb5dbea87b9a98c0cc54806ef422f89c1392",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/conjunta_b3/variacion_vif.csv": {
+    "grupo": "conjunta",
+    "sha256_origen": "e941f96bace472c42379c81cdaa0bf43cfbf64ef75bea2750d2f067a0988d7ed",
+    "sha256_copia": "e941f96bace472c42379c81cdaa0bf43cfbf64ef75bea2750d2f067a0988d7ed",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/acf_residuos.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "7cb1e1bd9d557417acbbf6ab39346decd0f49a8c3ffc792e147a60a74b3bd1e8",
+    "sha256_copia": "7cb1e1bd9d557417acbbf6ab39346decd0f49a8c3ffc792e147a60a74b3bd1e8",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/ajuste_todas_configuraciones.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "1dfd4dbb97a0be91edf5e15e5f3d32a91e2091b27410222f3712af027bf124a2",
+    "sha256_copia": "1dfd4dbb97a0be91edf5e15e5f3d32a91e2091b27410222f3712af027bf124a2",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/bloques_preseleccionados.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "77ea890018afa73cce0cbb2b5292848611a350c91d7755f2dac5324e8b84d132",
+    "sha256_copia": "77ea890018afa73cce0cbb2b5292848611a350c91d7755f2dac5324e8b84d132",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "132e21469b956b9b3e8856e2a256702de1fe8439db3612f88450efacb364c34e",
+    "sha256_copia": "132e21469b956b9b3e8856e2a256702de1fe8439db3612f88450efacb364c34e",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_todos.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "11fd9c230560f96444696634f490dd6394a2741f216105cf3bc4e24d5f1b6cf4",
+    "sha256_copia": "11fd9c230560f96444696634f490dd6394a2741f216105cf3bc4e24d5f1b6cf4",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/comparacion_modelos.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "0698565ea4c913ac6dc093e799fe77f2f73b6e3eb3899359af550b0b3cb37f8e",
+    "sha256_copia": "0698565ea4c913ac6dc093e799fe77f2f73b6e3eb3899359af550b0b3cb37f8e",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/contrastes_fisicos_holm.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "bbdec042742a9790a31ac00b2aef156442aa2c8754e0824c6fdb0fbb29e6c6d7",
+    "sha256_copia": "bbdec042742a9790a31ac00b2aef156442aa2c8754e0824c6fdb0fbb29e6c6d7",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/covarianzas.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "fd995b382455eb1e921190720eb5f3e046b5ffe74df8236aae46468753489565",
+    "sha256_copia": "fd995b382455eb1e921190720eb5f3e046b5ffe74df8236aae46468753489565",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/dependencia_contemporanea.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "c9ad0b21f0a654e71bc1c84c914473dfe21e7f3dbd33b844cd497d4544860a02",
+    "sha256_copia": "c9ad0b21f0a654e71bc1c84c914473dfe21e7f3dbd33b844cd497d4544860a02",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/estabilidad.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "680d89ba45e68d44870adf70c39411d874d3e91529da366fde346b73bc3c76dd",
+    "sha256_copia": "680d89ba45e68d44870adf70c39411d874d3e91529da366fde346b73bc3c76dd",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/exclusiones_bloques.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "29e49056d44cb99ca3e119006331d895d3618f84675d9a268beec509c50564de",
+    "sha256_copia": "29e49056d44cb99ca3e119006331d895d3618f84675d9a268beec509c50564de",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/muestra_modelos.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "1f84536aa6d66771660bbc64c246ebd0668212ac1d452c5cd45b108f8a4a8f2f",
+    "sha256_copia": "1f84536aa6d66771660bbc64c246ebd0668212ac1d452c5cd45b108f8a4a8f2f",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/pares_hac.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "24205b1c9154cb30ac3a7b3e35c00260b62453cbd5c670be2741361eb4b58a0f",
+    "sha256_copia": "24205b1c9154cb30ac3a7b3e35c00260b62453cbd5c670be2741361eb4b58a0f",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/pruebas_residuos.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "e7f7c00f11e95294330876af04e729aaa8673d1f2680e8cce5fd52d964b6322b",
+    "sha256_copia": "e7f7c00f11e95294330876af04e729aaa8673d1f2680e8cce5fd52d964b6322b",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/residuos_anuales.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "44c9f380e025c2e2511a200d7b9fba350b18cf9bfe2dd78a9cf9433ee6d979c7",
+    "sha256_copia": "44c9f380e025c2e2511a200d7b9fba350b18cf9bfe2dd78a9cf9433ee6d979c7",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/residuos_influencia.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "ceae020bc5c97782da10cd4fd20e8d52640a6d1ba4ffbef7da0af22a1f1e3b51",
+    "sha256_copia": "ceae020bc5c97782da10cd4fd20e8d52640a6d1ba4ffbef7da0af22a1f1e3b51",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/resumen_residuos.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "a5a393d925c9bfaacc9cacb5a2809e84df33a455c12f78f0546664a33bb8f5d6",
+    "sha256_copia": "a5a393d925c9bfaacc9cacb5a2809e84df33a455c12f78f0546664a33bb8f5d6",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/sensibilidad_inferencia.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "8b960769223546e3a96036b1bd2614e346a4f3f3b95437ebf8a60fa04e8119da",
+    "sha256_copia": "8b960769223546e3a96036b1bd2614e346a4f3f3b95437ebf8a60fa04e8119da",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/sensibilidad_umbrales.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "282ecc472fcbc9c3ea3fe73e591d72a55e68c5cfb76b5d7742591d908a6c156a",
+    "sha256_copia": "282ecc472fcbc9c3ea3fe73e591d72a55e68c5cfb76b5d7742591d908a6c156a",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/top_influencia.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "76257c5f47f4d92e3e320bb153ae1f069d74ce6260ebae2d0ea458e2510a1c37",
+    "sha256_copia": "76257c5f47f4d92e3e320bb153ae1f069d74ce6260ebae2d0ea458e2510a1c37",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/verificacion_numerica.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "d51b09c467cb1f6423017f21cd189a954caa7a91f7e6aa03887bf94d89018748",
+    "sha256_copia": "d51b09c467cb1f6423017f21cd189a954caa7a91f7e6aa03887bf94d89018748",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/wald_complementarios.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "55f0be58e205bd1878ddfb33d9d524c1fc31714f7eba3f144997ba45cc4a9b79",
+    "sha256_copia": "55f0be58e205bd1878ddfb33d9d524c1fc31714f7eba3f144997ba45cc4a9b79",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv": {
+    "grupo": "estimacion",
+    "sha256_origen": "81c1a7718df304b52e163f5935331537ff3006615a318966de202d19aa76a425",
+    "sha256_copia": "81c1a7718df304b52e163f5935331537ff3006615a318966de202d19aa76a425",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/fig_b3d_01_cola_intensidades.png": {
+    "grupo": "fisica_figuras",
+    "sha256_origen": "173442d3b2068cb519907ce8076e303e1f317f4720e266312dfce3c604fd38f7",
+    "sha256_copia": "173442d3b2068cb519907ce8076e303e1f317f4720e266312dfce3c604fd38f7",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/fig_b3d_02_serie_intensidades.png": {
+    "grupo": "fisica_figuras",
+    "sha256_origen": "895bd4be97581ea34aab19066113597a9c3c35d9d8a20d669a937843eb045419",
+    "sha256_copia": "895bd4be97581ea34aab19066113597a9c3c35d9d8a20d669a937843eb045419",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/fig_b3d_03_regimenes_nueve_combinaciones.png": {
+    "grupo": "fisica_figuras",
+    "sha256_origen": "45b9d1f94ca53d32410092cd7de77b682df71a3b85b675dfe21888b85aeaef3d",
+    "sha256_copia": "45b9d1f94ca53d32410092cd7de77b682df71a3b85b675dfe21888b85aeaef3d",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/fig_b3d_04_bloques_por_empresa.png": {
+    "grupo": "fisica_figuras",
+    "sha256_origen": "b745e68e2afdce1e73b594cf4dc6ae6322d8428b8971be79f015e771693c5167",
+    "sha256_copia": "b745e68e2afdce1e73b594cf4dc6ae6322d8428b8971be79f015e771693c5167",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/fig_b3d_05_dispersion_regimenes_principal.png": {
+    "grupo": "fisica_figuras",
+    "sha256_origen": "d75bfadc7f7b1e8d98a9dcf9772c71b34bd831a2c269bcb07cbdad4414d6676e",
+    "sha256_copia": "d75bfadc7f7b1e8d98a9dcf9772c71b34bd831a2c269bcb07cbdad4414d6676e",
+    "igual_sha256": true
+  },
+  "resultados/fisica_b3/definitivo/fig_b3d_06_duracion_y_activacion.png": {
+    "grupo": "fisica_figuras",
+    "sha256_origen": "55250ae2b91201186ab8c065d36262eb5aaf1c902bda6110d8c00bef1b9d1634",
+    "sha256_copia": "55250ae2b91201186ab8c065d36262eb5aaf1c902bda6110d8c00bef1b9d1634",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/conjunta_b3/figuras/01_condicion_y_variacion.png": {
+    "grupo": "conjunta_figuras",
+    "sha256_origen": "eb946d9b0a9229adb26ac8a1bd160b534ddfc53abd1297dec133c98785be0977",
+    "sha256_copia": "eb946d9b0a9229adb26ac8a1bd160b534ddfc53abd1297dec133c98785be0977",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/conjunta_b3/figuras/02_concentracion.png": {
+    "grupo": "conjunta_figuras",
+    "sha256_origen": "ab1480539b614732833fada7f81d34dca464e8d1c6410840084fb4dc52870247",
+    "sha256_copia": "ab1480539b614732833fada7f81d34dca464e8d1c6410840084fb4dc52870247",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/diagnostico/figuras/01_distribuciones.png": {
+    "grupo": "finanzas_figuras",
+    "sha256_origen": "becce150df1e98dd4e9ca6b4117c6014a0c0a35b1081dcc1004d53ea4d67233d",
+    "sha256_copia": "becce150df1e98dd4e9ca6b4117c6014a0c0a35b1081dcc1004d53ea4d67233d",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/diagnostico/figuras/02_cuantiles_normales.png": {
+    "grupo": "finanzas_figuras",
+    "sha256_origen": "10d41b23499ea9c2584c5c21afc1104abc714ff537922cd5de7209d74eae1ae8",
+    "sha256_copia": "10d41b23499ea9c2584c5c21afc1104abc714ff537922cd5de7209d74eae1ae8",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/diagnostico/figuras/03_volatilidad_movil.png": {
+    "grupo": "finanzas_figuras",
+    "sha256_origen": "ef8725acdc84fc3758d8b43fa33762152f8333ab72fbef8b6d850cff43aa6649",
+    "sha256_copia": "ef8725acdc84fc3758d8b43fa33762152f8333ab72fbef8b6d850cff43aa6649",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/diagnostico/figuras/04_volatilidad_anual.png": {
+    "grupo": "finanzas_figuras",
+    "sha256_origen": "e5904e00a0574d33b50a8d3a757e6ab7bb3169bddc97907b5f48aee76290bae7",
+    "sha256_copia": "e5904e00a0574d33b50a8d3a757e6ab7bb3169bddc97907b5f48aee76290bae7",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/diagnostico/figuras/05_autocorrelaciones.png": {
+    "grupo": "finanzas_figuras",
+    "sha256_origen": "22133bdd31bfb8c521b62ed54fd72bc4277f8c9945c10bafb1d4e74a710657d3",
+    "sha256_copia": "22133bdd31bfb8c521b62ed54fd72bc4277f8c9945c10bafb1d4e74a710657d3",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/diagnostico/figuras/06_relacion_spy.png": {
+    "grupo": "finanzas_figuras",
+    "sha256_origen": "ef02ccc0db191545d1ab92bf324e6e85978c5c92c6422a6161f03574139dbff1",
+    "sha256_copia": "ef02ccc0db191545d1ab92bf324e6e85978c5c92c6422a6161f03574139dbff1",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/diagnostico/figuras/07_correlacion_spy_movil.png": {
+    "grupo": "finanzas_figuras",
+    "sha256_origen": "9ed6e4552369468659a006c91c163dd45274849a0b025e8550929765ec11e5bc",
+    "sha256_copia": "9ed6e4552369468659a006c91c163dd45274849a0b025e8550929765ec11e5bc",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/validacion_estandar.json": {
+    "grupo": "referencia_estandar",
+    "sha256_origen": "295e034f06340dfe200ef7459ef52a0372bea66f3c37b492788fa10f8e565279",
+    "sha256_copia": "295e034f06340dfe200ef7459ef52a0372bea66f3c37b492788fa10f8e565279",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/figuras/coeficientes_principales.png": {
+    "grupo": "estimacion",
+    "sha256_origen": "dcd23f855ed049d8aa1b0ced86c6fa9ad7ee6b5a53a908a3192986a1cf7f2755",
+    "sha256_copia": "dcd23f855ed049d8aa1b0ced86c6fa9ad7ee6b5a53a908a3192986a1cf7f2755",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/figuras/dependencia_contemporanea.png": {
+    "grupo": "estimacion",
+    "sha256_origen": "7917cb0ecb6f651ea0a27aca1e999e3ab3ccd7734e9b95d8de862ab894c78b17",
+    "sha256_copia": "7917cb0ecb6f651ea0a27aca1e999e3ab3ccd7734e9b95d8de862ab894c78b17",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/figuras/residuos_DE.png": {
+    "grupo": "estimacion",
+    "sha256_origen": "e318f7bf4a9bc59d404ff57225ff8d6c91e4b6e42f7176fca21d8d9ff9c2d5ae",
+    "sha256_copia": "e318f7bf4a9bc59d404ff57225ff8d6c91e4b6e42f7176fca21d8d9ff9c2d5ae",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/figuras/residuos_EXC.png": {
+    "grupo": "estimacion",
+    "sha256_origen": "764738f27c7978e5b3913efa7caea8915f4255f8a072c6dc4e30395b2043d38d",
+    "sha256_copia": "764738f27c7978e5b3913efa7caea8915f4255f8a072c6dc4e30395b2043d38d",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/figuras/residuos_GSAT.png": {
+    "grupo": "estimacion",
+    "sha256_origen": "52cccc041169bfb347a55fc407f3a73cbd9d1fe4de70f3843032d5f21366670c",
+    "sha256_copia": "52cccc041169bfb347a55fc407f3a73cbd9d1fe4de70f3843032d5f21366670c",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/figuras/residuos_HAL.png": {
+    "grupo": "estimacion",
+    "sha256_origen": "df42bddb34a7d5b231d5cf24b5a472f2444fcf64990e615d9c299dc28c20a18b",
+    "sha256_copia": "df42bddb34a7d5b231d5cf24b5a472f2444fcf64990e615d9c299dc28c20a18b",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/figuras/residuos_IRDM.png": {
+    "grupo": "estimacion",
+    "sha256_origen": "47defad9be3075bb45324426e3bf5732c605074b071d1d422eb19a28f4262db7",
+    "sha256_copia": "47defad9be3075bb45324426e3bf5732c605074b071d1d422eb19a28f4262db7",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/figuras/residuos_PEG.png": {
+    "grupo": "estimacion",
+    "sha256_origen": "0a4ad4856b2782dbfc0c517af577152ad3060d26e5f98a4722b02c748bf69c51",
+    "sha256_copia": "0a4ad4856b2782dbfc0c517af577152ad3060d26e5f98a4722b02c748bf69c51",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/figuras/residuos_RTX.png": {
+    "grupo": "estimacion",
+    "sha256_origen": "751434aa63c065e7e2170d1583d6273dcaed95d760e84e13c45da38d6bb3f66f",
+    "sha256_copia": "751434aa63c065e7e2170d1583d6273dcaed95d760e84e13c45da38d6bb3f66f",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/figuras/residuos_SLB.png": {
+    "grupo": "estimacion",
+    "sha256_origen": "46af3685b8c386afb28bb31100a634dbfcc517cbac7c8967d97c75bd933f9ad8",
+    "sha256_copia": "46af3685b8c386afb28bb31100a634dbfcc517cbac7c8967d97c75bd933f9ad8",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/figuras/residuos_TRMB.png": {
+    "grupo": "estimacion",
+    "sha256_origen": "0c76cd63204d7d7512ca4f94144ceefe5bb97d5edda7297ff95ab3b873839538",
+    "sha256_copia": "0c76cd63204d7d7512ca4f94144ceefe5bb97d5edda7297ff95ab3b873839538",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/figuras/sensibilidad_covarianzas.png": {
+    "grupo": "estimacion",
+    "sha256_origen": "ea3e6936f7307e902279deffc34a62bcfadb1b1fd5db69de5033276c42d19753",
+    "sha256_copia": "ea3e6936f7307e902279deffc34a62bcfadb1b1fd5db69de5033276c42d19753",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/figuras/sensibilidad_umbrales.png": {
+    "grupo": "estimacion",
+    "sha256_origen": "5bf4f04b4ed7ba9261f58e7e7098f2cde36fe2dd463598f62c970c460fe59dfe",
+    "sha256_copia": "5bf4f04b4ed7ba9261f58e7e7098f2cde36fe2dd463598f62c970c460fe59dfe",
+    "igual_sha256": true
+  },
+  "datos/bursatiles/procesados_locales/estimacion_b3/reporte_estimacion_b3.md": {
+    "grupo": "estimacion",
+    "sha256_origen": "ac920f936871f25e2ff0913468cf3b828d8f22537f1b08dffac53badc2236c89",
+    "sha256_copia": "aaa766e452f88d2b4d0b93adc7af1d5d591ba52a1e76e2780748da14de2301f4",
+    "igual_sha256": false
+  }
+}

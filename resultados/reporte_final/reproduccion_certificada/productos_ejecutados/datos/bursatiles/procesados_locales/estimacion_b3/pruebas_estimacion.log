@@ -1,0 +1,27 @@
+test_familias_y_ic_marginales (test_estimacion_b3.EntregaLocal) ... ok
+test_integridad_fuentes_productos_y_antecedentes (test_estimacion_b3.EntregaLocal) ... ok
+test_misma_muestra_72_especificaciones (test_estimacion_b3.EntregaLocal) ... ok
+test_residuos_exclusiones_y_tolerancias (test_estimacion_b3.EntregaLocal) ... ok
+test_auxiliares_contiguos_vs_statsmodels (test_estimacion_b3.EstimacionSintetica) ... ok
+test_bisagras_escala_igualdad_y_muestra (test_estimacion_b3.EstimacionSintetica) ... ok
+test_dependencia_por_fechas_comunes_sin_balanceo (test_estimacion_b3.EstimacionSintetica) ... ok
+test_hac_contiguo_estandar_tres_anchos (test_estimacion_b3.EstimacionSintetica) ... ok
+test_hac_huecos_con_kernel_denso_independiente (test_estimacion_b3.EstimacionSintetica) ... ok
+test_hac_huecos_suma_doble_escalar_independiente (test_estimacion_b3.EstimacionSintetica) ... ok
+test_hc1_y_correccion_finita (test_estimacion_b3.EstimacionSintetica) ... ok
+test_holm_dependencia_empates_y_orden (test_estimacion_b3.EstimacionSintetica) ... ok
+test_inferencia_normal_y_wald_vs_statsmodels (test_estimacion_b3.EstimacionSintetica) ... ok
+test_influencia_vs_eliminaciones_y_statsmodels (test_estimacion_b3.EstimacionSintetica) ... ok
+test_mco_vs_statsmodels_y_ortogonalidad (test_estimacion_b3.EstimacionSintetica) ... ok
+test_no_comprimir_huecos_y_traslacion_posiciones (test_estimacion_b3.EstimacionSintetica) ... ok
+test_psd_simetria_en_patrones_irregulares (test_estimacion_b3.EstimacionSintetica) ... ok
+test_rechazar_covarianza_indefinida_y_asimetrica (test_estimacion_b3.EstimacionSintetica) ... ok
+test_rechazar_faltantes_y_rango_insuficiente (test_estimacion_b3.EstimacionSintetica) ... ok
+test_rechazar_posiciones_invalidas (test_estimacion_b3.EstimacionSintetica) ... ok
+test_rezagos_y_acf_respetan_huecos (test_estimacion_b3.EstimacionSintetica) ... ok
+test_reproduccion_anterior_no_altera_inventario_principal (test_estimacion_b3.InventarioEjecucion) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 8.248s
+
+OK

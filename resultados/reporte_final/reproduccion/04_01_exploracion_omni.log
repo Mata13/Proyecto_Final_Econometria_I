@@ -1,0 +1,40 @@
+/home/luis/.local/lib/python3.10/site-packages/IPython/paths.py:62: UserWarning: IPython dir '/home/luis/.ipython' is not a writable location, using a temp directory.
+  warn("IPython dir '{0}' is not a writable location,"
+/home/luis/.local/lib/python3.10/site-packages/jupyter_client/localinterfaces.py:265: UserWarning: Unexpected error discovering local network interfaces: [Errno 1] Operation not permitted
+  warn("Unexpected error discovering local network interfaces: %s" % e)
+Traceback (most recent call last):
+  File "/tmp/econometria_entrega_limpia_20261221/codigo/reproducir_entrega_final.py", line 207, in <module>
+    notebook(args.origen, args.destino, Path.cwd())
+  File "/tmp/econometria_entrega_limpia_20261221/codigo/reproducir_entrega_final.py", line 39, in notebook
+    resources={'metadata': {'path': str(raiz)}}).execute()
+  File "/home/luis/.local/lib/python3.10/site-packages/jupyter_core/utils/__init__.py", line 166, in wrapped
+    return loop.run_until_complete(inner)
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 649, in run_until_complete
+    return future.result()
+  File "/home/luis/.local/lib/python3.10/site-packages/nbclient/client.py", line 693, in async_execute
+    async with self.async_setup_kernel(**kwargs):
+  File "/usr/lib/python3.10/contextlib.py", line 199, in __aenter__
+    return await anext(self.gen)
+  File "/home/luis/.local/lib/python3.10/site-packages/nbclient/client.py", line 648, in async_setup_kernel
+    await self.async_start_new_kernel(**kwargs)
+  File "/home/luis/.local/lib/python3.10/site-packages/nbclient/client.py", line 550, in async_start_new_kernel
+    await ensure_async(self.km.start_kernel(extra_arguments=self.extra_arguments, **kwargs))
+  File "/home/luis/.local/lib/python3.10/site-packages/jupyter_core/utils/__init__.py", line 182, in ensure_async
+    result = await obj
+  File "/home/luis/.local/lib/python3.10/site-packages/jupyter_client/manager.py", line 90, in wrapper
+    raise e
+  File "/home/luis/.local/lib/python3.10/site-packages/jupyter_client/manager.py", line 82, in wrapper
+    out = await method(self, *args, **kwargs)
+  File "/home/luis/.local/lib/python3.10/site-packages/jupyter_client/manager.py", line 391, in _async_start_kernel
+    kernel_cmd, kw = await ensure_async(self.pre_start_kernel(**kw))
+  File "/home/luis/.local/lib/python3.10/site-packages/jupyter_client/utils.py", line 38, in ensure_async
+    return await obj
+  File "/home/luis/.local/lib/python3.10/site-packages/jupyter_client/manager.py", line 356, in _async_pre_start_kernel
+    kw = await self.provisioner.pre_launch(**kw)
+  File "/home/luis/.local/lib/python3.10/site-packages/jupyter_client/provisioning/local_provisioner.py", line 183, in pre_launch
+    km.shell_port = lpc.find_available_port(km.ip)
+  File "/home/luis/.local/lib/python3.10/site-packages/jupyter_client/connect.py", line 706, in find_available_port
+    tmp_sock = socket.socket()
+  File "/usr/lib/python3.10/socket.py", line 232, in __init__
+    _socket.socket.__init__(self, family, type, proto, fileno)
+PermissionError: [Errno 1] Operation not permitted

@@ -1,0 +1,12 @@
+{
+  "kernel": "python3",
+  "argv": [
+    "python",
+    "-m",
+    "ipykernel_launcher",
+    "-f",
+    "{connection_file}"
+  ],
+  "directorio": "/home/luis/.local/share/jupyter/kernels/python3",
+  "python_orquestador": "/usr/bin/python3"
+}

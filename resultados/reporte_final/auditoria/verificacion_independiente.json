@@ -1,0 +1,102 @@
+{
+  "filas_verificacion_numerica": 140,
+  "QR_SVD_max_absoluto": 9.992007221626409e-15,
+  "QR_SVD_tolerancia": {
+    "rtol": 1e-10,
+    "atol": 1e-11
+  },
+  "ortogonalidad_relativa_max": 2.1754854593720306e-15,
+  "ortogonalidad_tolerancia": 1e-10,
+  "suma_residuos_max_absoluta": 1.4779288903810084e-12,
+  "suma_residuos_criterio": "La constante forma parte de X; se evalúa la identidad mediante la ortogonalidad normalizada, no con tolerancia absoluta inventada.",
+  "asimetria_covarianza_max": 1.3877787807814457e-17,
+  "autovalor_covarianza_min": 3.663850169113813e-05,
+  "PSD_violaciones": 0,
+  "PSD_tolerancia": "1e-10 * max(1, norma espectral de la covarianza)",
+  "statsmodels_coef_MDA_max": 1.7763568394002505e-15,
+  "statsmodels_HAC_contiguo_max": 1.5543122344752192e-15,
+  "statsmodels_HC1_completo_max": 2.220446049250313e-16,
+  "HAC_independiente_muestras_reales_max": 1.5543122344752192e-15,
+  "HAC_independiente_alcance": "9 muestras MDA completas, con huecos reales; HC1/HAC5/HAC10/HAC20; cálculo SVD y pares por diccionario, sin importar estimacion_b3.",
+  "retornos_desde_originales_max_pp": {
+    "empresa": 9.703349235223868e-14,
+    "spy": 9.792167077193881e-14
+  },
+  "retornos_atol_pp": 1e-12,
+  "huellas_originales_comprobadas": 56,
+  "Holm": {
+    "contrastes_fisicos_holm": {
+      "n": 18,
+      "max_error_p_holm": 0.0,
+      "atol": 1e-15
+    },
+    "wald_conjunto_holm": {
+      "n": 9,
+      "max_error_p_holm": 0.0,
+      "atol": 1e-15
+    }
+  },
+  "independencia": "Reejecutar el mismo flujo sólo verifica reproducción. QR/SVD, statsmodels, identidades y HAC alternativo son contrastes de implementación; comparten datos y supuestos, no corroboran causalidad.",
+  "fisica_dos_implementaciones": [
+    {
+      "verificacion": "dos_implementaciones",
+      "columna": "horas_completas_esperadas",
+      "comparados": 7185,
+      "coinciden_todos": true
+    },
+    {
+      "verificacion": "dos_implementaciones",
+      "columna": "horas_validas_dst",
+      "comparados": 7185,
+      "coinciden_todos": true
+    },
+    {
+      "verificacion": "dos_implementaciones",
+      "columna": "horas_validas_ae",
+      "comparados": 7185,
+      "coinciden_todos": true
+    },
+    {
+      "verificacion": "dos_implementaciones",
+      "columna": "dst_min_nt",
+      "comparados": 7185,
+      "coinciden_todos": true
+    },
+    {
+      "verificacion": "dos_implementaciones",
+      "columna": "ae_max_nt",
+      "comparados": 7185,
+      "coinciden_todos": true
+    },
+    {
+      "verificacion": "dos_implementaciones",
+      "columna": "dst_min_inicio_hora_utc",
+      "comparados": 7185,
+      "coinciden_todos": true
+    },
+    {
+      "verificacion": "dos_implementaciones",
+      "columna": "ae_max_inicio_hora_utc",
+      "comparados": 7185,
+      "coinciden_todos": true
+    },
+    {
+      "verificacion": "tabla_18_ventanas",
+      "columna": "dst_min_nt",
+      "comparados": 26,
+      "coinciden_todos": true
+    },
+    {
+      "verificacion": "tabla_18_ventanas",
+      "columna": "ae_max_nt",
+      "comparados": 26,
+      "coinciden_todos": true
+    },
+    {
+      "verificacion": "tabla_18_ventanas",
+      "columna": "hora_del_minimo_dst",
+      "comparados": 26,
+      "coinciden_todos": true
+    }
+  ]
+}

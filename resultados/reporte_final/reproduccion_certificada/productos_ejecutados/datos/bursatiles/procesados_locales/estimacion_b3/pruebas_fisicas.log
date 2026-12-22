@@ -1,0 +1,28 @@
+test_columna_faltante_se_rechaza (test_fisica_b3.ContratoDeEntrada) ... ok
+test_columnas_de_entrada_se_conservan (test_fisica_b3.ContratoDeEntrada) ... ok
+test_intervalo_duplicado_se_rechaza (test_fisica_b3.ContratoDeEntrada) ... ok
+test_marca_sin_zona_se_rechaza (test_fisica_b3.ContratoDeEntrada) ... ok
+test_orden_invertido_se_rechaza (test_fisica_b3.ContratoDeEntrada) ... ok
+test_secuencia_contiguo_hueco_y_solapamiento (test_fisica_b3.ContratoDeEntrada) ... ok
+test_principal_y_referencia_coinciden (test_fisica_b3.DosImplementaciones) ... ok
+test_codigos_de_relleno_de_omni_se_vuelven_nan (test_fisica_b3.FaltantesYEmpates) ... ok
+test_empate_toma_la_primera_hora (test_fisica_b3.FaltantesYEmpates) ... ok
+test_faltante_no_se_imputa_ni_se_vuelve_inactivo (test_fisica_b3.FaltantesYEmpates) ... ok
+test_intervalo_fuera_de_la_serie (test_fisica_b3.FaltantesYEmpates) ... ok
+test_cambio_de_horario_viernes_21_a_lunes_20 (test_fisica_b3.FronterasTemporales) ... ok
+test_fin_de_semana_tiene_72_horas (test_fisica_b3.FronterasTemporales) ... ok
+test_hora_parcial_se_excluye_y_se_registra (test_fisica_b3.FronterasTemporales) ... ok
+test_hora_que_termina_en_el_cierre_entra_y_la_siguiente_no (test_fisica_b3.FronterasTemporales) ... ok
+test_intervalo_menor_que_una_hora (test_fisica_b3.FronterasTemporales) ... ok
+test_primera_hora_empieza_justo_en_el_cierre_anterior (test_fisica_b3.FronterasTemporales) ... ok
+test_sesion_abreviada (test_fisica_b3.FronterasTemporales) ... ok
+test_zona_no_utc_equivalente_se_rechaza (test_fisica_b3.FronterasTemporales) ... ok
+test_bisagra (test_fisica_b3.RegresoresYRegimenes) ... ok
+test_bloques_tolerancia_y_huecos (test_fisica_b3.RegresoresYRegimenes) ... ok
+test_cuatro_regimenes (test_fisica_b3.RegresoresYRegimenes) ... ok
+test_intervalo_que_cruza_el_cambio_de_version (test_fisica_b3.VersionesDeCalidad) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.223s
+
+OK

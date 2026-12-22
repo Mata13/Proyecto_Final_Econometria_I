@@ -1,0 +1,11 @@
+id_candidato,fecha_sesion,cierre_anterior_utc,cierre_utc,_merge,causa
+PEG,2005-06-01,2005-05-31T20:00:00Z,2005-06-01T20:00:00Z,left_only,Cierre SPY/AMEX 2005-06-01 no certificado; enlaces excluidos sin puentear
+PEG,2005-06-02,2005-06-01T20:00:00Z,2005-06-02T20:00:00Z,left_only,Cierre SPY/AMEX 2005-06-01 no certificado; enlaces excluidos sin puentear
+DE,2005-06-01,2005-05-31T20:00:00Z,2005-06-01T20:00:00Z,left_only,Cierre SPY/AMEX 2005-06-01 no certificado; enlaces excluidos sin puentear
+DE,2005-06-02,2005-06-01T20:00:00Z,2005-06-02T20:00:00Z,left_only,Cierre SPY/AMEX 2005-06-01 no certificado; enlaces excluidos sin puentear
+HAL,2005-06-01,2005-05-31T20:00:00Z,2005-06-01T20:00:00Z,left_only,Cierre SPY/AMEX 2005-06-01 no certificado; enlaces excluidos sin puentear
+HAL,2005-06-02,2005-06-01T20:00:00Z,2005-06-02T20:00:00Z,left_only,Cierre SPY/AMEX 2005-06-01 no certificado; enlaces excluidos sin puentear
+SLB,2005-06-01,2005-05-31T20:00:00Z,2005-06-01T20:00:00Z,left_only,Cierre SPY/AMEX 2005-06-01 no certificado; enlaces excluidos sin puentear
+SLB,2005-06-02,2005-06-01T20:00:00Z,2005-06-02T20:00:00Z,left_only,Cierre SPY/AMEX 2005-06-01 no certificado; enlaces excluidos sin puentear
+TRMB,2005-06-01,2005-05-31T20:00:00Z,2005-06-01T20:00:00Z,left_only,Cierre SPY/AMEX 2005-06-01 no certificado; enlaces excluidos sin puentear
+TRMB,2005-06-02,2005-06-01T20:00:00Z,2005-06-02T20:00:00Z,left_only,Cierre SPY/AMEX 2005-06-01 no certificado; enlaces excluidos sin puentear

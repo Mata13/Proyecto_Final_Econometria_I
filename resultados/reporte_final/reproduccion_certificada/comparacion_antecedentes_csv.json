@@ -1,0 +1,102 @@
+{
+  "resultados/tabla_01_rellenos_omni.csv": {
+    "sha256_origen": "d32397cc65419fc78e67db28c14a54573c08a374023299c40aeb6186a8939942",
+    "sha256_copia": "d32397cc65419fc78e67db28c14a54573c08a374023299c40aeb6186a8939942",
+    "igual_sha256": true
+  },
+  "resultados/tabla_02_verificacion_dst_kyoto.csv": {
+    "sha256_origen": "010e2b43b694f439d475e81fa3a6f7fd5259105b96845c8c8367cbdecbed0be1",
+    "sha256_copia": "010e2b43b694f439d475e81fa3a6f7fd5259105b96845c8c8367cbdecbed0be1",
+    "igual_sha256": true
+  },
+  "resultados/tabla_03_rellenos_por_tormenta.csv": {
+    "sha256_origen": "0799fa41536f15546806862b2da2a67d2bfff12582d2dc9d1c4f7e232dbdad86",
+    "sha256_copia": "0799fa41536f15546806862b2da2a67d2bfff12582d2dc9d1c4f7e232dbdad86",
+    "igual_sha256": true
+  },
+  "resultados/tabla_03b_horas_con_relleno.csv": {
+    "sha256_origen": "274e929f38002368185e479551868316564ba833a17b8678de619ca62bb30c61",
+    "sha256_copia": "274e929f38002368185e479551868316564ba833a17b8678de619ca62bb30c61",
+    "igual_sha256": true
+  },
+  "resultados/tabla_04_resumen_por_tormenta.csv": {
+    "sha256_origen": "5bb58cb348e708c7d67d1e12d6a9a518e7b91aa99f3ae7e9e9a59485baf595e8",
+    "sha256_copia": "5bb58cb348e708c7d67d1e12d6a9a518e7b91aa99f3ae7e9e9a59485baf595e8",
+    "igual_sha256": true
+  },
+  "resultados/tabla_05_estadisticos_por_tormenta.csv": {
+    "sha256_origen": "40e52ae7a9c3504630f05c61f45f9e43eee247d6f8d59f1129284cc6e2b17c22",
+    "sha256_copia": "40e52ae7a9c3504630f05c61f45f9e43eee247d6f8d59f1129284cc6e2b17c22",
+    "igual_sha256": true
+  },
+  "resultados/tabla_06_rellenos_omni_eventos.csv": {
+    "sha256_origen": "b0ea452d545adc242a51afb22b6b3fd7f28f407f0cce9d9d9a03fa29c9ecc0f3",
+    "sha256_copia": "b0ea452d545adc242a51afb22b6b3fd7f28f407f0cce9d9d9a03fa29c9ecc0f3",
+    "igual_sha256": true
+  },
+  "resultados/tabla_07_resumen_omni_eventos.csv": {
+    "sha256_origen": "db467d98a7a3d44d0d0c0a3d3a2497aa5e9914ea935790639bc114b710f8cb08",
+    "sha256_copia": "db467d98a7a3d44d0d0c0a3d3a2497aa5e9914ea935790639bc114b710f8cb08",
+    "igual_sha256": true
+  },
+  "resultados/tabla_08_eventos_maestro.csv": {
+    "sha256_origen": "d4e2cf2ccbe749b971ae1ab0862e9613a8e120bb454dc2693e6523d45da03439",
+    "sha256_copia": "d4e2cf2ccbe749b971ae1ab0862e9613a8e120bb454dc2693e6523d45da03439",
+    "igual_sha256": true
+  },
+  "resultados/tabla_09_indicadores_por_evento.csv": {
+    "sha256_origen": "88f4a143357c445597bd5ef010cf476ea98662d445a3efa1b2a9ba7c816afb0e",
+    "sha256_copia": "88f4a143357c445597bd5ef010cf476ea98662d445a3efa1b2a9ba7c816afb0e",
+    "igual_sha256": true
+  },
+  "resultados/tabla_10_estadisticos_por_evento.csv": {
+    "sha256_origen": "968d60a44fb06d1103fb96937b890bd18979ab8440c90fc7c26eb27fc194075f",
+    "sha256_copia": "968d60a44fb06d1103fb96937b890bd18979ab8440c90fc7c26eb27fc194075f",
+    "igual_sha256": true
+  },
+  "resultados/tabla_11_correlaciones_intensidad.csv": {
+    "sha256_origen": "08fbb17fbb8607b15ddb260bf6ea32deb0bd96222648478cfc899849405d6e21",
+    "sha256_copia": "08fbb17fbb8607b15ddb260bf6ea32deb0bd96222648478cfc899849405d6e21",
+    "igual_sha256": true
+  },
+  "resultados/tabla_12_cronologia_eventos.csv": {
+    "sha256_origen": "e3b32429ce5ea3c5c8ce8cffcd92cc8fd08c98e641d4921be827248901044299",
+    "sha256_copia": "e3b32429ce5ea3c5c8ce8cffcd92cc8fd08c98e641d4921be827248901044299",
+    "igual_sha256": true
+  },
+  "resultados/tabla_13_verificacion_dst_eventos.csv": {
+    "sha256_origen": "2a2fffe82ffdf074a8b6c8b86fec02945f28496b6ffdb62474f4446572b8e5df",
+    "sha256_copia": "2a2fffe82ffdf074a8b6c8b86fec02945f28496b6ffdb62474f4446572b8e5df",
+    "igual_sha256": true
+  },
+  "resultados/tabla_14_faltantes_por_variable.csv": {
+    "sha256_origen": "e1adf2f30fb962b7c1dacc86657e136fd389acc94878be356195534589a9b3e7",
+    "sha256_copia": "e1adf2f30fb962b7c1dacc86657e136fd389acc94878be356195534589a9b3e7",
+    "igual_sha256": true
+  },
+  "resultados/tabla_15_faltantes_por_evento.csv": {
+    "sha256_origen": "bfced3f00fbeeb97cf2e1dacfb2ab34a18f5ae4e706e4f6188cca33f55a3debb",
+    "sha256_copia": "bfced3f00fbeeb97cf2e1dacfb2ab34a18f5ae4e706e4f6188cca33f55a3debb",
+    "igual_sha256": true
+  },
+  "resultados/tabla_16_serie_continua_dst_ae.csv": {
+    "sha256_origen": "95aaa576250789ce859e261d40e30259e2d78c4a2357e3b963f6e430a09e31cf",
+    "sha256_copia": "95aaa576250789ce859e261d40e30259e2d78c4a2357e3b963f6e430a09e31cf",
+    "igual_sha256": true
+  },
+  "resultados/tabla_17_eventos_frente_a_serie_continua.csv": {
+    "sha256_origen": "7863291c747df7d5423498489f3268bbf1be174caf3ea0b4e9ea02afe6ad2b6c",
+    "sha256_copia": "7863291c747df7d5423498489f3268bbf1be174caf3ea0b4e9ea02afe6ad2b6c",
+    "igual_sha256": true
+  },
+  "resultados/tabla_18_catalogo_episodios.csv": {
+    "sha256_origen": "ae8c095c60ab0f12ae99b1c247cbbab7b3dff26b98230af2bca3ca914421a7a5",
+    "sha256_copia": "ae8c095c60ab0f12ae99b1c247cbbab7b3dff26b98230af2bca3ca914421a7a5",
+    "igual_sha256": true
+  },
+  "resultados/tabla_19_empresa_episodio_b3.csv": {
+    "sha256_origen": "7f06f0071ba057fc90b7b7082a9c34fb8be914c690edfca988a25546fc639431",
+    "sha256_copia": "7f06f0071ba057fc90b7b7082a9c34fb8be914c690edfca988a25546fc639431",
+    "igual_sha256": true
+  }
+}

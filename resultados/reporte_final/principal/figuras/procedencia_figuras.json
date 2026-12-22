@@ -1,0 +1,42 @@
+{
+  "coeficientes_principales.png": {
+    "origen": "datos/bursatiles/procesados_locales/estimacion_b3/figuras/coeficientes_principales.png",
+    "sha256": "dcd23f855ed049d8aa1b0ced86c6fa9ad7ee6b5a53a908a3192986a1cf7f2755",
+    "operacion": "Copia binaria sin cambiar gráficos ni datos; título y unidades originales conservados"
+  },
+  "sensibilidad_umbrales.png": {
+    "origen": "datos/bursatiles/procesados_locales/estimacion_b3/figuras/sensibilidad_umbrales.png",
+    "sha256": "5bf4f04b4ed7ba9261f58e7e7098f2cde36fe2dd463598f62c970c460fe59dfe",
+    "operacion": "Copia binaria sin cambiar gráficos ni datos; título y unidades originales conservados"
+  },
+  "sensibilidad_covarianzas.png": {
+    "origen": "datos/bursatiles/procesados_locales/estimacion_b3/figuras/sensibilidad_covarianzas.png",
+    "sha256": "ea3e6936f7307e902279deffc34a62bcfadb1b1fd5db69de5033276c42d19753",
+    "operacion": "Copia binaria sin cambiar gráficos ni datos; título y unidades originales conservados"
+  },
+  "residuos_EXC.png": {
+    "origen": "datos/bursatiles/procesados_locales/estimacion_b3/figuras/residuos_EXC.png",
+    "sha256": "764738f27c7978e5b3913efa7caea8915f4255f8a072c6dc4e30395b2043d38d",
+    "operacion": "Copia binaria sin cambiar gráficos ni datos; título y unidades originales conservados"
+  },
+  "dependencia_contemporanea.png": {
+    "origen": "datos/bursatiles/procesados_locales/estimacion_b3/figuras/dependencia_contemporanea.png",
+    "sha256": "7917cb0ecb6f651ea0a27aca1e999e3ab3ccd7734e9b95d8de862ab894c78b17",
+    "operacion": "Copia binaria sin cambiar gráficos ni datos; título y unidades originales conservados"
+  },
+  "fig_b3d_03_regimenes_nueve_combinaciones.png": {
+    "origen": "resultados/fisica_b3/definitivo/fig_b3d_03_regimenes_nueve_combinaciones.png",
+    "sha256": "45b9d1f94ca53d32410092cd7de77b682df71a3b85b675dfe21888b85aeaef3d",
+    "operacion": "Copia binaria sin cambiar gráficos ni datos; título y unidades originales conservados"
+  },
+  "fig_b3d_04_bloques_por_empresa.png": {
+    "origen": "resultados/fisica_b3/definitivo/fig_b3d_04_bloques_por_empresa.png",
+    "sha256": "b745e68e2afdce1e73b594cf4dc6ae6322d8428b8971be79f015e771693c5167",
+    "operacion": "Copia binaria sin cambiar gráficos ni datos; título y unidades originales conservados"
+  },
+  "fig_b3d_05_dispersion_regimenes_principal.png": {
+    "origen": "resultados/fisica_b3/definitivo/fig_b3d_05_dispersion_regimenes_principal.png",
+    "sha256": "d75bfadc7f7b1e8d98a9dcf9772c71b34bd831a2c269bcb07cbdad4414d6676e",
+    "operacion": "Copia binaria sin cambiar gráficos ni datos; título y unidades originales conservados"
+  }
+}

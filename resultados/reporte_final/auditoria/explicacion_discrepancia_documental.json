@@ -1,0 +1,9 @@
+{
+  "ruta": "docs/criterios_tratamiento_datos_financieros.md",
+  "sha256_en_seleccion": "3f5bbb36158f990065070f3ed3611d2d51dd69a80a6fc481a5872ebc6716738c",
+  "commit_que_contiene_la_fuente": "34fc3f8",
+  "commit_actualizacion_documental": "78eae59",
+  "sha256_actual": "0ad9f78c049b5d64389533d585d970768bcb4b05bf08194ebca9c5f1d800d848",
+  "correccion_manifiesto_historico": false,
+  "conservacion": "Se conserva manifiesto histórico y versión de fuente recuperada desde Git. La nueva copia regenera selección con el código/criterios congelados y exige idéntico inventario empresarial."
+}

@@ -1,0 +1,9 @@
+mercado,fecha,cierre_vigente,cierre_PMC_NYSE,diferencia_segundos,alcance,regla_vigente
+NYSE,1999-12-31,1999-12-31T18:00:00Z,1999-12-31 21:00:00+00:00,-10800.0,PMC NYSE es referencia independiente; no certifica Nasdaq/AMEX ni última transacción,codigo/financiero/calendarios.py; datos/bursatiles/auditoria_calidad.md
+NYSE,2025-01-09,None,2025-01-09 21:00:00+00:00,,PMC NYSE es referencia independiente; no certifica Nasdaq/AMEX ni última transacción,codigo/financiero/calendarios.py; datos/bursatiles/auditoria_calidad.md
+NYSE Arca,1999-12-31,1999-12-31T18:00:00Z,1999-12-31 21:00:00+00:00,-10800.0,PMC NYSE es referencia independiente; no certifica Nasdaq/AMEX ni última transacción,codigo/financiero/calendarios.py; datos/bursatiles/auditoria_calidad.md
+NYSE Arca,2005-06-01,nan,2005-06-01 19:56:00+00:00,,PMC NYSE es referencia independiente; no certifica Nasdaq/AMEX ni última transacción,codigo/financiero/calendarios.py; datos/bursatiles/auditoria_calidad.md
+NYSE Arca,2025-01-09,None,2025-01-09 21:00:00+00:00,,PMC NYSE es referencia independiente; no certifica Nasdaq/AMEX ni última transacción,codigo/financiero/calendarios.py; datos/bursatiles/auditoria_calidad.md
+Nasdaq,1999-12-31,1999-12-31T18:00:00Z,1999-12-31 21:00:00+00:00,-10800.0,PMC NYSE es referencia independiente; no certifica Nasdaq/AMEX ni última transacción,codigo/financiero/calendarios.py; datos/bursatiles/auditoria_calidad.md
+Nasdaq,2005-06-01,2005-06-01T20:00:00Z,2005-06-01 19:56:00+00:00,240.0,PMC NYSE es referencia independiente; no certifica Nasdaq/AMEX ni última transacción,codigo/financiero/calendarios.py; datos/bursatiles/auditoria_calidad.md
+Nasdaq,2025-01-09,None,2025-01-09 21:00:00+00:00,,PMC NYSE es referencia independiente; no certifica Nasdaq/AMEX ni última transacción,codigo/financiero/calendarios.py; datos/bursatiles/auditoria_calidad.md

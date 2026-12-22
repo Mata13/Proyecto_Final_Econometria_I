@@ -1,0 +1,24 @@
+{
+  "rama": "feat/final-delivery",
+  "HEAD": "9afa08bf5613fff223ff6b7fddd7492b49dbf630",
+  "estado_git": [
+    " M .gitignore",
+    " M docs/bitacora_investigacion.md",
+    " M docs/itinerario.md",
+    " M lista_de_verificacion.md",
+    "?? codigo/preparar_evidencia_final.py",
+    "?? codigo/reproducir_entrega_final.py",
+    "?? docs/evidencia_reporte_final.md",
+    "?? docs/reproducibilidad_entrega_final.md",
+    "?? entornos/",
+    "?? resultados/README_entrega_final.md"
+  ],
+  "archivos_locales_ignorados": 938,
+  "archivos_paquete_verificados": 718,
+  "datos_financieros_versionados": false,
+  "README_original_sha256": "07a23d0eab1a6dff47ae30b47c504d3ebbc521794791c46cb95247a9f1e0703e",
+  "requirements_original_sha256": "37f56031b3d98e519ea693f32e0e119992571f8e4cd7b70be0b1fc8d5ed0846f",
+  "commits_creados": false,
+  "push": false,
+  "git_diff_check": "OK"
+}

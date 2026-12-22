@@ -1,0 +1,61 @@
+test_escritura_lectura_conserva_original_y_parametros (test_descargar_datos.DescargaTest) ... DE-YF-DE: descargada
+ok
+test_falla_individual_no_detiene_lote (test_descargar_datos.DescargaTest) ... DE-YF-DE: error_adquisicion
+SLB-YF-SLB: descargada
+ok
+test_integridad_y_correspondencia_no_se_reemplazan_silenciosamente (test_descargar_datos.DescargaTest) ... DE-YF-DE: descargada
+DE-YF-DE: error_adquisicion
+ok
+test_reutiliza_sin_descargar_y_refrescar_conserva_ambos (test_descargar_datos.DescargaTest) ... DE-YF-DE: descargada
+DE-YF-DE: reutilizada
+DE-YF-DE: descargada
+DE-YF-DE: descargada
+ok
+test_sin_permiso_registra_sin_consultar_ni_crear_series (test_descargar_datos.DescargaTest) ... DE-YF-DE: no_adquirida_condiciones_uso
+ok
+test_tipos_indices_etf_y_tramo_no_recortan_original (test_descargar_datos.DescargaTest) ... ok
+test_universo_y_seleccion_sin_inferir_tickers (test_descargar_datos.DescargaTest) ... ok
+test_1999_y_interrupcion_2005_no_se_inventa_cierre_spy (test_procesamiento_financiero.CalendariosHistoricos) ... ok
+test_abreviadas_y_festivos (test_procesamiento_financiero.CalendariosHistoricos) ... ok
+test_cierres_extraordinarios (test_procesamiento_financiero.CalendariosHistoricos) ... ok
+test_dst_antes_y_despues_de_reforma_2007 (test_procesamiento_financiero.CalendariosHistoricos) ... ok
+test_mercado_desconocido_y_alias (test_procesamiento_financiero.CalendariosHistoricos) ... ok
+test_trazabilidad_y_formula_independiente_desde_originales (test_procesamiento_financiero.IntegracionLocales) ... ok
+test_contrato_exacto_unico_utc (test_procesamiento_financiero.ReglasIntervalos) ... ok
+test_distinguir_festivo_ausencia_e_invalido (test_procesamiento_financiero.ReglasIntervalos) ... ok
+test_formula_extremos_sin_filtrar_magnitud (test_procesamiento_financiero.ReglasIntervalos) ... ok
+test_incompatibilidad_de_horas_y_sesiones (test_procesamiento_financiero.ReglasIntervalos) ... ok
+test_no_cruzar_recorte_aunque_exista_original_previo (test_procesamiento_financiero.ReglasIntervalos) ... ok
+test_no_puentear_precio_invalido_o_ausente (test_procesamiento_financiero.ReglasIntervalos) ... ok
+test_no_puentear_spy_ausente (test_procesamiento_financiero.ReglasIntervalos) ... ok
+test_acf_no_comprime_huecos (test_procesamiento_financiero.ValidacionesYDiagnostico) ... ok
+test_factores_dividendo_y_split_sin_reajuste (test_procesamiento_financiero.ValidacionesYDiagnostico) ... ok
+test_sellos_zona_duplicados_y_texto (test_procesamiento_financiero.ValidacionesYDiagnostico) ... ok
+test_cada_extremo_exige_positividad_en_empresa_y_spy (test_seleccionar_universo_b3.ParesB3Test) ... ok
+test_frontera_de_tramo_y_soporte_documental_exigen_ambos_extremos (test_seleccionar_universo_b3.ParesB3Test) ... ok
+test_hueco_de_sesion_no_se_puentea_pero_fin_de_semana_si (test_seleccionar_universo_b3.ParesB3Test) ... ok
+test_accion_posterior_no_prueba_evento_antiguo (test_verificar_disponibilidad.DiagnosticoTest) ... ok
+test_alternativa_omitida_conserva_resultado_y_error_nuevo_se_registra (test_verificar_disponibilidad.DiagnosticoTest) ... FTS.TO: recuperada
+FTS: recuperada
+FTS.TO: recuperada
+FTS.TO: error_consulta
+ok
+test_cache_evitar_red_y_fin_inclusivo (test_verificar_disponibilidad.DiagnosticoTest) ... ok
+test_cache_reutilizada_se_distingue_de_consulta_nueva (test_verificar_disponibilidad.DiagnosticoTest) ... ok
+test_error_no_detiene_otros_y_subconjunto_conserva_registros (test_verificar_disponibilidad.DiagnosticoTest) ... DE: error_consulta
+CTP: error_consulta
+HAL: error_consulta
+ok
+test_filas_de_acciones_sin_precio_no_cuentan_como_sesiones (test_verificar_disponibilidad.DiagnosticoTest) ... ok
+test_fin_de_semana_es_evidencia_cercana (test_verificar_disponibilidad.DiagnosticoTest) ... ok
+test_nombre_coincidente_con_moneda_equivocada_no_verifica (test_verificar_disponibilidad.DiagnosticoTest) ... ok
+test_parametros_distintos_exigen_inventario_independiente (test_verificar_disponibilidad.DiagnosticoTest) ... ok
+test_precision_mensual_y_eventos_separados (test_verificar_disponibilidad.DiagnosticoTest) ... ok
+test_solo_cache_ausente_conserva_evidencia_y_fecha (test_verificar_disponibilidad.DiagnosticoTest) ... DE: recuperada
+ok
+test_tipo_error_no_infiere_inexistencia (test_verificar_disponibilidad.DiagnosticoTest) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 15.355s
+
+OK

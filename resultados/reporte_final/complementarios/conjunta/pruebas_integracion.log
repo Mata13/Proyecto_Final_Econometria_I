@@ -1,0 +1,24 @@
+test_dependiente_y_faltantes_rechazados (test_conjunta_b3.GeometriaIndependiente) ... ok
+test_invarianza_tras_escalar_regresor (test_conjunta_b3.GeometriaIndependiente) ... ok
+test_rango_deficiente_exacto (test_conjunta_b3.GeometriaIndependiente) ... ok
+test_rango_exactitud_y_leverage_por_pseudoinversa (test_conjunta_b3.GeometriaIndependiente) ... ok
+test_81_disenos_y_certificados (test_conjunta_b3.IntegracionLocales) ... ok
+test_cobertura_y_calidad_cortos (test_conjunta_b3.IntegracionLocales) ... ok
+test_contrato_y_validaciones_completas (test_conjunta_b3.IntegracionLocales) ... ok
+test_exclusiones_y_huecos_no_puenteados (test_conjunta_b3.IntegracionLocales) ... ok
+test_huellas_manifiesto (test_conjunta_b3.IntegracionLocales) ... ok
+test_productos_restringidos_ignorados (test_conjunta_b3.IntegracionLocales) ... ok
+test_head_posterior_y_manifiesto_historico (test_conjunta_b3.ProcedenciaReproduccion) ... ok
+test_bisagras_igualdad_y_nan (test_conjunta_b3.UnionAdversarial) ... ok
+test_contrato_columna_extra_y_huso_no_utc (test_conjunta_b3.UnionAdversarial) ... ok
+test_duplicados_rechazados (test_conjunta_b3.UnionAdversarial) ... ok
+test_fecha_igual_no_basta (test_conjunta_b3.UnionAdversarial) ... ok
+test_fila_adicional_no_se_descarta (test_conjunta_b3.UnionAdversarial) ... ok
+test_fila_fisica_o_financiera_perdida (test_conjunta_b3.UnionAdversarial) ... ok
+test_orden_y_conservacion_extremos (test_conjunta_b3.UnionAdversarial) ... ok
+test_subsegundos_no_se_truncan_ni_crean_coincidencias (test_conjunta_b3.UnionAdversarial) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 10.546s
+
+OK

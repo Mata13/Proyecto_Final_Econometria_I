@@ -1,0 +1,59 @@
+{
+  "fecha": "2026-12-21 UTC-06:00",
+  "archivos_previos_intactos": 317,
+  "huellas_manifiestos_previos": 102,
+  "pruebas": {
+    "fisicas": {
+      "n": 23,
+      "resultado": "OK",
+      "sha256_log": "a4c94b1d8ee8adca6f6a2d8bdf33508abec6bc1553ec9387fdc50c4cc2e70558"
+    },
+    "financieras": {
+      "n": 38,
+      "resultado": "OK",
+      "sha256_log": "2a3121c14c531f0e89a2eabd1ccc8aa42c1942fe224138ce15132cdc284ce8c3"
+    },
+    "integracion": {
+      "n": 19,
+      "resultado": "OK",
+      "sha256_log": "bf12ddec04d1b16b494b56e3eb061c36ff6e3062d91794eef189a5fc2f8c5aa5"
+    },
+    "estimacion": {
+      "n": 22,
+      "resultado": "OK",
+      "sha256_log": "5cf79bb80301799abcfcee2513ae54b13f0e5878e549e3e53b7fa1814510d25b"
+    }
+  },
+  "total_pruebas": 102,
+  "cuaderno": {
+    "ruta": "datos/bursatiles/procesados_locales/estimacion_b3/06_estimacion_b3_ejecutado.ipynb",
+    "sha256": "18fc927786d96dcdb9103d359d222ec8fe772a8f69f989a0aecc05bcc64609fc",
+    "celdas_codigo": 6,
+    "errores": 0,
+    "orden_consecutivo": true
+  },
+  "reproduccion": {
+    "productos_comparados": 37,
+    "coincidentes": 37,
+    "diferencias": [],
+    "notebook_primera_corrida_sha256": "18fc927786d96dcdb9103d359d222ec8fe772a8f69f989a0aecc05bcc64609fc",
+    "segunda_corrida": "misma función pública del notebook; directorio separado"
+  },
+  "productos_locales_ignorados": 85,
+  "sha256_manifiesto_estimacion": "7b82cb122e073113702a3c62cc8d5f5849912b62d9c83159eb534f5068dd4a75",
+  "documentacion_sha256": {
+    "README.md": "07a23d0eab1a6dff47ae30b47c504d3ebbc521794791c46cb95247a9f1e0703e",
+    "ficha_especificacion.md": "d5acc318767955651e20570cff00c5447a76f0432752ff8c618072d000fba669",
+    "lista_de_verificacion.md": "5689b4b6baa516c9ec08779fa90440282c6668a23465b26884c0fee4aa15d334",
+    "docs/especificacion_metodologica_final.html": "56b30996458438518d68c00415b1fd3555ca054eef697cbb718c98ef5699c9d2",
+    "docs/itinerario.md": "534368bb04a52fe8595f7a96bc7ad24f26446d457ef04be58b2caeb94af023ea",
+    "docs/bitacora_investigacion.md": "4968123704408e2b7da79887456066a00a166e4769c4845c94e9a6fc22058295",
+    "docs/estimacion_b3.md": "ebae90a1f3b8519e31d462b2a0f2d400832b6f5c63b64e174ceab4cbc0eaa1f1"
+  },
+  "validacion_codigo_sha256": {
+    "codigo/validar_estimacion_b3.py": "2a3fef8dc17ef5fe46ea11cab4b75e5dc712779183aaae6ba3ad655fc6c4c0e7",
+    "codigo/test_estimacion_b3.py": "b154cec6cfa6f7cd2f8196f5ffc8103ac67612cdf1b736f51d30c6d2deb18565"
+  },
+  "commits_creados": false,
+  "push": false
+}

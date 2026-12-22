@@ -1,0 +1,33 @@
+fisicas cuatro_regimenes (test_fisica_b3.RegresoresYRegimenes) ... ok
+test_intervalo_que_cruza_el_cambio_de_version (test_fisica_b3.VersionesDeCalidad) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.457s
+
+OK
+
+financieras _disponibilidad.DiagnosticoTest) ... DE: recuperada
+ok
+test_tipo_error_no_infiere_inexistencia (test_verificar_disponibilidad.DiagnosticoTest) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 20.242s
+
+OK
+
+integracion n_extremos (test_conjunta_b3.UnionAdversarial) ... ok
+test_subsegundos_no_se_truncan_ni_crean_coincidencias (test_conjunta_b3.UnionAdversarial) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 7.096s
+
+OK
+
+estimacion st_estimacion_b3.EstimacionSintetica) ... ok
+test_reproduccion_anterior_no_altera_inventario_principal (test_estimacion_b3.InventarioEjecucion) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 7.976s
+
+OK
+

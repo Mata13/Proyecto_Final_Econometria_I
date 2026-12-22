@@ -1,0 +1,10 @@
+{
+  "archivos_escaneados": 422,
+  "alcance": "Patrones de alta confianza y filtro de rutas; no acredita ausencia de todo secreto ni audita historial Git.",
+  "coincidencias": [],
+  "caches_candidato_excluidas": [
+    "datos/bursatiles/descargas_locales/.cache_yfinance/cookies.db",
+    "datos/bursatiles/descargas_locales/.cache_yfinance/tkr-tz.db"
+  ],
+  "caches_cookies_sesiones_credenciales_entornos_temporales_transferidos": false
+}

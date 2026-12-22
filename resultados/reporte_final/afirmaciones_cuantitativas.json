@@ -1,0 +1,181 @@
+{
+  "muestra": {
+    "n": 47220,
+    "empresas": 9,
+    "especificaciones": 72,
+    "intervalos_unicos": 7185,
+    "fuentes": [
+      "datos/bursatiles/procesados_locales/estimacion_b3/muestra_modelos.csv",
+      "datos/bursatiles/procesados_locales/conjunta_b3/base_econometrica_b3.csv"
+    ]
+  },
+  "individuales": {
+    "familia": 18,
+    "rechazos_holm_005": 0,
+    "fuente": "datos/bursatiles/procesados_locales/estimacion_b3/contrastes_fisicos_holm.csv"
+  },
+  "conjuntos": {
+    "familia": 9,
+    "rechazos_holm_005": 1,
+    "filas": [
+      {
+        "id_candidato": "DE",
+        "modelo": "MDA",
+        "c_dst_nt": 100,
+        "c_ae_nt": 1000,
+        "configuracion": "D100_A1000",
+        "covarianza": "HAC5",
+        "wald": 3.1688523250523057,
+        "gl": 2,
+        "p_original": 0.205065433590698,
+        "p_holm": 1.0,
+        "rechazo_holm_005": false
+      },
+      {
+        "id_candidato": "EXC",
+        "modelo": "MDA",
+        "c_dst_nt": 100,
+        "c_ae_nt": 1000,
+        "configuracion": "D100_A1000",
+        "covarianza": "HAC5",
+        "wald": 12.942839822854811,
+        "gl": 2,
+        "p_original": 0.0015470275306009686,
+        "p_holm": 0.013923247775408718,
+        "rechazo_holm_005": true
+      },
+      {
+        "id_candidato": "GSAT",
+        "modelo": "MDA",
+        "c_dst_nt": 100,
+        "c_ae_nt": 1000,
+        "configuracion": "D100_A1000",
+        "covarianza": "HAC5",
+        "wald": 1.0425170663078362,
+        "gl": 2,
+        "p_original": 0.5937727947846734,
+        "p_holm": 1.0,
+        "rechazo_holm_005": false
+      },
+      {
+        "id_candidato": "HAL",
+        "modelo": "MDA",
+        "c_dst_nt": 100,
+        "c_ae_nt": 1000,
+        "configuracion": "D100_A1000",
+        "covarianza": "HAC5",
+        "wald": 1.4223810194269109,
+        "gl": 2,
+        "p_original": 0.49105923853705336,
+        "p_holm": 1.0,
+        "rechazo_holm_005": false
+      },
+      {
+        "id_candidato": "IRDM",
+        "modelo": "MDA",
+        "c_dst_nt": 100,
+        "c_ae_nt": 1000,
+        "configuracion": "D100_A1000",
+        "covarianza": "HAC5",
+        "wald": 0.5512185544974445,
+        "gl": 2,
+        "p_original": 0.7591094741666085,
+        "p_holm": 1.0,
+        "rechazo_holm_005": false
+      },
+      {
+        "id_candidato": "PEG",
+        "modelo": "MDA",
+        "c_dst_nt": 100,
+        "c_ae_nt": 1000,
+        "configuracion": "D100_A1000",
+        "covarianza": "HAC5",
+        "wald": 0.845704772503358,
+        "gl": 2,
+        "p_original": 0.6551753388616584,
+        "p_holm": 1.0,
+        "rechazo_holm_005": false
+      },
+      {
+        "id_candidato": "RTX",
+        "modelo": "MDA",
+        "c_dst_nt": 100,
+        "c_ae_nt": 1000,
+        "configuracion": "D100_A1000",
+        "covarianza": "HAC5",
+        "wald": 3.4200378127193307,
+        "gl": 2,
+        "p_original": 0.1808623731357208,
+        "p_holm": 1.0,
+        "rechazo_holm_005": false
+      },
+      {
+        "id_candidato": "SLB",
+        "modelo": "MDA",
+        "c_dst_nt": 100,
+        "c_ae_nt": 1000,
+        "configuracion": "D100_A1000",
+        "covarianza": "HAC5",
+        "wald": 3.526837478448983,
+        "gl": 2,
+        "p_original": 0.17145769156503612,
+        "p_holm": 1.0,
+        "rechazo_holm_005": false
+      },
+      {
+        "id_candidato": "TRMB",
+        "modelo": "MDA",
+        "c_dst_nt": 100,
+        "c_ae_nt": 1000,
+        "configuracion": "D100_A1000",
+        "covarianza": "HAC5",
+        "wald": 1.8171156209816537,
+        "gl": 2,
+        "p_original": 0.40310515905523103,
+        "p_holm": 1.0,
+        "rechazo_holm_005": false
+      }
+    ],
+    "fuente": "datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv"
+  },
+  "EXC_pendientes_principales": {
+    "filas": [
+      {
+        "id_candidato": "EXC",
+        "modelo": "MDA",
+        "c_dst_nt": 100,
+        "c_ae_nt": 1000,
+        "configuracion": "D100_A1000",
+        "covarianza": "HAC5",
+        "parametro": "gamma_D",
+        "estimacion": 0.5202014351674316,
+        "error_estandar": 0.1772659782612458,
+        "z": 2.934581357742457,
+        "p_original": 0.0033399798051068482,
+        "ic95_inferior_marginal": 0.17276650209112965,
+        "ic95_superior_marginal": 0.8676363682437335,
+        "p_holm": 0.06011963649192327,
+        "rechazo_holm_005": false
+      },
+      {
+        "id_candidato": "EXC",
+        "modelo": "MDA",
+        "c_dst_nt": 100,
+        "c_ae_nt": 1000,
+        "configuracion": "D100_A1000",
+        "covarianza": "HAC5",
+        "parametro": "gamma_A",
+        "estimacion": -0.042035000725216445,
+        "error_estandar": 0.03725187793119898,
+        "z": -1.1283995078812263,
+        "p_original": 0.2591512355358596,
+        "ic95_inferior_marginal": -0.11504733982684891,
+        "ic95_superior_marginal": 0.030977338376416017,
+        "p_holm": 1.0,
+        "rechazo_holm_005": false
+      }
+    ],
+    "fuente": "datos/bursatiles/procesados_locales/estimacion_b3/contrastes_fisicos_holm.csv"
+  },
+  "alcance": "Índice técnico para redactar, no reporte académico. IC marginales; familias distintas. Sensibilidades/exclusiones no sustituyen principal. Asociaciones condicionadas a SPY; no evidencia causal."
+}

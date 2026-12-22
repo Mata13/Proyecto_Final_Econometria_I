@@ -1,0 +1,12 @@
+{
+  "fecha_utc": "2026-12-22T06:45:06.085312+00:00",
+  "metodo": "GET autenticado local a GitHub REST /repos/Mata13/Proyecto_Final_Econometria_I",
+  "credencial_origen": "git credential fill local",
+  "http_status": 200,
+  "full_name": "Mata13/Proyecto_Final_Econometria_I",
+  "private": true,
+  "visibility": "private",
+  "id": 1486466500,
+  "default_branch": "master",
+  "verificado_privado": true
+}

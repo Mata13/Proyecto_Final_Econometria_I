@@ -1,0 +1,11 @@
+--- reporte_historico
++++ reporte_copia_limpia
+@@ -273,7 +273,7 @@
+ Las pruebas sintéticas independientes comparan HAC con suma doble de pares
+ irregulares y verifican que comprimir huecos cambia los pesos/resultados.
+ manifiesto_estimacion.json registra entorno, Git efectivo, fuentes y productos.
+-Permanecen íntegros 350 archivos preexistentes
++Permanecen íntegros 317 archivos preexistentes
+ y se contrastan 102 huellas de manifiestos anteriores.
+ Las 56 huellas de adquisición también son verificadas por las pruebas existentes.
+ La ejecución/validación final está en validacion_final.json y el notebook local.

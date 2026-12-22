@@ -1,0 +1,102 @@
+{
+  "tabla_01_muestra_empresa": {
+    "ruta": "resultados/entrega_final_local/principal/tabla_01_muestra_empresa.csv",
+    "significado": "Muestra definitiva por empresa",
+    "unidades": "Sesiones/intervalos y horas; fechas locales.",
+    "operacion_presentacion": "Unión uno a uno por id_candidato.",
+    "filas": 9,
+    "fuentes_sha256": {
+      "resultados/financiero/cobertura_b3.csv": "54515b372b46e68215d29fbb657940c3f1db1b4c8afccb6873709064e3b1edde",
+      "resultados/fisica_b3/definitivo/tabla_b3d_01_cobertura_por_empresa.csv": "5d7a70f229f6fce8940c2dcc3dea52cf3babf1ce9a7bf81c96cd4f0028c44ab1"
+    },
+    "sha256": "d37ee34b230cf1c12c2030de932e389af498c9e719b77d18765ea7fa04a8e8fe",
+    "generador": "codigo/preparar_evidencia_final.py"
+  },
+  "tabla_02_soporte_umbrales": {
+    "ruta": "resultados/entrega_final_local/principal/tabla_02_soporte_umbrales.csv",
+    "significado": "Soporte principal D100/A1000",
+    "unidades": "Umbrales nT; conteos de intervalos; igualdad exacta del umbral permanece inactiva.",
+    "operacion_presentacion": "Filtro principal y ámbito empresa; nueve combinaciones completas en complementarios.",
+    "filas": 9,
+    "fuentes_sha256": {
+      "resultados/fisica_b3/definitivo/tabla_b3d_04_regimenes_nueve_combinaciones.csv": "2b70c27c8427f9a56aa9fe229c1bc3c0c85c718d9f15f0c013a38be2fb70e964"
+    },
+    "sha256": "5ee7400ead99a11302e69d21142d68bbc590c0fba8735bf2fc398240cf857a67",
+    "generador": "codigo/preparar_evidencia_final.py"
+  },
+  "tabla_03_coeficientes_ic": {
+    "ruta": "resultados/entrega_final_local/principal/tabla_03_coeficientes_ic.csv",
+    "significado": "MDA principal HAC5",
+    "unidades": "alpha pp; beta pp/pp; gamma pp/100 nT; IC marginales, p adimensional; Holm vacío para alpha/beta.",
+    "operacion_presentacion": "Unión de p Holm exclusivamente para los 18 contrastes físicos.",
+    "filas": 36,
+    "fuentes_sha256": {
+      "datos/bursatiles/procesados_locales/estimacion_b3/coeficientes_principales.csv": "132e21469b956b9b3e8856e2a256702de1fe8439db3612f88450efacb364c34e",
+      "datos/bursatiles/procesados_locales/estimacion_b3/contrastes_fisicos_holm.csv": "bbdec042742a9790a31ac00b2aef156442aa2c8754e0824c6fdb0fbb29e6c6d7"
+    },
+    "sha256": "512a166436f5b1ea773b18ea89aa3887df1ce8da82dab487f37a49f3ebd46295",
+    "generador": "codigo/preparar_evidencia_final.py"
+  },
+  "tabla_04_p_nominal_holm": {
+    "ruta": "resultados/entrega_final_local/principal/tabla_04_p_nominal_holm.csv",
+    "significado": "Familia principal de contrastes individuales",
+    "unidades": "p adimensionales; familia 18 contrastes bilaterales al 5%.",
+    "operacion_presentacion": "Selección de columnas sin recalcular p.",
+    "filas": 18,
+    "fuentes_sha256": {
+      "datos/bursatiles/procesados_locales/estimacion_b3/contrastes_fisicos_holm.csv": "bbdec042742a9790a31ac00b2aef156442aa2c8754e0824c6fdb0fbb29e6c6d7"
+    },
+    "sha256": "8effca019edef7d9e9805bdce5c86395860779c24cdc8e178991b66cc023cba7",
+    "generador": "codigo/preparar_evidencia_final.py"
+  },
+  "tabla_05_wald_conjunto": {
+    "ruta": "resultados/entrega_final_local/principal/tabla_05_wald_conjunto.csv",
+    "significado": "Wald gamma_D=gamma_A=0",
+    "unidades": "Wald adimensional; referencia chi²(2); Holm separado de nueve contrastes.",
+    "operacion_presentacion": "Selección de columnas.",
+    "filas": 9,
+    "fuentes_sha256": {
+      "datos/bursatiles/procesados_locales/estimacion_b3/wald_conjunto_holm.csv": "81c1a7718df304b52e163f5935331537ff3006615a318966de202d19aa76a425"
+    },
+    "sha256": "a8b0aea885dea47961988d582e6b77ff6b4a5302fc2e4c8aa11ee03e54f9786a",
+    "generador": "codigo/preparar_evidencia_final.py"
+  },
+  "tabla_06_ajuste_incremental": {
+    "ruta": "resultados/entrega_final_local/principal/tabla_06_ajuste_incremental.csv",
+    "significado": "Ajuste de M0/MD/MA/MDA sobre la misma muestra",
+    "unidades": "R² y diferencias adimensionales; RMSE en pp; diferencias calculadas frente a M0, sin seleccionar modelos.",
+    "operacion_presentacion": "Resta de indicadores existentes por empresa; no se reestima.",
+    "filas": 36,
+    "fuentes_sha256": {
+      "datos/bursatiles/procesados_locales/estimacion_b3/comparacion_modelos.csv": "0698565ea4c913ac6dc093e799fe77f2f73b6e3eb3899359af550b0b3cb37f8e"
+    },
+    "sha256": "1b0a8d1bea57ed80498670a99729b80c8f2cd21e680ab9cfdb2eec2a8f64f879",
+    "generador": "codigo/preparar_evidencia_final.py"
+  },
+  "tabla_07_sensibilidad_EXC": {
+    "ruta": "resultados/entrega_final_local/principal/tabla_07_sensibilidad_EXC.csv",
+    "significado": "Sensibilidades preespecificadas de EXC",
+    "unidades": "Coeficientes/SE/IC en pp por 100 nT; IC marginales; p nominales complementarios.",
+    "operacion_presentacion": "Filtro EXC, pendientes físicas; apilado de configuraciones existentes.",
+    "filas": 16,
+    "fuentes_sha256": {
+      "datos/bursatiles/procesados_locales/estimacion_b3/sensibilidad_umbrales.csv": "282ecc472fcbc9c3ea3fe73e591d72a55e68c5cfb76b5d7742591d908a6c156a",
+      "datos/bursatiles/procesados_locales/estimacion_b3/sensibilidad_inferencia.csv": "8b960769223546e3a96036b1bd2614e346a4f3f3b95437ebf8a60fa04e8119da"
+    },
+    "sha256": "69b842b5f6cb1fa5220eb65b09840ac42bc1327b7a248f5e71f554770044d1e2",
+    "generador": "codigo/preparar_evidencia_final.py"
+  },
+  "tabla_08_diagnosticos_residuales": {
+    "ruta": "resultados/entrega_final_local/principal/tabla_08_diagnosticos_residuales.csv",
+    "significado": "Distribución residual y pruebas auxiliares",
+    "unidades": "Media/DE/cuantiles en pp; forma/p adimensionales; p diagnósticos no robustos a toda dependencia ni ajustados por Holm.",
+    "operacion_presentacion": "Unión por empresa; pruebas completas con N auxiliar en complementarios.",
+    "filas": 9,
+    "fuentes_sha256": {
+      "datos/bursatiles/procesados_locales/estimacion_b3/resumen_residuos.csv": "a5a393d925c9bfaacc9cacb5a2809e84df33a455c12f78f0546664a33bb8f5d6",
+      "datos/bursatiles/procesados_locales/estimacion_b3/pruebas_residuos.csv": "e7f7c00f11e95294330876af04e729aaa8673d1f2680e8cce5fd52d964b6322b"
+    },
+    "sha256": "969fdf083bf6a3e0bf08d3ba2e7398e5a9201eab4d7474a78ac67efe9435a708",
+    "generador": "codigo/preparar_evidencia_final.py"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "inicio_utc": "2026-12-22T04:56:47.501603+00:00",
+  "copia": "/tmp/econometria_entrega_limpia_20261221",
+  "python": "3.10.12",
+  "ejecutable": "/usr/bin/python3",
+  "versiones": {
+    "numpy": "1.26.0",
+    "pandas": "2.1.1",
+    "scipy": "1.11.4",
+    "matplotlib": "3.8.3",
+    "statsmodels": "0.14.1",
+    "exchange_calendars": "4.5.3",
+    "nbformat": "5.9.2",
+    "nbclient": "0.9.0",
+    "ipykernel": "6.24.0",
+    "pytz": "2023.3.post1",
+    "tzdata": "2023.3",
+    "pandas_market_calendars": "4.4.0"
+  },
+  "etapas": [
+    {
+      "etapa": "clon_local",
+      "comando": [
+        "git",
+        "clone",
+        "--no-hardlinks",
+        "--branch",
+        "master",
+        "/home/luis/Documents/SEMESTRE_2027-1/econometria/Proyecto_Final_Econometria_I",
+        "/tmp/econometria_entrega_limpia_20261221"
+      ],
+      "cwd": "/tmp/econometria_entrega_limpia_20261221",
+      "segundos": 2.9187180419976357,
+      "retorno": 0,
+      "log": "/home/luis/Documents/SEMESTRE_2027-1/econometria/Proyecto_Final_Econometria_I/resultados/entrega_final_local/reproduccion/00_clon_local.log",
+      "sha256_log": "2c9c3164b4ff546d3bd9b427697fb1bdcb87e52f545b59f52365b908d8b222be"
+    },
+    {
+      "etapa": "verificar_omni_eventos",
+      "comando": [
+        "/usr/bin/python3",
+        "codigo/verificar_omni_eventos.py"
+      ],
+      "cwd": "/tmp/econometria_entrega_limpia_20261221",
+      "segundos": 6.788794767999207,
+      "retorno": 0,
+      "log": "/home/luis/Documents/SEMESTRE_2027-1/econometria/Proyecto_Final_Econometria_I/resultados/entrega_final_local/reproduccion/01_verificar_omni_eventos.log",
+      "sha256_log": "4afcfcc1cb8e124a03fbbed2758d365f4d7e3e33df858e457190c69d9a6b603a"
+    },
+    {
+      "etapa": "resumen_eventos",
+      "comando": [
+        "/usr/bin/python3",
+        "codigo/resumen_eventos.py"
+      ],
+      "cwd": "/tmp/econometria_entrega_limpia_20261221",
+      "segundos": 2.1082008269986545,
+      "retorno": 0,
+      "log": "/home/luis/Documents/SEMESTRE_2027-1/econometria/Proyecto_Final_Econometria_I/resultados/entrega_final_local/reproduccion/02_resumen_eventos.log",
+      "sha256_log": "7130ab3a9388693bf885c6baab8eaa36717d92cbca5ec5376fcb8836be2c8983"
+    },
+    {
+      "etapa": "construir_eventos",
+      "comando": [
+        "/usr/bin/python3",
+        "codigo/construir_eventos.py"
+      ],
+      "cwd": "/tmp/econometria_entrega_limpia_20261221",
+      "segundos": 2.2253754800003662,
+      "retorno": 0,
+      "log": "/home/luis/Documents/SEMESTRE_2027-1/econometria/Proyecto_Final_Econometria_I/resultados/entrega_final_local/reproduccion/03_construir_eventos.log",
+      "sha256_log": "2324e5eb9d079e51d8f097c0e4570f055c49e60743654ab6f05e3a3be05ff6c7"
+    },
+    {
+      "etapa": "01_exploracion_omni",
+      "comando": [
+        "/usr/bin/python3",
+        "codigo/reproducir_entrega_final.py",
+        "notebook",
+        "codigo/01_exploracion_omni.ipynb",
+        "datos/bursatiles/procesados_locales/exploratorios/01_exploracion_omni_ejecutado.ipynb"
+      ],
+      "cwd": "/tmp/econometria_entrega_limpia_20261221",
+      "segundos": 3.94601037800021,
+      "retorno": 1,
+      "log": "/home/luis/Documents/SEMESTRE_2027-1/econometria/Proyecto_Final_Econometria_I/resultados/entrega_final_local/reproduccion/04_01_exploracion_omni.log",
+      "sha256_log": "801d7b92730e8efce58f1d9ad7b5d462e7e88725de1bee835779e815bd08e1ab"
+    },
+    {
+      "etapa": "02_exploracion_tormentas",
+      "comando": [
+        "/usr/bin/python3",
+        "codigo/reproducir_entrega_final.py",
+        "notebook",
+        "codigo/02_exploracion_tormentas.ipynb",
+        "datos/bursatiles/procesados_locales/exploratorios/02_exploracion_tormentas_ejecutado.ipynb"
+      ],
+      "cwd": "/tmp/econometria_entrega_limpia_20261221",
+      "segundos": 1.5297725239979627,
+      "retorno": 1,
+      "log": "/home/luis/Documents/SEMESTRE_2027-1/econometria/Proyecto_Final_Econometria_I/resultados/entrega_final_local/reproduccion/05_02_exploracion_tormentas.log",
+      "sha256_log": "801d7b92730e8efce58f1d9ad7b5d462e7e88725de1bee835779e815bd08e1ab"
+    },
+    {
+      "etapa": "03_exploracion_eventos",
+      "comando": [
+        "/usr/bin/python3",
+        "codigo/reproducir_entrega_final.py",
+        "notebook",
+        "codigo/03_exploracion_eventos.ipynb",
+        "datos/bursatiles/procesados_locales/exploratorios/03_exploracion_eventos_ejecutado.ipynb"
+      ],
+      "cwd": "/tmp/econometria_entrega_limpia_20261221",
+      "segundos": 1.664897385999211,
+      "retorno": 1,
+      "log": "/home/luis/Documents/SEMESTRE_2027-1/econometria/Proyecto_Final_Econometria_I/resultados/entrega_final_local/reproduccion/06_03_exploracion_eventos.log",
+      "sha256_log": "801d7b92730e8efce58f1d9ad7b5d462e7e88725de1bee835779e815bd08e1ab"
+    },
+    {
+      "etapa": "catalogo",
+      "comando": [
+        "/usr/bin/python3",
+        "codigo/construir_catalogo.py"
+      ],
+      "cwd": "/tmp/econometria_entrega_limpia_20261221",
+      "segundos": 8.169459829998232,
+      "retorno": 0,
+      "log": "/home/luis/Documents/SEMESTRE_2027-1/econometria/Proyecto_Final_Econometria_I/resultados/entrega_final_local/reproduccion/07_catalogo.log",
+      "sha256_log": "eeac82d30a1f564358862a1f4764ab6b24861d3e3088f2e5c4feb47d620e98c7"
+    },
+    {
+      "etapa": "seleccion_con_criterios_congelados",
+      "comando": [
+        "/usr/bin/python3",
+        "-m",
+        "codigo.financiero.seleccionar_universo_b3"
+      ],
+      "cwd": "/tmp/econometria_entrega_limpia_20261221",
+      "segundos": 2.4237675219992525,
+      "retorno": 0,
+      "log": "/home/luis/Documents/SEMESTRE_2027-1/econometria/Proyecto_Final_Econometria_I/resultados/entrega_final_local/reproduccion/08_seleccion_con_criterios_congelados.log",
+      "sha256_log": "6d2e09059138f2b7bb1b001f572ee0a6506da9519046ec766cbd8cf950f2d640"
+    },
+    {
+      "etapa": "calendario_provisional_certificado",
+      "comando": [
+        "/usr/bin/python3",
+        "codigo/calendario_provisional_b3.py"
+      ],
+      "cwd": "/tmp/econometria_entrega_limpia_20261221",
+      "segundos": 0.7298528380015341,
+      "retorno": 1,
+      "log": "/home/luis/Documents/SEMESTRE_2027-1/econometria/Proyecto_Final_Econometria_I/resultados/entrega_final_local/reproduccion/09_calendario_provisional_certificado.log",
+      "sha256_log": "642e205380227a1c7e956d839f273716cbcbd69a32df804bfe33467b3020535f"
+    },
+    {
+      "etapa": "finanzas_desde_originales",
+      "comando": [
+        "/usr/bin/python3",
+        "-m",
+        "codigo.financiero.procesar_finanzas"
+      ],
+      "cwd": "/tmp/econometria_entrega_limpia_20261221",
+      "segundos": 15.990524582000944,
+      "retorno": 0,
+      "log": "/home/luis/Documents/SEMESTRE_2027-1/econometria/Proyecto_Final_Econometria_I/resultados/entrega_final_local/reproduccion/10_finanzas_desde_originales.log",
+      "sha256_log": "558eeb466734207bb16e4fc8b68b5a25c6f9f3c69f31d61a8fbb3508e795be42"
+    },
+    {
+      "etapa": "cuaderno_financiero",
+      "comando": [
+        "/usr/bin/python3",
+        "-m",
+        "codigo.financiero.ejecutar_notebook"
+      ],
+      "cwd": "/tmp/econometria_entrega_limpia_20261221",
+      "segundos": 1.8269975790026365,
+      "retorno": 1,
+      "log": "/home/luis/Documents/SEMESTRE_2027-1/econometria/Proyecto_Final_Econometria_I/resultados/entrega_final_local/reproduccion/11_cuaderno_financiero.log",
+      "sha256_log": "d8abeaa4a3b0ba275c982687e674e19e2b633d28665220496d1a388479d97907"
+    }
+  ],
+  "descargas": false,
+  "instalacion_entorno_limpio": false,
+  "misma_maquina": true,
+  "financieros_procesados_copiados": [],
+  "flujo_historico_completo_reproducido": false,
+  "commit": "9afa08bf5613fff223ff6b7fddd7492b49dbf630",
+  "originales_copiados_sha256": {
+    "datos/bursatiles/descargas_locales/.cache_yfinance/cookies.db": "5aea70204a8c4ebef5a3073bc5591d407db6db530c5a4171a94276db05adb838",
+    "datos/bursatiles/descargas_locales/.cache_yfinance/tkr-tz.db": "5f4a6127de126014441cbce1fc98d0b05a3843462f6f6630952d7a448dce0ce4",
+    "datos/bursatiles/descargas_locales/benchmarks/HSI-YF__92dfe1873086__d5f0404a37b0470b804e6b1f9582e537.csv": "55b4b886cf9446d9e607896d56488aa1c689175485727a69991a3e7316c763ef",
+    "datos/bursatiles/descargas_locales/benchmarks/HSI-YF__92dfe1873086__d5f0404a37b0470b804e6b1f9582e537.json": "6a0ba1bf1b646150a64003833a32990e376d417f6ddb4d2043d8989acb3e6c22",
+    "datos/bursatiles/descargas_locales/benchmarks/NDX-YF__e5c1dd1b0c9d__692433abce814f45993e6e9802523889.csv": "1ad04bc9d7bc15046b4754adbacb55de94f781c70a9d3e71537a4ba92728f8db",
+    "datos/bursatiles/descargas_locales/benchmarks/NDX-YF__e5c1dd1b0c9d__692433abce814f45993e6e9802523889.json": "96b27beac02b0e97861850d10a761925c76b3c63927851e75610a3cfbe342692",
+    "datos/bursatiles/descargas_locales/benchmarks/OMXH-YF__5f2b67b432a5__47bc0652b44b41af8db890628f07d368.csv": "2093ea48b79e564a4ab59af6b102770c98c316cad6a43634412db9729c2b0a96",
+    "datos/bursatiles/descargas_locales/benchmarks/OMXH-YF__5f2b67b432a5__47bc0652b44b41af8db890628f07d368.json": "76768c43ab84dac5e1015df012bb5c6b870aec1096adfdef65b9402791673f51",
+    "datos/bursatiles/descargas_locales/benchmarks/OMXH25-YF__6d9dac05fa01__6b0f538f558047cf82e18b95934f5749.csv": "df83e282e18509a0c632c9755b671fc97dafc8a08ed249e84ce787fa5936934a",
+    "datos/bursatiles/descargas_locales/benchmarks/OMXH25-YF__6d9dac05fa01__6b0f538f558047cf82e18b95934f5749.json": "42f5336084153bc9f6253a671be44c3bd2635773056a151eec67ed2d98d10eb7",
+    "datos/bursatiles/descargas_locales/benchmarks/QQQ-YF__ec5d60a0e635__808305103bf14180b21690e893d93bda.csv": "1adb2f23b837a15a93c75f5415bb28d62fa5b6dcaedae7da1a2be893cd1ba56a",
+    "datos/bursatiles/descargas_locales/benchmarks/QQQ-YF__ec5d60a0e635__808305103bf14180b21690e893d93bda.json": "8c5781fdf607a59e7a5cf60cb97870c70e6350d5468fb46940e13dbe3943c70d",
+    "datos/bursatiles/descargas_locales/benchmarks/SP500-YF__64f7d2e93e6a__fdf916f54f23493883adf23379f73d49.csv": "afa5569ddd8659620cb6215c7c450c18714cf933e71c4188baee1ad254d2b806",
+    "datos/bursatiles/descargas_locales/benchmarks/SP500-YF__64f7d2e93e6a__fdf916f54f23493883adf23379f73d49.json": "e05de9e4a71c4dc0364f139c9b9cabfa31d230d290d7bfcbb2ecbdb3146f0f3b",
+    "datos/bursatiles/descargas_locales/benchmarks/SPY-YF__2fd049054dde__d45b33e4d16c4c069396ef265abe2c37.csv": "6dbc59527c5cbc68bd0b56deb7328e78d49e8bf60c75b5fb7a58e2db65d54e85",
+    "datos/bursatiles/descargas_locales/benchmarks/SPY-YF__2fd049054dde__d45b33e4d16c4c069396ef265abe2c37.json": "153fd16e7b589a2b0ed8a5c5f9068e847bf90065cfce2d6b716dedeb42dff2df",
+    "datos/bursatiles/descargas_locales/benchmarks/TSX-YF__56c01fd17b9a__354f39bd9f424e4ca76371950ae1b939.csv": "97980a169f3eb9ef384be8774f5108923cc80d83a7cddd3c2bc815d7e2148d3b",
+    "datos/bursatiles/descargas_locales/benchmarks/TSX-YF__56c01fd17b9a__354f39bd9f424e4ca76371950ae1b939.json": "63a3af95828fb348da7410b6c92892dd314a8aa532163a0fb6e61bc7ee91ae7c",
+    "datos/bursatiles/descargas_locales/empresas/ALK-YF-ALK__cfe4bbd8143c__8a332bc9a6754bc8a41231e5f968870e.csv": "11fee23a1e0156ebbea637b0efb2010810b1aa19dcaf6b82d292c894d9c891c9",
+    "datos/bursatiles/descargas_locales/empresas/ALK-YF-ALK__cfe4bbd8143c__8a332bc9a6754bc8a41231e5f968870e.json": "37ef52b6ea3c12ca325bbd168e044c4aa23f5fc25bb5e2318c595b659816f503",
+    "datos/bursatiles/descargas_locales/empresas/CGN-YF-1816.HK__b9d02b7079fc__15d582212ff141d7aac7543106c99a99.csv": "65fe6bd84b69a0e3f00d24adf0cdf00e44abe18e24c841affd7a4997b4c2f338",
+    "datos/bursatiles/descargas_locales/empresas/CGN-YF-1816.HK__b9d02b7079fc__15d582212ff141d7aac7543106c99a99.json": "7e9d76378c09225d4aca036c13c0b9ac9122008a51e78ea060d481bb939e01ad",
+    "datos/bursatiles/descargas_locales/empresas/DAL-YF-DAL__5c7539c32fd4__7796720129de4ffa9be909fad067dcc1.csv": "1f7cd92b725ab50b2d1e0927d36b579ce6efb3ee7d992f363ce7dcf7424ca6b0",
+    "datos/bursatiles/descargas_locales/empresas/DAL-YF-DAL__5c7539c32fd4__7796720129de4ffa9be909fad067dcc1.json": "be936280fb95cb78014c89a791aae1b8dc0103393064e47505c08eafcae25256",
+    "datos/bursatiles/descargas_locales/empresas/DE-YF-DE__c85f0bff027f__3e39253d1c8d497384debf49c6077edd.csv": "be4a8a24234627d8363a0c7bee2e6565a90c9b967cd46b90423cbcb5748864c2",
+    "datos/bursatiles/descargas_locales/empresas/DE-YF-DE__c85f0bff027f__3e39253d1c8d497384debf49c6077edd.json": "98908fb0730206074d8e97addfb76b3214ccc5863acf945a01ff2a9df48add83",
+    "datos/bursatiles/descargas_locales/empresas/ENB-YF-ENB.TO__d9ac322674ba__bf75116b56ad453a98ae541d32306181.csv": "052a145124bd66f4678eb5ef461a6fb8ac6b1642250051d85cbb0b8deec8a26c",
+    "datos/bursatiles/descargas_locales/empresas/ENB-YF-ENB.TO__d9ac322674ba__bf75116b56ad453a98ae541d32306181.json": "09b96b23be093f8a6f609db8a334ddf45526263c102b0fe2239bbd31c5689923",
+    "datos/bursatiles/descargas_locales/empresas/EXC-YF-EXC__f855a4555b9b__adb31d3c76044c7b938d30e50c8e1ff0.csv": "a25540975ea4b059cd374aca238192f364efe951c5377b4581ed954e6859e246",
+    "datos/bursatiles/descargas_locales/empresas/EXC-YF-EXC__f855a4555b9b__adb31d3c76044c7b938d30e50c8e1ff0.json": "93000d9b3414bf03c68eeaba2a957d02fc7ba1d727e5ea197e512549210b1c0a",
+    "datos/bursatiles/descargas_locales/empresas/FORTUM-YF-FORTUM.HE__772b5f608779__7c4b72ae197e47aab826f1b84561513f.csv": "ab24336ddee2ab00ce56156c695924f67418e048990cdb71a3b4af9d2e5c0272",
+    "datos/bursatiles/descargas_locales/empresas/FORTUM-YF-FORTUM.HE__772b5f608779__7c4b72ae197e47aab826f1b84561513f.json": "96f0754157c8c6cea91527771435a15c154e1293846b0ed26bc3e9a545ca5e03",
+    "datos/bursatiles/descargas_locales/empresas/FTS-YF-FTS.TO__b6791ece675b__8240c8ae7cf94079aa45b3cfb515385a.csv": "0f50c115da21fbfb0f167ec41e3aafeb717833b732582e107cd924495d8100a8",
+    "datos/bursatiles/descargas_locales/empresas/FTS-YF-FTS.TO__b6791ece675b__8240c8ae7cf94079aa45b3cfb515385a.json": "a5a23ec693e1da890338f0cf60ed3d71e012ffbad4c4800a957822f30c1e0025",
+    "datos/bursatiles/descargas_locales/empresas/GSAT-YF-GSAT__1d0f664de19b__a7aff8d3f19542309f64bca372ebf25a.csv": "d2f01e2d804e52613afd432142f1fb23305d7d2ca5448f5719bccb2c948088c4",
+    "datos/bursatiles/descargas_locales/empresas/GSAT-YF-GSAT__1d0f664de19b__a7aff8d3f19542309f64bca372ebf25a.json": "21af74d2e4edbb52d3de3a099fc06402e6bdc8fd6acc631e80db51b2e560f2e6",
+    "datos/bursatiles/descargas_locales/empresas/H-YF-H.TO__bb97672030ef__0f0833712f064550b5c4ec33afac8225.csv": "3bacf540fcc0a5690e9195b63c932014bf0b5d7156b0977de7a83be48b23b9d2",
+    "datos/bursatiles/descargas_locales/empresas/H-YF-H.TO__bb97672030ef__0f0833712f064550b5c4ec33afac8225.json": "502ee849007406096334cabbd6dcfdc0d487fe933209d1ffd95852b61f9b16ac",
+    "datos/bursatiles/descargas_locales/empresas/HAL-YF-HAL__64d9c1f9f987__bda83e8ef88e4aea81e053b039a32739.csv": "fddf57a756ac1c93a4069604add9ae73fdd4dfcb0ebb6cb7abbc65eb7258e1bb",
+    "datos/bursatiles/descargas_locales/empresas/HAL-YF-HAL__64d9c1f9f987__bda83e8ef88e4aea81e053b039a32739.json": "79dcd457f65d47bd617a2806b0104a6369b0f916e721e5bf06baec58a2a8cc14",
+    "datos/bursatiles/descargas_locales/empresas/IRDM-YF-IRDM__c93f516def91__85ac0f9567e2420db3505f1c05caa902.csv": "f5447cf085161fb787b6532f19a6155ffb74e0489ed69815613dc6bda7556f68",
+    "datos/bursatiles/descargas_locales/empresas/IRDM-YF-IRDM__c93f516def91__85ac0f9567e2420db3505f1c05caa902.json": "cc0556a6a5d7a3cf45df93e48f7e6f90f6ca46f74c3b5989d08a9f24e263abe1",
+    "datos/bursatiles/descargas_locales/empresas/PEG-YF-PEG__ab136cfc4c53__9c8bcf09150d46cd82ce9f327b5b7ab3.csv": "5bfa3d7d3b0cfb1e1da4c254f7c113ba27e2d13fab8eebc56f31c714fbc933d4",
+    "datos/bursatiles/descargas_locales/empresas/PEG-YF-PEG__ab136cfc4c53__9c8bcf09150d46cd82ce9f327b5b7ab3.json": "68ca5087d1f384f3e98b4c4dff5242f76ac5d6d0d348a900e9f0581553ca90fa",
+    "datos/bursatiles/descargas_locales/empresas/RKLB-YF-RKLB__721f063383c2__f1d60666655b4a56bf38d83014510327.csv": "195ab3d2a1b6d5f78041932c75cea4de866d4910c2b91fceef7b27ec042e2712",
+    "datos/bursatiles/descargas_locales/empresas/RKLB-YF-RKLB__721f063383c2__f1d60666655b4a56bf38d83014510327.json": "e9dcd9706e214dbd60c7ec4cefbebc1283938a03a3e495208718b250c0511fdc",
+    "datos/bursatiles/descargas_locales/empresas/RTX-YF-RTX__d8dfbb3e0aee__0a45271f5897491c80c7d2774dfc16b0.csv": "3fbfbc51b64e9de21ec9bd088145987be218014747d71abf98ff48f05e1401ca",
+    "datos/bursatiles/descargas_locales/empresas/RTX-YF-RTX__d8dfbb3e0aee__0a45271f5897491c80c7d2774dfc16b0.json": "ee0c07821836dec2453863c2b3627ee5ba7040d4cc281a7b39efe96e4e7e671b",
+    "datos/bursatiles/descargas_locales/empresas/SLB-YF-SLB__b32d98f45d94__03e6a89447fb4300986a3e77f5ba4cfb.csv": "77918d4e1799e75e3e8aa430e126d52bf284a143f73c1a4504a58055517e1900",
+    "datos/bursatiles/descargas_locales/empresas/SLB-YF-SLB__b32d98f45d94__03e6a89447fb4300986a3e77f5ba4cfb.json": "5a6b31cb4dcd752a6a9c231480010998ba4e5d862c8f975fd06723c2bfb3bc68",
+    "datos/bursatiles/descargas_locales/empresas/TRMB-YF-TRMB__301b48c1c2f3__f15960893417413db477622187c24c40.csv": "439849dff1281a48adf102003ae3f71536147dbd8990781ae2db7e9b49bf778b",
+    "datos/bursatiles/descargas_locales/empresas/TRMB-YF-TRMB__301b48c1c2f3__f15960893417413db477622187c24c40.json": "018b4fcf4541ee24503abbc2694c791d12d810fab5d033d85ab31b4f4f6821e4",
+    "datos/bursatiles/descargas_locales/empresas/TSAT-YF-TSAT__4a88864df433__0228b4c6587c469c8965f8d9939bbd6a.csv": "f70539cd1423b1d3a316c3c738f2ca69b1f6c074778fb1684d0cd96bcd5e7095",
+    "datos/bursatiles/descargas_locales/empresas/TSAT-YF-TSAT__4a88864df433__0228b4c6587c469c8965f8d9939bbd6a.json": "08de90eb091662e77cdd2448873c20811092b97710ff779a0a744845edadcd12",
+    "datos/bursatiles/descargas_locales/empresas/UAL-YF-UAL__39773e5195ad__2316abdf2b874f499752c3c6e86ee02d.csv": "9349fe589baaaf3890015bde2b5b4a605bb835550557e330d03270d6b9f3f9e8",
+    "datos/bursatiles/descargas_locales/empresas/UAL-YF-UAL__39773e5195ad__2316abdf2b874f499752c3c6e86ee02d.json": "a3652052874ea694392f67196891e4fc98e07ac852ce49744dc944241febb7da",
+    "datos/bursatiles/descargas_locales/empresas/VSAT-YF-VSAT__63a1cf732b06__6f5d558847fd4d7cac2b71f7d922ad56.csv": "a6e0da4dc3e1ad4695235b1b13f4fd43be157ca11ee8148757074dd841d95319",
+    "datos/bursatiles/descargas_locales/empresas/VSAT-YF-VSAT__63a1cf732b06__6f5d558847fd4d7cac2b71f7d922ad56.json": "4dd32951818c38c8b5c69d53b6f64e1ae1569af3a00fbc48b406d343c1cfd702"
+  },
+  "sin_derivados_financieros_al_inicio": true,
+  "referencias_provisionales_versionadas_sha256": {
+    "resultados/fisica_b3/provisional/b3p_intervalos_unicos_con_dst_ae.csv": "ddc4fc0dfe683294daecec9381c645c12b535c31ee9e23201efb1aa6b84b2f5f",
+    "resultados/fisica_b3/provisional/fig_b3p_01_cola_intensidades.png": "cc0bdb16d9e4f97e8c9bfde2358c1db5b85284ac07481b93037fc4ccc86c1675",
+    "resultados/fisica_b3/provisional/fig_b3p_02_serie_intensidades.png": "4e3c0884b3259e91b802ee7d6fcb1ffa316a96989279662a5081eda21e698fab",
+    "resultados/fisica_b3/provisional/fig_b3p_03_regimenes_nueve_combinaciones.png": "222f136b26ecec328ac49fea3cdd229a2acdd40e61d5f114518a052326401242",
+    "resultados/fisica_b3/provisional/fig_b3p_04_bloques_por_empresa.png": "42367b0d7f488f3607a901daeee2ecd0a659374be1e54bb5a04d95864a22b984",
+    "resultados/fisica_b3/provisional/fig_b3p_05_dispersion_regimenes_principal.png": "69c431e6494920c424f281aea6bac6833d84691d726a449e6d6ec42ebcece085",
+    "resultados/fisica_b3/provisional/intervalos_provisionales_xnys.csv": "d7a23dc71f52497516cf48b8185b819cb9ea961149b1f3b1c05d256263060316",
+    "resultados/fisica_b3/provisional/tabla_b3p_01_cobertura_por_empresa.csv": "203ae44b5173b5e74310784362ecb9c767b76983caf7d0c991e467b29ed44d12",
+    "resultados/fisica_b3/provisional/tabla_b3p_02_verificacion_independiente.csv": "609a90918c42f4c63c7f47b589d740da2492928d08eb188fd19e1ec57ef148a0",
+    "resultados/fisica_b3/provisional/tabla_b3p_03_distribucion_intensidades.csv": "eb37a22467f5058bf6a976121cb4036adf7cde41406551dc940e6f458b4a8a76",
+    "resultados/fisica_b3/provisional/tabla_b3p_04_regimenes_nueve_combinaciones.csv": "b5c839e26296dbfb10b903ef17ceeb28c80f24740c2da86cb075c84f0f3cf0af",
+    "resultados/fisica_b3/provisional/tabla_b3p_05_excesos_y_concentracion.csv": "6c8626c9952de462097a9c44a831cdf0489c1e382d0460ad4131b63d40d5c52b",
+    "resultados/fisica_b3/provisional/tabla_b3p_06_bloques_activacion.csv": "8922b4eb77013e2ed068eb7eeff1bc7a25130345d1e5c16f1761512b1dea44bb",
+    "resultados/fisica_b3/provisional/tabla_b3p_07_lista_bloques_calendario_principal.csv": "69f02ff7ddbd75aecb0118bc9772a19778429ee7e1c5e5720165fe9f49905fef",
+    "resultados/fisica_b3/provisional/tabla_b3p_08_correlaciones_regresores.csv": "4bf5966711fe19a4f31edd4f5c49371e0b2da87dc90a3280b34b7797c3cf42d4",
+    "resultados/fisica_b3/provisional/tabla_b3p_09_variabilidad_por_regimen.csv": "621e3c0ec2589fe6f970e7d9ad40b08fac2d300674ca3904e10043ce9f30f16f",
+    "resultados/fisica_b3/provisional/tabla_b3p_10_episodios_documentales_e_intervalos.csv": "91b7ae35bfc3581fe809a3a0a25b49d5173125ec21b4477b4b458439927aa478",
+    "resultados/fisica_b3/provisional/tabla_b3p_11_episodios_representados_por_umbral.csv": "34721ae153ec2c4c44052cfa36634272cbc37dc12350c988ea50c98d4ed1b945"
+  },
+  "exploratorios_ejecutados": false,
+  "seleccion_empresarial_identica": true,
+  "calendario_provisional_regenerado": false,
+  "error": "RuntimeError: Etapa fallida: cuaderno_financiero; consultar /home/luis/Documents/SEMESTRE_2027-1/econometria/Proyecto_Final_Econometria_I/resultados/entrega_final_local/reproduccion/11_cuaderno_financiero.log",
+  "segundos_total": 51.21311147199958,
+  "fin_utc": "2026-12-22T04:57:38.714455+00:00"
+}

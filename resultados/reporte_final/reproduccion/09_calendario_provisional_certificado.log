@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/econometria_entrega_limpia_20261221/codigo/calendario_provisional_b3.py", line 99, in <module>
+    tabla = construir()
+  File "/tmp/econometria_entrega_limpia_20261221/codigo/calendario_provisional_b3.py", line 77, in construir
+    calendario = intervalos_calendario()
+  File "/tmp/econometria_entrega_limpia_20261221/codigo/calendario_provisional_b3.py", line 59, in intervalos_calendario
+    raise RuntimeError(f"Se esperaba exchange_calendars {VERSION_ESPERADA}, hay {xcals.__version__}.")
+RuntimeError: Se esperaba exchange_calendars 4.13.1, hay 4.5.3.

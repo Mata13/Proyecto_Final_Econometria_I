@@ -1,0 +1,31 @@
+    id_episodio     id_regla  dst_min_nT  ae_max_nT  en_lista_luis                                                                         criterio
+     EV-1989-03          NaN      -589.0     1884.0           True Afectación documentada; Dst <= -200 nT en su ventana, antes de la serie continua
+     EV-1994-01          NaN       -40.0     1076.0           True                      Afectación documentada; no cumple el umbral (Dst > -200 nT)
+            E01 R-1998-05-04      -205.0     1664.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+            E02 R-1998-09-25      -207.0     1616.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+            E03 R-1999-10-22      -237.0     1111.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+            E04 R-2000-04-07      -292.0     1550.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+     EV-2000-07 R-2000-07-16      -300.0     2023.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+            E05 R-2000-08-12      -234.0     1724.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+            E06 R-2000-09-17      -201.0     1013.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+            E07 R-2001-03-31      -387.0     1524.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+  EV-2001-11-06 R-2001-11-06      -292.0     1991.0          False                          Umbral físico (Dst <= -200 nT) y afectación documentada
+CTRL-2001-11-24 R-2001-11-24      -221.0     2006.0          False   Umbral físico (Dst <= -200 nT) sin afectación documentada: tormenta de control
+    EV-2003-HAL R-2003-10-30      -383.0     2241.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+            E08 R-2003-11-20      -422.0     1698.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+            E09 R-2004-11-08      -374.0     1912.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+     EV-2005-01          NaN      -103.0     2136.0           True                      Afectación documentada; no cumple el umbral (Dst > -200 nT)
+            E10 R-2005-05-15      -247.0     1184.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+     EV-2012-01          NaN       -75.0     1148.0           True                      Afectación documentada; no cumple el umbral (Dst > -200 nT)
+     EV-2012-03          NaN      -145.0     1785.0           True                      Afectación documentada; no cumple el umbral (Dst > -200 nT)
+            E11 R-2015-03-17      -234.0     1570.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+     EV-2022-02          NaN       -66.0     1175.0           True                      Afectación documentada; no cumple el umbral (Dst > -200 nT)
+     EV-2023-04 R-2023-04-24      -213.0     1345.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+    EV-2024-GAN R-2024-05-11      -406.0     1966.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+            E12          NaN      -188.0     1482.0           True                      Afectación documentada; no cumple el umbral (Dst > -200 nT)
+            E13 R-2024-10-11      -333.0     2338.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+CTRL-2025-01-01 R-2025-01-01      -212.0     1223.0          False   Umbral físico (Dst <= -200 nT) sin afectación documentada: tormenta de control
+            E14 R-2025-11-12      -217.0     1872.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+            E15 R-2026-01-20      -236.0     2597.0           True                          Umbral físico (Dst <= -200 nT) y afectación documentada
+
+28 episodios (21 por umbral físico, 25 de las listas de Luis) en resultados/tabla_18_catalogo_episodios.csv
